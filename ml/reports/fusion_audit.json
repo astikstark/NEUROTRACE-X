@@ -1,0 +1,11 @@
+{
+  "fusion_status": "unavailable",
+  "reason": "Independent public datasets do not share participant IDs across modalities: Voice (UCI 174 Oxford / UCI 470 Istanbul / Figshare 23849127), Handwriting (UCI 395 Cerrahpasa Istanbul), and Gait (PhysioNet gaitpdb Tel Aviv) originate from completely separate cohorts.",
+  "required_for_activation": "A synchronized, participant-matched tri-modal dataset with shared participant identifiers across voice, drawing, and gait tasks is required to train out-of-fold late fusion.",
+  "architectures_implemented": [
+    "Meta_LogisticRegression (out-of-fold stacking + missing-modality mask)",
+    "Meta_RandomForest (out-of-fold stacking + reliability weighting)",
+    "Meta_XGBoost (out-of-fold stacking + reliability weighting)"
+  ],
+  "fabricates_combined_predictions": false
+}

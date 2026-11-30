@@ -1,0 +1,292 @@
+{
+  "workflow_key": "handwriting",
+  "model_name": "RandomForest",
+  "model_version": "handwriting-uci395-v1.0",
+  "dataset_source": "UCI Parkinson Disease Spiral Drawings (ID 395, Isenkul et al., CC BY 4.0)",
+  "dataset_version": "uci-395-v1",
+  "parent_version": null,
+  "approval_status": "approved_active",
+  "approved_by": "initial_validation_gate",
+  "metrics": {
+    "accuracy": 0.9143,
+    "precision": 0.9062,
+    "recall": 1.0,
+    "f1_score": 0.9508,
+    "sensitivity": 1.0,
+    "specificity": 0.5,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "confusion_matrix": {
+      "tn": 3,
+      "fp": 3,
+      "fn": 0,
+      "tp": 29
+    },
+    "calibration": {
+      "brier_score": 0.0361,
+      "ece": 0.0739,
+      "calibration_acceptable": true
+    },
+    "n_samples": 35
+  },
+  "calibration_metrics": {
+    "brier_score": 0.0361,
+    "ece": 0.0739,
+    "calibration_acceptable": true
+  },
+  "is_calibrated": true,
+  "feature_names": [
+    "acceleration_mean",
+    "acceleration_std",
+    "curvature_mean",
+    "curvature_variation",
+    "dominant_freq_hz",
+    "drawing_speed_cv",
+    "drawing_speed_mean_px_s",
+    "drawing_speed_std_px_s",
+    "duration_sec",
+    "img_bbox_aspect_ratio",
+    "img_contour_count",
+    "img_extent",
+    "img_ink_density",
+    "img_perimeter_norm",
+    "img_solidity",
+    "img_spatial_dispersion",
+    "line_deviation_px",
+    "normalized_jerk",
+    "path_smoothness",
+    "radial_error_max",
+    "radial_error_mean",
+    "radial_error_std",
+    "spatial_irregularity",
+    "spectral_entropy",
+    "spiral_regularity",
+    "stroke_continuity",
+    "stroke_count",
+    "total_path_length_px",
+    "tremor_band_ratio",
+    "tremor_power_3_7hz",
+    "tremor_power_7_12hz"
+  ],
+  "feature_baselines": {
+    "acceleration_mean": {
+      "mean": 10258.770973,
+      "std": 4067.687989,
+      "median": 10991.710458,
+      "q05": 4119.406021,
+      "q95": 16352.048606
+    },
+    "acceleration_std": {
+      "mean": 15090.078077,
+      "std": 8308.215367,
+      "median": 15613.739497,
+      "q05": 7671.677664,
+      "q95": 23483.218915
+    },
+    "curvature_mean": {
+      "mean": 101.233761,
+      "std": 185.872235,
+      "median": 32.945357,
+      "q05": 2.735924,
+      "q95": 630.017921
+    },
+    "curvature_variation": {
+      "mean": 55.66708,
+      "std": 108.066586,
+      "median": 20.957905,
+      "q05": 1.999071,
+      "q95": 370.40134
+    },
+    "dominant_freq_hz": {
+      "mean": 0.836246,
+      "std": 0.551137,
+      "median": 0.665717,
+      "q05": 0.514858,
+      "q95": 1.618419
+    },
+    "drawing_speed_cv": {
+      "mean": 0.979532,
+      "std": 1.262274,
+      "median": 0.680108,
+      "q05": 0.437604,
+      "q95": 2.024611
+    },
+    "drawing_speed_mean_px_s": {
+      "mean": 188.495391,
+      "std": 159.875233,
+      "median": 143.541165,
+      "q05": 26.801594,
+      "q95": 539.225745
+    },
+    "drawing_speed_std_px_s": {
+      "mean": 119.605089,
+      "std": 80.156326,
+      "median": 93.048407,
+      "q05": 57.459773,
+      "q95": 296.311332
+    },
+    "duration_sec": {
+      "mean": 19.916016,
+      "std": 13.322167,
+      "median": 16.323,
+      "q05": 6.563,
+      "q95": 48.69575
+    },
+    "img_bbox_aspect_ratio": {
+      "mean": 1.201965,
+      "std": 0.316776,
+      "median": 1.115682,
+      "q05": 0.86931,
+      "q95": 2.080561
+    },
+    "img_contour_count": {
+      "mean": 1.0,
+      "std": 1.0,
+      "median": 1.0,
+      "q05": 1.0,
+      "q95": 1.0
+    },
+    "img_extent": {
+      "mean": 0.206484,
+      "std": 0.242663,
+      "median": 0.069681,
+      "q05": 0.062296,
+      "q95": 0.751722
+    },
+    "img_ink_density": {
+      "mean": 0.049533,
+      "std": 0.025074,
+      "median": 0.048382,
+      "q05": 0.001673,
+      "q95": 0.092916
+    },
+    "img_perimeter_norm": {
+      "mean": 3.5565,
+      "std": 1.624619,
+      "median": 4.349579,
+      "q05": 0.10767,
+      "q95": 4.731192
+    },
+    "img_solidity": {
+      "mean": 0.286968,
+      "std": 0.330102,
+      "median": 0.093931,
+      "q05": 0.084948,
+      "q95": 0.98137
+    },
+    "img_spatial_dispersion": {
+      "mean": 0.299344,
+      "std": 0.029095,
+      "median": 0.308308,
+      "q05": 0.237531,
+      "q95": 0.33657
+    },
+    "line_deviation_px": {
+      "mean": 10.784548,
+      "std": 7.40386,
+      "median": 8.048656,
+      "q05": 1.885322,
+      "q95": 24.920869
+    },
+    "normalized_jerk": {
+      "mean": 16858758.278925,
+      "std": 90025623.506526,
+      "median": 1587178.295566,
+      "q05": 147343.277452,
+      "q95": 27313092.613524
+    },
+    "path_smoothness": {
+      "mean": 0.065891,
+      "std": 0.007327,
+      "median": 0.065457,
+      "q05": 0.055179,
+      "q95": 0.077517
+    },
+    "radial_error_max": {
+      "mean": 0.167592,
+      "std": 0.149263,
+      "median": 0.142369,
+      "q05": 0.038746,
+      "q95": 0.461677
+    },
+    "radial_error_mean": {
+      "mean": 0.036794,
+      "std": 0.029324,
+      "median": 0.026819,
+      "q05": 0.006854,
+      "q95": 0.092799
+    },
+    "radial_error_std": {
+      "mean": 0.029722,
+      "std": 0.027181,
+      "median": 0.020322,
+      "q05": 0.006741,
+      "q95": 0.074443
+    },
+    "spatial_irregularity": {
+      "mean": 0.156966,
+      "std": 0.162595,
+      "median": 0.088691,
+      "q05": 0.024005,
+      "q95": 0.523982
+    },
+    "spectral_entropy": {
+      "mean": 0.542809,
+      "std": 0.109824,
+      "median": 0.542648,
+      "q05": 0.388311,
+      "q95": 0.739947
+    },
+    "spiral_regularity": {
+      "mean": 0.843034,
+      "std": 0.162595,
+      "median": 0.911309,
+      "q05": 0.476018,
+      "q95": 0.975995
+    },
+    "stroke_continuity": {
+      "mean": 1.0,
+      "std": 1.0,
+      "median": 1.0,
+      "q05": 1.0,
+      "q95": 1.0
+    },
+    "stroke_count": {
+      "mean": 1.0,
+      "std": 1.0,
+      "median": 1.0,
+      "q05": 1.0,
+      "q95": 1.0
+    },
+    "total_path_length_px": {
+      "mean": 2754.154637,
+      "std": 2068.928024,
+      "median": 2377.695355,
+      "q05": 208.081667,
+      "q95": 6020.813636
+    },
+    "tremor_band_ratio": {
+      "mean": 0.092712,
+      "std": 0.132752,
+      "median": 0.039534,
+      "q05": 0.00855,
+      "q95": 0.365214
+    },
+    "tremor_power_3_7hz": {
+      "mean": 0.070797,
+      "std": 0.099183,
+      "median": 0.033686,
+      "q05": 0.006795,
+      "q95": 0.284543
+    },
+    "tremor_power_7_12hz": {
+      "mean": 0.021915,
+      "std": 0.046601,
+      "median": 0.006635,
+      "q05": 0.00104,
+      "q95": 0.109015
+    }
+  },
+  "trained_at": "2026-11-30T09:57:12.941486+00:00",
+  "notes": "Trained on UCI ID 395 digitized tablet trajectories using the exact runtime OpenCV + kinematic + FFT tremor extractor, with participant-disjoint splitting across all 77 subjects."
+}

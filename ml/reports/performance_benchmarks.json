@@ -1,0 +1,9 @@
+{
+  "model_loading_ms": 115.09,
+  "audio_processing_ms": 113.71,
+  "handwriting_processing_ms": 22.22,
+  "gait_video_processing_ms": 1061.43,
+  "backend_startup_ms": 192.49,
+  "api_health_ms": 30.82,
+  "api_dashboard_db_ms": 168.31
+}

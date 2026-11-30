@@ -1,0 +1,392 @@
+{
+  "workflow_key": "voice_uci",
+  "dataset_source": "UCI Parkinson's Dataset (ID 174, Little et al.)",
+  "model_version": "voice-uci174-v1.0",
+  "selected_model": "RandomForest",
+  "is_calibrated": false,
+  "participant_counts": {
+    "total_participants": 32,
+    "train_participants": 22,
+    "val_participants": 4,
+    "test_participants": 6,
+    "train_samples": 135,
+    "val_samples": 24,
+    "test_samples": 36
+  },
+  "eda": {
+    "n_samples": 195,
+    "n_features": 22,
+    "missing_values_total": 0,
+    "class_distribution": {
+      "1": 147,
+      "0": 48
+    },
+    "top_outlier_columns": {
+      "NHR": 19,
+      "MDVP:PPQ": 15,
+      "MDVP:Jitter(%)": 14,
+      "MDVP:RAP": 14,
+      "Jitter:DDP": 14,
+      "Shimmer:APQ5": 13,
+      "MDVP:APQ": 12,
+      "MDVP:Fhi(Hz)": 11,
+      "MDVP:Shimmer(dB)": 10,
+      "MDVP:Flo(Hz)": 9
+    },
+    "eda_plot": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\reports\\voice_uci_eda.png"
+  },
+  "model_comparison": {
+    "LogisticRegression": {
+      "cv_train": {
+        "accuracy": 0.7037,
+        "precision": 0.8242,
+        "recall": 0.7576,
+        "f1_score": 0.7895,
+        "sensitivity": 0.7576,
+        "specificity": 0.5556,
+        "roc_auc": 0.7287,
+        "pr_auc": 0.8814,
+        "confusion_matrix": {
+          "tn": 20,
+          "fp": 16,
+          "fn": 24,
+          "tp": 75
+        },
+        "calibration": {
+          "brier_score": 0.2045,
+          "ece": 0.2019,
+          "calibration_acceptable": false
+        },
+        "n_samples": 135
+      },
+      "val": {
+        "accuracy": 0.875,
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1_score": 0.9091,
+        "sensitivity": 0.8333,
+        "specificity": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 0,
+          "fn": 3,
+          "tp": 15
+        },
+        "calibration": {
+          "brier_score": 0.0757,
+          "ece": 0.1817,
+          "calibration_acceptable": false
+        },
+        "n_samples": 24
+      },
+      "test": {
+        "accuracy": 0.4444,
+        "precision": 0.7273,
+        "recall": 0.5333,
+        "f1_score": 0.6154,
+        "sensitivity": 0.5333,
+        "specificity": 0.0,
+        "roc_auc": 0.5,
+        "pr_auc": 0.8942,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 6,
+          "fn": 14,
+          "tp": 16
+        },
+        "calibration": {
+          "brier_score": 0.2728,
+          "ece": 0.4346,
+          "calibration_acceptable": false
+        },
+        "n_samples": 36
+      }
+    },
+    "SVM_RBF": {
+      "cv_train": {
+        "accuracy": 0.763,
+        "precision": 0.7913,
+        "recall": 0.9192,
+        "f1_score": 0.8505,
+        "sensitivity": 0.9192,
+        "specificity": 0.3333,
+        "roc_auc": 0.5039,
+        "pr_auc": 0.6846,
+        "confusion_matrix": {
+          "tn": 12,
+          "fp": 24,
+          "fn": 8,
+          "tp": 91
+        },
+        "calibration": {
+          "brier_score": 0.2122,
+          "ece": 0.2018,
+          "calibration_acceptable": false
+        },
+        "n_samples": 135
+      },
+      "val": {
+        "accuracy": 0.875,
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1_score": 0.9091,
+        "sensitivity": 0.8333,
+        "specificity": 1.0,
+        "roc_auc": 0.9167,
+        "pr_auc": 0.976,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 0,
+          "fn": 3,
+          "tp": 15
+        },
+        "calibration": {
+          "brier_score": 0.1054,
+          "ece": 0.1218,
+          "calibration_acceptable": true
+        },
+        "n_samples": 24
+      },
+      "test": {
+        "accuracy": 0.8333,
+        "precision": 0.8333,
+        "recall": 1.0,
+        "f1_score": 0.9091,
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "roc_auc": 0.2889,
+        "pr_auc": 0.7867,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 6,
+          "fn": 0,
+          "tp": 30
+        },
+        "calibration": {
+          "brier_score": 0.1767,
+          "ece": 0.2034,
+          "calibration_acceptable": false
+        },
+        "n_samples": 36
+      }
+    },
+    "RandomForest": {
+      "cv_train": {
+        "accuracy": 0.7259,
+        "precision": 0.8039,
+        "recall": 0.8283,
+        "f1_score": 0.8159,
+        "sensitivity": 0.8283,
+        "specificity": 0.4444,
+        "roc_auc": 0.7294,
+        "pr_auc": 0.8915,
+        "confusion_matrix": {
+          "tn": 16,
+          "fp": 20,
+          "fn": 17,
+          "tp": 82
+        },
+        "calibration": {
+          "brier_score": 0.197,
+          "ece": 0.1454,
+          "calibration_acceptable": true
+        },
+        "n_samples": 135
+      },
+      "val": {
+        "accuracy": 0.9583,
+        "precision": 1.0,
+        "recall": 0.9444,
+        "f1_score": 0.9714,
+        "sensitivity": 0.9444,
+        "specificity": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 0,
+          "fn": 1,
+          "tp": 17
+        },
+        "calibration": {
+          "brier_score": 0.0589,
+          "ece": 0.1862,
+          "calibration_acceptable": false
+        },
+        "n_samples": 24
+      },
+      "test": {
+        "accuracy": 0.6111,
+        "precision": 0.7857,
+        "recall": 0.7333,
+        "f1_score": 0.7586,
+        "sensitivity": 0.7333,
+        "specificity": 0.0,
+        "roc_auc": 0.6056,
+        "pr_auc": 0.9158,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 6,
+          "fn": 8,
+          "tp": 22
+        },
+        "calibration": {
+          "brier_score": 0.2102,
+          "ece": 0.2075,
+          "calibration_acceptable": false
+        },
+        "n_samples": 36
+      }
+    },
+    "XGBoost": {
+      "cv_train": {
+        "accuracy": 0.7704,
+        "precision": 0.8333,
+        "recall": 0.8586,
+        "f1_score": 0.8458,
+        "sensitivity": 0.8586,
+        "specificity": 0.5278,
+        "roc_auc": 0.6883,
+        "pr_auc": 0.8434,
+        "confusion_matrix": {
+          "tn": 19,
+          "fp": 17,
+          "fn": 14,
+          "tp": 85
+        },
+        "calibration": {
+          "brier_score": 0.2078,
+          "ece": 0.1808,
+          "calibration_acceptable": false
+        },
+        "n_samples": 135
+      },
+      "val": {
+        "accuracy": 0.9583,
+        "precision": 1.0,
+        "recall": 0.9444,
+        "f1_score": 0.9714,
+        "sensitivity": 0.9444,
+        "specificity": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 0,
+          "fn": 1,
+          "tp": 17
+        },
+        "calibration": {
+          "brier_score": 0.0296,
+          "ece": 0.0913,
+          "calibration_acceptable": true
+        },
+        "n_samples": 24
+      },
+      "test": {
+        "accuracy": 0.6667,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1_score": 0.8,
+        "sensitivity": 0.8,
+        "specificity": 0.0,
+        "roc_auc": 0.4667,
+        "pr_auc": 0.8678,
+        "confusion_matrix": {
+          "tn": 0,
+          "fp": 6,
+          "fn": 6,
+          "tp": 24
+        },
+        "calibration": {
+          "brier_score": 0.2347,
+          "ece": 0.2323,
+          "calibration_acceptable": false
+        },
+        "n_samples": 36
+      }
+    }
+  },
+  "best_test_metrics": {
+    "accuracy": 0.6111,
+    "precision": 0.7857,
+    "recall": 0.7333,
+    "f1_score": 0.7586,
+    "sensitivity": 0.7333,
+    "specificity": 0.0,
+    "roc_auc": 0.6056,
+    "pr_auc": 0.9158,
+    "confusion_matrix": {
+      "tn": 0,
+      "fp": 6,
+      "fn": 8,
+      "tp": 22
+    },
+    "calibration": {
+      "brier_score": 0.2102,
+      "ece": 0.2075,
+      "calibration_acceptable": false
+    },
+    "n_samples": 36
+  },
+  "top_shap_features": [
+    {
+      "feature": "PPE",
+      "mean_abs_shap": 0.0858
+    },
+    {
+      "feature": "spread1",
+      "mean_abs_shap": 0.06927
+    },
+    {
+      "feature": "spread2",
+      "mean_abs_shap": 0.04984
+    },
+    {
+      "feature": "MDVP:APQ",
+      "mean_abs_shap": 0.03243
+    },
+    {
+      "feature": "DFA",
+      "mean_abs_shap": 0.03195
+    },
+    {
+      "feature": "D2",
+      "mean_abs_shap": 0.02783
+    },
+    {
+      "feature": "Shimmer:APQ5",
+      "mean_abs_shap": 0.02619
+    },
+    {
+      "feature": "MDVP:Shimmer",
+      "mean_abs_shap": 0.02277
+    },
+    {
+      "feature": "NHR",
+      "mean_abs_shap": 0.02256
+    },
+    {
+      "feature": "MDVP:Fo(Hz)",
+      "mean_abs_shap": 0.02023
+    },
+    {
+      "feature": "RPDE",
+      "mean_abs_shap": 0.0199
+    },
+    {
+      "feature": "MDVP:Shimmer(dB)",
+      "mean_abs_shap": 0.01872
+    }
+  ],
+  "plots": {
+    "eda": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\reports\\voice_uci_eda.png",
+    "evaluation": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\reports\\voice_uci_eval.png",
+    "shap": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\reports\\voice_uci_shap.png"
+  },
+  "artifact_path": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\artifacts\\voice_uci\\model_bundle.joblib",
+  "trained_at": "2026-11-30T09:55:14.361647+00:00",
+  "notes": "Trained on pre-extracted UCI ID 174 acoustic descriptors with strict participant-level (subject ID) grouping across train/val/test. Never claim this model was trained on raw audio."
+}

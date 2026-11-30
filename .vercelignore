@@ -1,0 +1,15 @@
+.venv/
+datasets/
+frontend/node_modules/
+frontend/dist/
+backend/tmp_uploads/
+backend/*.db*
+*.db*
+*.sqlite*
+.pytest_cache/
+tests/
+docs/screenshots/
+docs/*.pptx
+__pycache__/
+*.pyc
+.env*.local

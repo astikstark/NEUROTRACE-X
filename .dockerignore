@@ -1,0 +1,16 @@
+.venv/
+datasets/
+frontend/
+docs/
+scripts/
+tests/
+.git/
+.vercel/
+.env*
+.pytest_cache/
+backend/tmp_uploads/
+backend/*.db*
+*.db*
+*.sqlite*
+__pycache__/
+*.pyc

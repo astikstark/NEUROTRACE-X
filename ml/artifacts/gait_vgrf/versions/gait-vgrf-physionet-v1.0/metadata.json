@@ -1,0 +1,196 @@
+{
+  "workflow_key": "gait_vgrf",
+  "model_name": "LogisticRegression",
+  "model_version": "gait-vgrf-physionet-v1.0",
+  "dataset_source": "PhysioNet Gait in Parkinson's Disease (gaitpdb v1.0.0, ODC-By v1.0)",
+  "dataset_version": "physionet-gaitpdb-1.0.0",
+  "parent_version": null,
+  "approval_status": "approved_active",
+  "approved_by": "initial_validation_gate",
+  "metrics": {
+    "accuracy": 0.74,
+    "precision": 0.8929,
+    "recall": 0.7143,
+    "f1_score": 0.7937,
+    "sensitivity": 0.7143,
+    "specificity": 0.8,
+    "roc_auc": 0.8629,
+    "pr_auc": 0.9356,
+    "confusion_matrix": {
+      "tn": 12,
+      "fp": 3,
+      "fn": 10,
+      "tp": 25
+    },
+    "calibration": {
+      "brier_score": 0.1569,
+      "ece": 0.1742,
+      "calibration_acceptable": false
+    },
+    "n_samples": 50
+  },
+  "calibration_metrics": {
+    "brier_score": 0.1569,
+    "ece": 0.1742,
+    "calibration_acceptable": false
+  },
+  "is_calibrated": false,
+  "feature_names": [
+    "cadence_steps_per_min",
+    "dominant_stride_freq_hz",
+    "double_support_ratio",
+    "duration_sec",
+    "force_symmetry_index",
+    "gait_harmonic_ratio",
+    "left_force_mean_n",
+    "left_force_std_n",
+    "left_heel_toe_ratio",
+    "left_stance_ratio",
+    "left_stride_cv",
+    "left_stride_time_sec",
+    "right_force_mean_n",
+    "right_force_std_n",
+    "right_heel_toe_ratio",
+    "right_stance_ratio",
+    "right_stride_cv",
+    "right_stride_time_sec",
+    "stride_symmetry_index"
+  ],
+  "feature_baselines": {
+    "cadence_steps_per_min": {
+      "mean": 111.851588,
+      "std": 9.339321,
+      "median": 112.171347,
+      "q05": 96.847195,
+      "q95": 126.997341
+    },
+    "dominant_stride_freq_hz": {
+      "mean": 0.932097,
+      "std": 0.077828,
+      "median": 0.934761,
+      "q05": 0.80706,
+      "q95": 1.058311
+    },
+    "double_support_ratio": {
+      "mean": 0.345329,
+      "std": 0.081409,
+      "median": 0.332447,
+      "q05": 0.260727,
+      "q95": 0.462277
+    },
+    "duration_sec": {
+      "mean": 106.003912,
+      "std": 25.616007,
+      "median": 121.1715,
+      "q05": 50.886425,
+      "q95": 121.1715
+    },
+    "force_symmetry_index": {
+      "mean": 0.969248,
+      "std": 0.027255,
+      "median": 0.977771,
+      "q05": 0.908728,
+      "q95": 0.996999
+    },
+    "gait_harmonic_ratio": {
+      "mean": 0.290765,
+      "std": 0.096653,
+      "median": 0.284816,
+      "q05": 0.158125,
+      "q95": 0.455243
+    },
+    "left_force_mean_n": {
+      "mean": 455.133229,
+      "std": 79.477065,
+      "median": 458.965213,
+      "q05": 332.340711,
+      "q95": 593.087984
+    },
+    "left_force_std_n": {
+      "mean": 393.852833,
+      "std": 66.412715,
+      "median": 391.162075,
+      "q05": 287.56938,
+      "q95": 498.318682
+    },
+    "left_heel_toe_ratio": {
+      "mean": 1.163973,
+      "std": 0.544375,
+      "median": 1.087944,
+      "q05": 0.472552,
+      "q95": 2.047772
+    },
+    "left_stance_ratio": {
+      "mean": 0.671986,
+      "std": 0.041649,
+      "median": 0.667588,
+      "q05": 0.628785,
+      "q95": 0.722626
+    },
+    "left_stride_cv": {
+      "mean": 0.145632,
+      "std": 0.184781,
+      "median": 0.110387,
+      "q05": 0.045755,
+      "q95": 0.327376
+    },
+    "left_stride_time_sec": {
+      "mean": 1.059036,
+      "std": 0.120679,
+      "median": 1.059522,
+      "q05": 0.91445,
+      "q95": 1.222653
+    },
+    "right_force_mean_n": {
+      "mean": 460.022762,
+      "std": 75.143876,
+      "median": 463.848171,
+      "q05": 327.365436,
+      "q95": 583.913388
+    },
+    "right_force_std_n": {
+      "mean": 397.947541,
+      "std": 63.726416,
+      "median": 400.502766,
+      "q05": 288.735751,
+      "q95": 486.49769
+    },
+    "right_heel_toe_ratio": {
+      "mean": 1.126837,
+      "std": 0.49084,
+      "median": 1.073544,
+      "q05": 0.395793,
+      "q95": 2.05409
+    },
+    "right_stance_ratio": {
+      "mean": 0.673236,
+      "std": 0.042435,
+      "median": 0.666376,
+      "q05": 0.629559,
+      "q95": 0.741303
+    },
+    "right_stride_cv": {
+      "mean": 0.147916,
+      "std": 0.142845,
+      "median": 0.119575,
+      "q05": 0.045645,
+      "q95": 0.337673
+    },
+    "right_stride_time_sec": {
+      "mean": 1.053205,
+      "std": 0.117418,
+      "median": 1.053202,
+      "q05": 0.894389,
+      "q95": 1.213711
+    },
+    "stride_symmetry_index": {
+      "mean": 0.98192,
+      "std": 0.037498,
+      "median": 0.995276,
+      "q05": 0.908438,
+      "q95": 0.999709
+    }
+  },
+  "trained_at": "2026-11-30T09:57:29.674157+00:00",
+  "notes": "Trained on PhysioNet gaitpdb 100 Hz insole force sensors across 166 unique participants. Kept strictly separate from 2D monocular pose video feature extraction."
+}

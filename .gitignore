@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment
+.env
+backend/.env
+frontend/.env
+*.local
+.vercel/
+
+# Databases & temporary uploads
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+backend/tmp_uploads/
+tmp_uploads/
+*.tmp
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large raw datasets (metadata & scripts tracked; downloaded datasets can be re-fetched via ml/data/download_datasets.py)
+datasets/**/*.zip
+datasets/**/*.rar
+datasets/**/*.wav
+datasets/**/*.mp3
+datasets/**/*.mp4
+datasets/**/*.xls
+datasets/**/*.xlsx
+datasets/gait/physionet_gaitpdb/
+datasets/handwriting/uci_395_spiral/
+datasets/handwriting/spiral_images/
+datasets/voice/figshare_raw_wav/
+datasets/voice/uci_470/
+datasets/voice/uci_174/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+.vercel
+.env*

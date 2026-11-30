@@ -1,0 +1,516 @@
+{
+  "workflow_key": "voice_raw",
+  "model_name": "LogisticRegression",
+  "model_version": "voice-raw-figshare-v1.0",
+  "dataset_source": "Figshare Raw Voice Corpus (DOI: 10.6084/m9.figshare.23849127, CC BY 4.0)",
+  "dataset_version": "figshare-23849127-v1",
+  "parent_version": null,
+  "approval_status": "approved_active",
+  "approved_by": "initial_validation_gate",
+  "metrics": {
+    "accuracy": 0.4615,
+    "precision": 0.4,
+    "recall": 0.3333,
+    "f1_score": 0.3636,
+    "sensitivity": 0.3333,
+    "specificity": 0.5714,
+    "roc_auc": 0.5952,
+    "pr_auc": 0.6093,
+    "confusion_matrix": {
+      "tn": 4,
+      "fp": 3,
+      "fn": 4,
+      "tp": 2
+    },
+    "calibration": {
+      "brier_score": 0.2697,
+      "ece": 0.3093,
+      "calibration_acceptable": false
+    },
+    "n_samples": 13
+  },
+  "calibration_metrics": {
+    "brier_score": 0.2697,
+    "ece": 0.3093,
+    "calibration_acceptable": false
+  },
+  "is_calibrated": false,
+  "feature_names": [
+    "f0_cv",
+    "f0_max_hz",
+    "f0_mean_hz",
+    "f0_min_hz",
+    "f0_std_hz",
+    "hnr_db",
+    "intensity_mean_db",
+    "intensity_std_db",
+    "jitter_ddp_pct",
+    "jitter_local_pct",
+    "jitter_ppq5_pct",
+    "jitter_rap_pct",
+    "mfcc_10_mean",
+    "mfcc_10_std",
+    "mfcc_11_mean",
+    "mfcc_11_std",
+    "mfcc_12_mean",
+    "mfcc_12_std",
+    "mfcc_13_mean",
+    "mfcc_13_std",
+    "mfcc_1_mean",
+    "mfcc_1_std",
+    "mfcc_2_mean",
+    "mfcc_2_std",
+    "mfcc_3_mean",
+    "mfcc_3_std",
+    "mfcc_4_mean",
+    "mfcc_4_std",
+    "mfcc_5_mean",
+    "mfcc_5_std",
+    "mfcc_6_mean",
+    "mfcc_6_std",
+    "mfcc_7_mean",
+    "mfcc_7_std",
+    "mfcc_8_mean",
+    "mfcc_8_std",
+    "mfcc_9_mean",
+    "mfcc_9_std",
+    "nhr",
+    "pitch_range_hz",
+    "ppe",
+    "rms_mean",
+    "rms_std",
+    "shimmer_apq3_pct",
+    "shimmer_apq5_pct",
+    "shimmer_db",
+    "shimmer_dda_pct",
+    "shimmer_local_pct",
+    "spectral_bandwidth_mean_hz",
+    "spectral_bandwidth_std_hz",
+    "spectral_centroid_mean_hz",
+    "spectral_centroid_std_hz",
+    "spectral_rolloff_mean_hz",
+    "spectral_rolloff_std_hz",
+    "voice_stability_index",
+    "voiced_breaks_count",
+    "voiced_fraction",
+    "zcr_mean",
+    "zcr_std"
+  ],
+  "feature_baselines": {
+    "f0_cv": {
+      "mean": 0.063849,
+      "std": 0.109265,
+      "median": 0.019832,
+      "q05": 0.008776,
+      "q95": 0.303099
+    },
+    "f0_max_hz": {
+      "mean": 204.864772,
+      "std": 67.018869,
+      "median": 195.3564,
+      "q05": 120.637681,
+      "q95": 354.411378
+    },
+    "f0_mean_hz": {
+      "mean": 172.751218,
+      "std": 48.631714,
+      "median": 177.833638,
+      "q05": 104.46727,
+      "q95": 248.652952
+    },
+    "f0_min_hz": {
+      "mean": 149.190942,
+      "std": 52.844678,
+      "median": 153.941452,
+      "q05": 74.588283,
+      "q95": 236.911279
+    },
+    "f0_std_hz": {
+      "mean": 9.331238,
+      "std": 13.784542,
+      "median": 3.707604,
+      "q05": 1.460928,
+      "q95": 39.759371
+    },
+    "hnr_db": {
+      "mean": 15.911602,
+      "std": 3.568278,
+      "median": 16.355217,
+      "q05": 9.708258,
+      "q95": 21.381712
+    },
+    "intensity_mean_db": {
+      "mean": 74.796333,
+      "std": 4.313154,
+      "median": 75.593233,
+      "q05": 66.900421,
+      "q95": 79.79883
+    },
+    "intensity_std_db": {
+      "mean": 5.821367,
+      "std": 3.588227,
+      "median": 4.84141,
+      "q05": 2.069945,
+      "q95": 12.59493
+    },
+    "jitter_ddp_pct": {
+      "mean": 1.134259,
+      "std": 0.724322,
+      "median": 0.928325,
+      "q05": 0.428783,
+      "q95": 2.163675
+    },
+    "jitter_local_pct": {
+      "mean": 0.721186,
+      "std": 0.441928,
+      "median": 0.594099,
+      "q05": 0.304078,
+      "q95": 1.42032
+    },
+    "jitter_ppq5_pct": {
+      "mean": 0.41514,
+      "std": 0.257005,
+      "median": 0.325189,
+      "q05": 0.170803,
+      "q95": 0.757577
+    },
+    "jitter_rap_pct": {
+      "mean": 0.378086,
+      "std": 0.241441,
+      "median": 0.309442,
+      "q05": 0.142928,
+      "q95": 0.721225
+    },
+    "mfcc_10_mean": {
+      "mean": -3.593353,
+      "std": 1.249852,
+      "median": -3.541281,
+      "q05": -5.737395,
+      "q95": -1.814512
+    },
+    "mfcc_10_std": {
+      "mean": 1.244287,
+      "std": 0.394102,
+      "median": 1.183771,
+      "q05": 0.738661,
+      "q95": 1.926511
+    },
+    "mfcc_11_mean": {
+      "mean": 0.696258,
+      "std": 1.564505,
+      "median": 0.910889,
+      "q05": -1.652094,
+      "q95": 2.574933
+    },
+    "mfcc_11_std": {
+      "mean": 1.050744,
+      "std": 0.329875,
+      "median": 0.986467,
+      "q05": 0.681975,
+      "q95": 1.546474
+    },
+    "mfcc_12_mean": {
+      "mean": -1.117334,
+      "std": 1.259258,
+      "median": -1.023827,
+      "q05": -2.94166,
+      "q95": 0.72686
+    },
+    "mfcc_12_std": {
+      "mean": 1.144247,
+      "std": 0.314479,
+      "median": 1.118477,
+      "q05": 0.709491,
+      "q95": 1.734075
+    },
+    "mfcc_13_mean": {
+      "mean": -1.919087,
+      "std": 1.025495,
+      "median": -1.920096,
+      "q05": -3.316627,
+      "q95": -0.540285
+    },
+    "mfcc_13_std": {
+      "mean": 1.121922,
+      "std": 0.277123,
+      "median": 1.081956,
+      "q05": 0.741016,
+      "q95": 1.587689
+    },
+    "mfcc_1_mean": {
+      "mean": -16.745249,
+      "std": 6.453201,
+      "median": -16.089807,
+      "q05": -29.664253,
+      "q95": -7.775791
+    },
+    "mfcc_1_std": {
+      "mean": 8.603446,
+      "std": 4.656261,
+      "median": 8.000979,
+      "q05": 3.382565,
+      "q95": 17.453472
+    },
+    "mfcc_2_mean": {
+      "mean": 28.884874,
+      "std": 3.324101,
+      "median": 29.044408,
+      "q05": 23.377166,
+      "q95": 33.552148
+    },
+    "mfcc_2_std": {
+      "mean": 2.211868,
+      "std": 0.88198,
+      "median": 1.961681,
+      "q05": 1.354146,
+      "q95": 3.878843
+    },
+    "mfcc_3_mean": {
+      "mean": -16.771992,
+      "std": 3.199823,
+      "median": -16.567322,
+      "q05": -21.414594,
+      "q95": -11.87035
+    },
+    "mfcc_3_std": {
+      "mean": 1.94678,
+      "std": 0.764989,
+      "median": 1.715955,
+      "q05": 1.152243,
+      "q95": 3.155427
+    },
+    "mfcc_4_mean": {
+      "mean": 2.760434,
+      "std": 2.744326,
+      "median": 2.794869,
+      "q05": -1.58976,
+      "q95": 6.533116
+    },
+    "mfcc_4_std": {
+      "mean": 2.290552,
+      "std": 0.779828,
+      "median": 2.181971,
+      "q05": 1.29458,
+      "q95": 3.853345
+    },
+    "mfcc_5_mean": {
+      "mean": -6.118886,
+      "std": 2.299571,
+      "median": -6.180271,
+      "q05": -9.817637,
+      "q95": -1.618377
+    },
+    "mfcc_5_std": {
+      "mean": 1.595922,
+      "std": 0.454271,
+      "median": 1.501114,
+      "q05": 1.004104,
+      "q95": 2.364551
+    },
+    "mfcc_6_mean": {
+      "mean": -2.965602,
+      "std": 1.920345,
+      "median": -2.813534,
+      "q05": -6.882377,
+      "q95": -0.022248
+    },
+    "mfcc_6_std": {
+      "mean": 1.39271,
+      "std": 0.410907,
+      "median": 1.25723,
+      "q05": 0.909923,
+      "q95": 2.154196
+    },
+    "mfcc_7_mean": {
+      "mean": 6.83431,
+      "std": 1.840136,
+      "median": 7.053686,
+      "q05": 3.409704,
+      "q95": 9.303789
+    },
+    "mfcc_7_std": {
+      "mean": 1.387417,
+      "std": 0.545815,
+      "median": 1.279899,
+      "q05": 0.751724,
+      "q95": 2.461456
+    },
+    "mfcc_8_mean": {
+      "mean": -6.127378,
+      "std": 1.546643,
+      "median": -6.099583,
+      "q05": -8.736403,
+      "q95": -3.568643
+    },
+    "mfcc_8_std": {
+      "mean": 1.406298,
+      "std": 0.416707,
+      "median": 1.308959,
+      "q05": 0.863496,
+      "q95": 2.162128
+    },
+    "mfcc_9_mean": {
+      "mean": 2.870662,
+      "std": 1.452539,
+      "median": 2.880376,
+      "q05": 0.625568,
+      "q95": 5.177674
+    },
+    "mfcc_9_std": {
+      "mean": 1.470862,
+      "std": 0.442192,
+      "median": 1.426007,
+      "q05": 0.922971,
+      "q95": 2.35384
+    },
+    "nhr": {
+      "mean": 0.036144,
+      "std": 0.032932,
+      "median": 0.023146,
+      "q05": 0.007276,
+      "q95": 0.10716
+    },
+    "pitch_range_hz": {
+      "mean": 55.673829,
+      "std": 69.790735,
+      "median": 26.061992,
+      "q05": 7.783681,
+      "q95": 242.046573
+    },
+    "ppe": {
+      "mean": 0.671243,
+      "std": 0.212887,
+      "median": 0.739517,
+      "q05": 0.249627,
+      "q95": 0.916104
+    },
+    "rms_mean": {
+      "mean": 0.145716,
+      "std": 0.04867,
+      "median": 0.141638,
+      "q05": 0.080087,
+      "q95": 0.22885
+    },
+    "rms_std": {
+      "mean": 0.068655,
+      "std": 0.023735,
+      "median": 0.06815,
+      "q05": 0.035814,
+      "q95": 0.1087
+    },
+    "shimmer_apq3_pct": {
+      "mean": 4.225098,
+      "std": 1.752797,
+      "median": 3.746268,
+      "q05": 1.843363,
+      "q95": 7.425271
+    },
+    "shimmer_apq5_pct": {
+      "mean": 5.525322,
+      "std": 2.283377,
+      "median": 5.001196,
+      "q05": 2.550589,
+      "q95": 9.591659
+    },
+    "shimmer_db": {
+      "mean": 0.818613,
+      "std": 0.29139,
+      "median": 0.739617,
+      "q05": 0.390801,
+      "q95": 1.316593
+    },
+    "shimmer_dda_pct": {
+      "mean": 12.675293,
+      "std": 5.258392,
+      "median": 11.238804,
+      "q05": 5.530088,
+      "q95": 22.275814
+    },
+    "shimmer_local_pct": {
+      "mean": 8.757742,
+      "std": 3.372081,
+      "median": 7.891994,
+      "q05": 4.16022,
+      "q95": 14.658195
+    },
+    "spectral_bandwidth_mean_hz": {
+      "mean": 729.186633,
+      "std": 106.583113,
+      "median": 723.034973,
+      "q05": 567.332464,
+      "q95": 880.556132
+    },
+    "spectral_bandwidth_std_hz": {
+      "mean": 96.230368,
+      "std": 38.3656,
+      "median": 89.788786,
+      "q05": 49.076098,
+      "q95": 176.663498
+    },
+    "spectral_centroid_mean_hz": {
+      "mean": 1046.708973,
+      "std": 181.999821,
+      "median": 1039.402771,
+      "q05": 772.657876,
+      "q95": 1379.767303
+    },
+    "spectral_centroid_std_hz": {
+      "mean": 133.857402,
+      "std": 80.261261,
+      "median": 118.600405,
+      "q05": 69.390103,
+      "q95": 301.204909
+    },
+    "spectral_rolloff_mean_hz": {
+      "mean": 1125.680751,
+      "std": 255.206562,
+      "median": 1094.746701,
+      "q05": 774.003351,
+      "q95": 1540.691455
+    },
+    "spectral_rolloff_std_hz": {
+      "mean": 252.228605,
+      "std": 189.73114,
+      "median": 208.270551,
+      "q05": 54.658849,
+      "q95": 610.477387
+    },
+    "voice_stability_index": {
+      "mean": 0.685793,
+      "std": 0.088296,
+      "median": 0.686636,
+      "q05": 0.546982,
+      "q95": 0.804038
+    },
+    "voiced_breaks_count": {
+      "mean": 1.053571,
+      "std": 1.826586,
+      "median": 0.0,
+      "q05": 0.0,
+      "q95": 5.0
+    },
+    "voiced_fraction": {
+      "mean": 0.949396,
+      "std": 0.083173,
+      "median": 0.990038,
+      "q05": 0.761935,
+      "q95": 1.0
+    },
+    "zcr_mean": {
+      "mean": 0.112969,
+      "std": 0.028804,
+      "median": 0.108335,
+      "q05": 0.069404,
+      "q95": 0.157905
+    },
+    "zcr_std": {
+      "mean": 0.024854,
+      "std": 0.014729,
+      "median": 0.021109,
+      "q05": 0.011398,
+      "q95": 0.057972
+    }
+  },
+  "trained_at": "2026-11-30T09:56:19.442344+00:00",
+  "notes": "Trained directly on 16 kHz preprocessed raw .wav recordings using the exact runtime Praat/Parselmouth + Librosa feature pipeline."
+}

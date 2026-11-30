@@ -1,0 +1,392 @@
+{
+  "workflow_key": "voice_uci_470",
+  "dataset_source": "UCI Parkinson's Disease Classification (ID 470, Sakar et al. 2019)",
+  "model_version": "voice-uci470-v1.0",
+  "selected_model": "XGBoost",
+  "is_calibrated": false,
+  "participant_counts": {
+    "total_participants": 252,
+    "train_participants": 176,
+    "val_participants": 37,
+    "test_participants": 39,
+    "train_samples": 528,
+    "val_samples": 111,
+    "test_samples": 117
+  },
+  "eda": {
+    "n_samples": 756,
+    "n_features": 752,
+    "missing_values_total": 0,
+    "class_distribution": {
+      "1": 564,
+      "0": 192
+    },
+    "top_outlier_columns": {
+      "stdDevPeriodPulses": 135,
+      "PPE": 108,
+      "meanNoiseToHarmHarmonicity": 96,
+      "meanAutoCorrHarmonicity": 87,
+      "b2": 75,
+      "locAbsJitter": 72,
+      "ddpJitter": 72,
+      "locPctJitter": 71,
+      "rapJitter": 71,
+      "ppq5Jitter": 61
+    },
+    "eda_plot": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\reports\\voice_uci_470_eda.png"
+  },
+  "model_comparison": {
+    "LogisticRegression": {
+      "cv_train": {
+        "accuracy": 0.7652,
+        "precision": 0.8458,
+        "recall": 0.8372,
+        "f1_score": 0.8414,
+        "sensitivity": 0.8372,
+        "specificity": 0.5556,
+        "roc_auc": 0.7794,
+        "pr_auc": 0.892,
+        "confusion_matrix": {
+          "tn": 75,
+          "fp": 60,
+          "fn": 64,
+          "tp": 329
+        },
+        "calibration": {
+          "brier_score": 0.1821,
+          "ece": 0.1487,
+          "calibration_acceptable": true
+        },
+        "n_samples": 528
+      },
+      "val": {
+        "accuracy": 0.8829,
+        "precision": 0.961,
+        "recall": 0.881,
+        "f1_score": 0.9193,
+        "sensitivity": 0.881,
+        "specificity": 0.8889,
+        "roc_auc": 0.9431,
+        "pr_auc": 0.9832,
+        "confusion_matrix": {
+          "tn": 24,
+          "fp": 3,
+          "fn": 10,
+          "tp": 74
+        },
+        "calibration": {
+          "brier_score": 0.0946,
+          "ece": 0.0778,
+          "calibration_acceptable": true
+        },
+        "n_samples": 111
+      },
+      "test": {
+        "accuracy": 0.7863,
+        "precision": 0.8444,
+        "recall": 0.8736,
+        "f1_score": 0.8588,
+        "sensitivity": 0.8736,
+        "specificity": 0.5333,
+        "roc_auc": 0.7801,
+        "pr_auc": 0.8823,
+        "confusion_matrix": {
+          "tn": 16,
+          "fp": 14,
+          "fn": 11,
+          "tp": 76
+        },
+        "calibration": {
+          "brier_score": 0.1786,
+          "ece": 0.1522,
+          "calibration_acceptable": false
+        },
+        "n_samples": 117
+      }
+    },
+    "SVM_RBF": {
+      "cv_train": {
+        "accuracy": 0.7973,
+        "precision": 0.8082,
+        "recall": 0.9542,
+        "f1_score": 0.8751,
+        "sensitivity": 0.9542,
+        "specificity": 0.3407,
+        "roc_auc": 0.7987,
+        "pr_auc": 0.9121,
+        "confusion_matrix": {
+          "tn": 46,
+          "fp": 89,
+          "fn": 18,
+          "tp": 375
+        },
+        "calibration": {
+          "brier_score": 0.1622,
+          "ece": 0.1357,
+          "calibration_acceptable": true
+        },
+        "n_samples": 528
+      },
+      "val": {
+        "accuracy": 0.8468,
+        "precision": 0.8526,
+        "recall": 0.9643,
+        "f1_score": 0.905,
+        "sensitivity": 0.9643,
+        "specificity": 0.4815,
+        "roc_auc": 0.9369,
+        "pr_auc": 0.9801,
+        "confusion_matrix": {
+          "tn": 13,
+          "fp": 14,
+          "fn": 3,
+          "tp": 81
+        },
+        "calibration": {
+          "brier_score": 0.1013,
+          "ece": 0.0879,
+          "calibration_acceptable": true
+        },
+        "n_samples": 111
+      },
+      "test": {
+        "accuracy": 0.7436,
+        "precision": 0.7767,
+        "recall": 0.9195,
+        "f1_score": 0.8421,
+        "sensitivity": 0.9195,
+        "specificity": 0.2333,
+        "roc_auc": 0.769,
+        "pr_auc": 0.9152,
+        "confusion_matrix": {
+          "tn": 7,
+          "fp": 23,
+          "fn": 7,
+          "tp": 80
+        },
+        "calibration": {
+          "brier_score": 0.2149,
+          "ece": 0.2051,
+          "calibration_acceptable": false
+        },
+        "n_samples": 117
+      }
+    },
+    "RandomForest": {
+      "cv_train": {
+        "accuracy": 0.8333,
+        "precision": 0.8555,
+        "recall": 0.9338,
+        "f1_score": 0.8929,
+        "sensitivity": 0.9338,
+        "specificity": 0.5407,
+        "roc_auc": 0.8423,
+        "pr_auc": 0.9377,
+        "confusion_matrix": {
+          "tn": 73,
+          "fp": 62,
+          "fn": 26,
+          "tp": 367
+        },
+        "calibration": {
+          "brier_score": 0.1295,
+          "ece": 0.0741,
+          "calibration_acceptable": true
+        },
+        "n_samples": 528
+      },
+      "val": {
+        "accuracy": 0.8649,
+        "precision": 0.8791,
+        "recall": 0.9524,
+        "f1_score": 0.9143,
+        "sensitivity": 0.9524,
+        "specificity": 0.5926,
+        "roc_auc": 0.9643,
+        "pr_auc": 0.9894,
+        "confusion_matrix": {
+          "tn": 16,
+          "fp": 11,
+          "fn": 4,
+          "tp": 80
+        },
+        "calibration": {
+          "brier_score": 0.0914,
+          "ece": 0.1809,
+          "calibration_acceptable": false
+        },
+        "n_samples": 111
+      },
+      "test": {
+        "accuracy": 0.6838,
+        "precision": 0.75,
+        "recall": 0.8621,
+        "f1_score": 0.8021,
+        "sensitivity": 0.8621,
+        "specificity": 0.1667,
+        "roc_auc": 0.7188,
+        "pr_auc": 0.8956,
+        "confusion_matrix": {
+          "tn": 5,
+          "fp": 25,
+          "fn": 12,
+          "tp": 75
+        },
+        "calibration": {
+          "brier_score": 0.1921,
+          "ece": 0.136,
+          "calibration_acceptable": true
+        },
+        "n_samples": 117
+      }
+    },
+    "XGBoost": {
+      "cv_train": {
+        "accuracy": 0.8636,
+        "precision": 0.8776,
+        "recall": 0.9491,
+        "f1_score": 0.912,
+        "sensitivity": 0.9491,
+        "specificity": 0.6148,
+        "roc_auc": 0.8745,
+        "pr_auc": 0.9422,
+        "confusion_matrix": {
+          "tn": 83,
+          "fp": 52,
+          "fn": 20,
+          "tp": 373
+        },
+        "calibration": {
+          "brier_score": 0.1095,
+          "ece": 0.0566,
+          "calibration_acceptable": true
+        },
+        "n_samples": 528
+      },
+      "val": {
+        "accuracy": 0.9099,
+        "precision": 0.9512,
+        "recall": 0.9286,
+        "f1_score": 0.9398,
+        "sensitivity": 0.9286,
+        "specificity": 0.8519,
+        "roc_auc": 0.9683,
+        "pr_auc": 0.99,
+        "confusion_matrix": {
+          "tn": 23,
+          "fp": 4,
+          "fn": 6,
+          "tp": 78
+        },
+        "calibration": {
+          "brier_score": 0.0627,
+          "ece": 0.0217,
+          "calibration_acceptable": true
+        },
+        "n_samples": 111
+      },
+      "test": {
+        "accuracy": 0.7778,
+        "precision": 0.8081,
+        "recall": 0.9195,
+        "f1_score": 0.8602,
+        "sensitivity": 0.9195,
+        "specificity": 0.3667,
+        "roc_auc": 0.7456,
+        "pr_auc": 0.8973,
+        "confusion_matrix": {
+          "tn": 11,
+          "fp": 19,
+          "fn": 7,
+          "tp": 80
+        },
+        "calibration": {
+          "brier_score": 0.1907,
+          "ece": 0.1648,
+          "calibration_acceptable": false
+        },
+        "n_samples": 117
+      }
+    }
+  },
+  "best_test_metrics": {
+    "accuracy": 0.7778,
+    "precision": 0.8081,
+    "recall": 0.9195,
+    "f1_score": 0.8602,
+    "sensitivity": 0.9195,
+    "specificity": 0.3667,
+    "roc_auc": 0.7456,
+    "pr_auc": 0.8973,
+    "confusion_matrix": {
+      "tn": 11,
+      "fp": 19,
+      "fn": 7,
+      "tp": 80
+    },
+    "calibration": {
+      "brier_score": 0.1907,
+      "ece": 0.1648,
+      "calibration_acceptable": false
+    },
+    "n_samples": 117
+  },
+  "top_shap_features": [
+    {
+      "feature": "tqwt_kurtosisValue_dec_20",
+      "mean_abs_shap": 0.50253
+    },
+    {
+      "feature": "tqwt_entropy_log_dec_1",
+      "mean_abs_shap": 0.32682
+    },
+    {
+      "feature": "std_6th_delta_delta",
+      "mean_abs_shap": 0.31022
+    },
+    {
+      "feature": "tqwt_entropy_log_dec_33",
+      "mean_abs_shap": 0.29024
+    },
+    {
+      "feature": "std_delta_log_energy",
+      "mean_abs_shap": 0.23117
+    },
+    {
+      "feature": "std_9th_delta_delta",
+      "mean_abs_shap": 0.20053
+    },
+    {
+      "feature": "std_delta_delta_log_energy",
+      "mean_abs_shap": 0.19247
+    },
+    {
+      "feature": "mean_MFCC_7th_coef",
+      "mean_abs_shap": 0.18659
+    },
+    {
+      "feature": "std_7th_delta_delta",
+      "mean_abs_shap": 0.17977
+    },
+    {
+      "feature": "DFA",
+      "mean_abs_shap": 0.16989
+    },
+    {
+      "feature": "mean_MFCC_6th_coef",
+      "mean_abs_shap": 0.16379
+    },
+    {
+      "feature": "tqwt_entropy_shannon_dec_12",
+      "mean_abs_shap": 0.15981
+    }
+  ],
+  "plots": {
+    "eda": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\reports\\voice_uci_470_eda.png",
+    "evaluation": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\reports\\voice_uci_470_eval.png",
+    "shap": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\reports\\voice_uci_470_shap.png"
+  },
+  "artifact_path": "C:\\Users\\astik\\.gemini\\antigravity\\scratch\\NEUROTRACE-X\\ml\\artifacts\\voice_uci_470\\model_bundle.joblib",
+  "trained_at": "2026-11-30T09:56:06.471448+00:00",
+  "notes": "Secondary benchmark trained on UCI ID 470 (756 samples across 252 subjects x 3 reps, grouped strictly by participant ID)."
+}

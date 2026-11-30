@@ -1,0 +1,67 @@
+{
+  "datasets": [
+    {
+      "id": "uci_174",
+      "name": "UCI Oxford Parkinson's Disease Detection Dataset",
+      "url": "https://archive.ics.uci.edu/dataset/174/parkinsons",
+      "license": "CC BY 4.0",
+      "modality": "voice_tabular",
+      "files": [
+        "datasets\\voice\\uci_174\\parkinsons.data",
+        "datasets\\voice\\uci_174\\parkinsons.names"
+      ],
+      "status": "downloaded"
+    },
+    {
+      "id": "uci_470",
+      "name": "UCI Parkinson's Disease Classification (Speech Features)",
+      "url": "https://archive.ics.uci.edu/dataset/470/parkinson+s+disease+classification",
+      "license": "CC BY 4.0",
+      "modality": "voice_tabular",
+      "extracted_entries": 1,
+      "status": "downloaded"
+    },
+    {
+      "id": "figshare_23849127",
+      "name": "Voice Samples for Patients with Parkinson's Disease and Healthy Controls",
+      "url": "https://doi.org/10.6084/m9.figshare.23849127",
+      "license": "CC BY 4.0",
+      "modality": "voice_raw_wav",
+      "demographics_file": "datasets\\voice\\figshare_raw_wav\\Demographics_age_sex.xlsx",
+      "pd_wav_count": 40,
+      "hc_wav_count": 41,
+      "status": "downloaded"
+    },
+    {
+      "id": "uci_395",
+      "name": "UCI Parkinson Disease Spiral Drawings Using Digitized Graphics Tablet",
+      "url": "https://archive.ics.uci.edu/dataset/395/parkinson+disease+spiral+drawings+using+digitized+graphics+tablet",
+      "license": "CC BY 4.0",
+      "modality": "handwriting_tablet_timeseries",
+      "extracted_entries": 137,
+      "txt_file_count": 79,
+      "status": "downloaded"
+    },
+    {
+      "id": "github_spiral_images",
+      "name": "Parkinson-SpiralDrawing Image Collection (HandPD / Spiral Drawings)",
+      "url": "https://github.com/seensiravit/Parkinson-SpiralDrawing",
+      "license": "MIT (repo); underlying HandPD academic research release",
+      "modality": "handwriting_images",
+      "extracted_entries": 473,
+      "image_count": 447,
+      "status": "downloaded"
+    },
+    {
+      "id": "physionet_gaitpdb",
+      "name": "PhysioNet Gait in Parkinson's Disease Database (VGRF Sensors)",
+      "url": "https://physionet.org/content/gaitpdb/1.0.0/",
+      "license": "Open Data Commons Attribution License v1.0 (ODC-By v1.0)",
+      "modality": "gait_vgrf_sensors",
+      "demographics_file": "datasets\\gait\\physionet_gaitpdb\\demographics.xls",
+      "sha256_file": "datasets\\gait\\physionet_gaitpdb\\SHA256SUMS.txt",
+      "txt_file_count": 310,
+      "status": "downloaded"
+    }
+  ]
+}

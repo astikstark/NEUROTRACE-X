@@ -1,0 +1,6060 @@
+{
+  "workflow_key": "voice_uci_470",
+  "model_name": "XGBoost",
+  "model_version": "voice-uci470-v1.0",
+  "dataset_source": "UCI Parkinson's Disease Classification (ID 470, Sakar et al. 2019)",
+  "dataset_version": "uci-470-v1",
+  "parent_version": null,
+  "approval_status": "approved_active",
+  "approved_by": "initial_validation_gate",
+  "metrics": {
+    "accuracy": 0.7778,
+    "precision": 0.8081,
+    "recall": 0.9195,
+    "f1_score": 0.8602,
+    "sensitivity": 0.9195,
+    "specificity": 0.3667,
+    "roc_auc": 0.7456,
+    "pr_auc": 0.8973,
+    "confusion_matrix": {
+      "tn": 11,
+      "fp": 19,
+      "fn": 7,
+      "tp": 80
+    },
+    "calibration": {
+      "brier_score": 0.1907,
+      "ece": 0.1648,
+      "calibration_acceptable": false
+    },
+    "n_samples": 117
+  },
+  "calibration_metrics": {
+    "brier_score": 0.1907,
+    "ece": 0.1648,
+    "calibration_acceptable": false
+  },
+  "is_calibrated": false,
+  "feature_names": [
+    "PPE",
+    "DFA",
+    "RPDE",
+    "numPulses",
+    "numPeriodsPulses",
+    "meanPeriodPulses",
+    "stdDevPeriodPulses",
+    "locPctJitter",
+    "locAbsJitter",
+    "rapJitter",
+    "ppq5Jitter",
+    "ddpJitter",
+    "locShimmer",
+    "locDbShimmer",
+    "apq3Shimmer",
+    "apq5Shimmer",
+    "apq11Shimmer",
+    "ddaShimmer",
+    "meanAutoCorrHarmonicity",
+    "meanNoiseToHarmHarmonicity",
+    "meanHarmToNoiseHarmonicity",
+    "minIntensity",
+    "maxIntensity",
+    "meanIntensity",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "GQ_prc5_95",
+    "GQ_std_cycle_open",
+    "GQ_std_cycle_closed",
+    "GNE_mean",
+    "GNE_std",
+    "GNE_SNR_TKEO",
+    "GNE_SNR_SEO",
+    "GNE_NSR_TKEO",
+    "GNE_NSR_SEO",
+    "VFER_mean",
+    "VFER_std",
+    "VFER_entropy",
+    "VFER_SNR_TKEO",
+    "VFER_SNR_SEO",
+    "VFER_NSR_TKEO",
+    "VFER_NSR_SEO",
+    "IMF_SNR_SEO",
+    "IMF_SNR_TKEO",
+    "IMF_SNR_entropy",
+    "IMF_NSR_SEO",
+    "IMF_NSR_TKEO",
+    "IMF_NSR_entropy",
+    "mean_Log_energy",
+    "mean_MFCC_0th_coef",
+    "mean_MFCC_1st_coef",
+    "mean_MFCC_2nd_coef",
+    "mean_MFCC_3rd_coef",
+    "mean_MFCC_4th_coef",
+    "mean_MFCC_5th_coef",
+    "mean_MFCC_6th_coef",
+    "mean_MFCC_7th_coef",
+    "mean_MFCC_8th_coef",
+    "mean_MFCC_9th_coef",
+    "mean_MFCC_10th_coef",
+    "mean_MFCC_11th_coef",
+    "mean_MFCC_12th_coef",
+    "mean_delta_log_energy",
+    "mean_0th_delta",
+    "mean_1st_delta",
+    "mean_2nd_delta",
+    "mean_3rd_delta",
+    "mean_4th_delta",
+    "mean_5th_delta",
+    "mean_6th_delta",
+    "mean_7th_delta",
+    "mean_8th_delta",
+    "mean_9th_delta",
+    "mean_10th_delta",
+    "mean_11th_delta",
+    "mean_12th_delta",
+    "mean_delta_delta_log_energy",
+    "mean_delta_delta_0th",
+    "mean_1st_delta_delta",
+    "mean_2nd_delta_delta",
+    "mean_3rd_delta_delta",
+    "mean_4th_delta_delta",
+    "mean_5th_delta_delta",
+    "mean_6th_delta_delta",
+    "mean_7th_delta_delta",
+    "mean_8th_delta_delta",
+    "mean_9th_delta_delta",
+    "mean_10th_delta_delta",
+    "mean_11th_delta_delta",
+    "mean_12th_delta_delta",
+    "std_Log_energy",
+    "std_MFCC_0th_coef",
+    "std_MFCC_1st_coef",
+    "std_MFCC_2nd_coef",
+    "std_MFCC_3rd_coef",
+    "std_MFCC_4th_coef",
+    "std_MFCC_5th_coef",
+    "std_MFCC_6th_coef",
+    "std_MFCC_7th_coef",
+    "std_MFCC_8th_coef",
+    "std_MFCC_9th_coef",
+    "std_MFCC_10th_coef",
+    "std_MFCC_11th_coef",
+    "std_MFCC_12th_coef",
+    "std_delta_log_energy",
+    "std_0th_delta",
+    "std_1st_delta",
+    "std_2nd_delta",
+    "std_3rd_delta",
+    "std_4th_delta",
+    "std_5th_delta",
+    "std_6th_delta",
+    "std_7th_delta",
+    "std_8th_delta",
+    "std_9th_delta",
+    "std_10th_delta",
+    "std_11th_delta",
+    "std_12th_delta",
+    "std_delta_delta_log_energy",
+    "std_delta_delta_0th",
+    "std_1st_delta_delta",
+    "std_2nd_delta_delta",
+    "std_3rd_delta_delta",
+    "std_4th_delta_delta",
+    "std_5th_delta_delta",
+    "std_6th_delta_delta",
+    "std_7th_delta_delta",
+    "std_8th_delta_delta",
+    "std_9th_delta_delta",
+    "std_10th_delta_delta",
+    "std_11th_delta_delta",
+    "std_12th_delta_delta",
+    "Ea",
+    "Ed_1_coef",
+    "Ed_2_coef",
+    "Ed_3_coef",
+    "Ed_4_coef",
+    "Ed_5_coef",
+    "Ed_6_coef",
+    "Ed_7_coef",
+    "Ed_8_coef",
+    "Ed_9_coef",
+    "Ed_10_coef",
+    "det_entropy_shannon_1_coef",
+    "det_entropy_shannon_2_coef",
+    "det_entropy_shannon_3_coef",
+    "det_entropy_shannon_4_coef",
+    "det_entropy_shannon_5_coef",
+    "det_entropy_shannon_6_coef",
+    "det_entropy_shannon_7_coef",
+    "det_entropy_shannon_8_coef",
+    "det_entropy_shannon_9_coef",
+    "det_entropy_shannon_10_coef",
+    "det_entropy_log_1_coef",
+    "det_entropy_log_2_coef",
+    "det_entropy_log_3_coef",
+    "det_entropy_log_4_coef",
+    "det_entropy_log_5_coef",
+    "det_entropy_log_6_coef",
+    "det_entropy_log_7_coef",
+    "det_entropy_log_8_coef",
+    "det_entropy_log_9_coef",
+    "det_entropy_log_10_coef",
+    "det_TKEO_mean_1_coef",
+    "det_TKEO_mean_2_coef",
+    "det_TKEO_mean_3_coef",
+    "det_TKEO_mean_4_coef",
+    "det_TKEO_mean_5_coef",
+    "det_TKEO_mean_6_coef",
+    "det_TKEO_mean_7_coef",
+    "det_TKEO_mean_8_coef",
+    "det_TKEO_mean_9_coef",
+    "det_TKEO_mean_10_coef",
+    "det_TKEO_std_1_coef",
+    "det_TKEO_std_2_coef",
+    "det_TKEO_std_3_coef",
+    "det_TKEO_std_4_coef",
+    "det_TKEO_std_5_coef",
+    "det_TKEO_std_6_coef",
+    "det_TKEO_std_7_coef",
+    "det_TKEO_std_8_coef",
+    "det_TKEO_std_9_coef",
+    "det_TKEO_std_10_coef",
+    "app_entropy_shannon_1_coef",
+    "app_entropy_shannon_2_coef",
+    "app_entropy_shannon_3_coef",
+    "app_entropy_shannon_4_coef",
+    "app_entropy_shannon_5_coef",
+    "app_entropy_shannon_6_coef",
+    "app_entropy_shannon_7_coef",
+    "app_entropy_shannon_8_coef",
+    "app_entropy_shannon_9_coef",
+    "app_entropy_shannon_10_coef",
+    "app_entropy_log_1_coef",
+    "app_entropy_log_2_coef",
+    "app_entropy_log_3_coef",
+    "app_entropy_log_4_coef",
+    "app_entropy_log_5_coef",
+    "app_entropy_log_6_coef",
+    "app_entropy_log_7_coef",
+    "app_entropy_log_8_coef",
+    "app_entropy_log_9_coef",
+    "app_entropy_log_10_coef",
+    "app_det_TKEO_mean_1_coef",
+    "app_det_TKEO_mean_2_coef",
+    "app_det_TKEO_mean_3_coef",
+    "app_det_TKEO_mean_4_coef",
+    "app_det_TKEO_mean_5_coef",
+    "app_det_TKEO_mean_6_coef",
+    "app_det_TKEO_mean_7_coef",
+    "app_det_TKEO_mean_8_coef",
+    "app_det_TKEO_mean_9_coef",
+    "app_det_TKEO_mean_10_coef",
+    "app_TKEO_std_1_coef",
+    "app_TKEO_std_2_coef",
+    "app_TKEO_std_3_coef",
+    "app_TKEO_std_4_coef",
+    "app_TKEO_std_5_coef",
+    "app_TKEO_std_6_coef",
+    "app_TKEO_std_7_coef",
+    "app_TKEO_std_8_coef",
+    "app_TKEO_std_9_coef",
+    "app_TKEO_std_10_coef",
+    "Ea2",
+    "Ed2_1_coef",
+    "Ed2_2_coef",
+    "Ed2_3_coef",
+    "Ed2_4_coef",
+    "Ed2_5_coef",
+    "Ed2_6_coef",
+    "Ed2_7_coef",
+    "Ed2_8_coef",
+    "Ed2_9_coef",
+    "Ed2_10_coef",
+    "det_LT_entropy_shannon_1_coef",
+    "det_LT_entropy_shannon_2_coef",
+    "det_LT_entropy_shannon_3_coef",
+    "det_LT_entropy_shannon_4_coef",
+    "det_LT_entropy_shannon_5_coef",
+    "det_LT_entropy_shannon_6_coef",
+    "det_LT_entropy_shannon_7_coef",
+    "det_LT_entropy_shannon_8_coef",
+    "det_LT_entropy_shannon_9_coef",
+    "det_LT_entropy_shannon_10_coef",
+    "det_LT_entropy_log_1_coef",
+    "det_LT_entropy_log_2_coef",
+    "det_LT_entropy_log_3_coef",
+    "det_LT_entropy_log_4_coef",
+    "det_LT_entropy_log_5_coef",
+    "det_LT_entropy_log_6_coef",
+    "det_LT_entropy_log_7_coef",
+    "det_LT_entropy_log_8_coef",
+    "det_LT_entropy_log_9_coef",
+    "det_LT_entropy_log_10_coef",
+    "det_LT_TKEO_mean_1_coef",
+    "det_LT_TKEO_mean_2_coef",
+    "det_LT_TKEO_mean_3_coef",
+    "det_LT_TKEO_mean_4_coef",
+    "det_LT_TKEO_mean_5_coef",
+    "det_LT_TKEO_mean_6_coef",
+    "det_LT_TKEO_mean_7_coef",
+    "det_LT_TKEO_mean_8_coef",
+    "det_LT_TKEO_mean_9_coef",
+    "det_LT_TKEO_mean_10_coef",
+    "det_LT_TKEO_std_1_coef",
+    "det_LT_TKEO_std_2_coef",
+    "det_LT_TKEO_std_3_coef",
+    "det_LT_TKEO_std_4_coef",
+    "det_LT_TKEO_std_5_coef",
+    "det_LT_TKEO_std_6_coef",
+    "det_LT_TKEO_std_7_coef",
+    "det_LT_TKEO_std_8_coef",
+    "det_LT_TKEO_std_9_coef",
+    "det_LT_TKEO_std_10_coef",
+    "app_LT_entropy_shannon_1_coef",
+    "app_LT_entropy_shannon_2_coef",
+    "app_LT_entropy_shannon_3_coef",
+    "app_LT_entropy_shannon_4_coef",
+    "app_LT_entropy_shannon_5_coef",
+    "app_LT_entropy_shannon_6_coef",
+    "app_LT_entropy_shannon_7_coef",
+    "app_LT_entropy_shannon_8_coef",
+    "app_LT_entropy_shannon_9_coef",
+    "app_LT_entropy_shannon_10_coef",
+    "app_LT_entropy_log_1_coef",
+    "app_LT_entropy_log_2_coef",
+    "app_LT_entropy_log_3_coef",
+    "app_LT_entropy_log_4_coef",
+    "app_LT_entropy_log_5_coef",
+    "app_LT_entropy_log_6_coef",
+    "app_LT_entropy_log_7_coef",
+    "app_LT_entropy_log_8_coef",
+    "app_LT_entropy_log_9_coef",
+    "app_LT_entropy_log_10_coef",
+    "app_LT_TKEO_mean_1_coef",
+    "app_LT_TKEO_mean_2_coef",
+    "app_LT_TKEO_mean_3_coef",
+    "app_LT_TKEO_mean_4_coef",
+    "app_LT_TKEO_mean_5_coef",
+    "app_LT_TKEO_mean_6_coef",
+    "app_LT_TKEO_mean_7_coef",
+    "app_LT_TKEO_mean_8_coef",
+    "app_LT_TKEO_mean_9_coef",
+    "app_LT_TKEO_mean_10_coef",
+    "app_LT_TKEO_std_1_coef",
+    "app_LT_TKEO_std_2_coef",
+    "app_LT_TKEO_std_3_coef",
+    "app_LT_TKEO_std_4_coef",
+    "app_LT_TKEO_std_5_coef",
+    "app_LT_TKEO_std_6_coef",
+    "app_LT_TKEO_std_7_coef",
+    "app_LT_TKEO_std_8_coef",
+    "app_LT_TKEO_std_9_coef",
+    "app_LT_TKEO_std_10_coef",
+    "tqwt_energy_dec_1",
+    "tqwt_energy_dec_2",
+    "tqwt_energy_dec_3",
+    "tqwt_energy_dec_4",
+    "tqwt_energy_dec_5",
+    "tqwt_energy_dec_6",
+    "tqwt_energy_dec_7",
+    "tqwt_energy_dec_8",
+    "tqwt_energy_dec_9",
+    "tqwt_energy_dec_10",
+    "tqwt_energy_dec_11",
+    "tqwt_energy_dec_12",
+    "tqwt_energy_dec_13",
+    "tqwt_energy_dec_14",
+    "tqwt_energy_dec_15",
+    "tqwt_energy_dec_16",
+    "tqwt_energy_dec_17",
+    "tqwt_energy_dec_18",
+    "tqwt_energy_dec_19",
+    "tqwt_energy_dec_20",
+    "tqwt_energy_dec_21",
+    "tqwt_energy_dec_22",
+    "tqwt_energy_dec_23",
+    "tqwt_energy_dec_24",
+    "tqwt_energy_dec_25",
+    "tqwt_energy_dec_26",
+    "tqwt_energy_dec_27",
+    "tqwt_energy_dec_28",
+    "tqwt_energy_dec_29",
+    "tqwt_energy_dec_30",
+    "tqwt_energy_dec_31",
+    "tqwt_energy_dec_32",
+    "tqwt_energy_dec_33",
+    "tqwt_energy_dec_34",
+    "tqwt_energy_dec_35",
+    "tqwt_energy_dec_36",
+    "tqwt_entropy_shannon_dec_1",
+    "tqwt_entropy_shannon_dec_2",
+    "tqwt_entropy_shannon_dec_3",
+    "tqwt_entropy_shannon_dec_4",
+    "tqwt_entropy_shannon_dec_5",
+    "tqwt_entropy_shannon_dec_6",
+    "tqwt_entropy_shannon_dec_7",
+    "tqwt_entropy_shannon_dec_8",
+    "tqwt_entropy_shannon_dec_9",
+    "tqwt_entropy_shannon_dec_10",
+    "tqwt_entropy_shannon_dec_11",
+    "tqwt_entropy_shannon_dec_12",
+    "tqwt_entropy_shannon_dec_13",
+    "tqwt_entropy_shannon_dec_14",
+    "tqwt_entropy_shannon_dec_15",
+    "tqwt_entropy_shannon_dec_16",
+    "tqwt_entropy_shannon_dec_17",
+    "tqwt_entropy_shannon_dec_18",
+    "tqwt_entropy_shannon_dec_19",
+    "tqwt_entropy_shannon_dec_20",
+    "tqwt_entropy_shannon_dec_21",
+    "tqwt_entropy_shannon_dec_22",
+    "tqwt_entropy_shannon_dec_23",
+    "tqwt_entropy_shannon_dec_24",
+    "tqwt_entropy_shannon_dec_25",
+    "tqwt_entropy_shannon_dec_26",
+    "tqwt_entropy_shannon_dec_27",
+    "tqwt_entropy_shannon_dec_28",
+    "tqwt_entropy_shannon_dec_29",
+    "tqwt_entropy_shannon_dec_30",
+    "tqwt_entropy_shannon_dec_31",
+    "tqwt_entropy_shannon_dec_32",
+    "tqwt_entropy_shannon_dec_33",
+    "tqwt_entropy_shannon_dec_34",
+    "tqwt_entropy_shannon_dec_35",
+    "tqwt_entropy_shannon_dec_36",
+    "tqwt_entropy_log_dec_1",
+    "tqwt_entropy_log_dec_2",
+    "tqwt_entropy_log_dec_3",
+    "tqwt_entropy_log_dec_4",
+    "tqwt_entropy_log_dec_5",
+    "tqwt_entropy_log_dec_6",
+    "tqwt_entropy_log_dec_7",
+    "tqwt_entropy_log_dec_8",
+    "tqwt_entropy_log_dec_9",
+    "tqwt_entropy_log_dec_10",
+    "tqwt_entropy_log_dec_11",
+    "tqwt_entropy_log_dec_12",
+    "tqwt_entropy_log_dec_13",
+    "tqwt_entropy_log_dec_14",
+    "tqwt_entropy_log_dec_15",
+    "tqwt_entropy_log_dec_16",
+    "tqwt_entropy_log_dec_17",
+    "tqwt_entropy_log_dec_18",
+    "tqwt_entropy_log_dec_19",
+    "tqwt_entropy_log_dec_20",
+    "tqwt_entropy_log_dec_21",
+    "tqwt_entropy_log_dec_22",
+    "tqwt_entropy_log_dec_23",
+    "tqwt_entropy_log_dec_24",
+    "tqwt_entropy_log_dec_25",
+    "tqwt_entropy_log_dec_26",
+    "tqwt_entropy_log_dec_27",
+    "tqwt_entropy_log_dec_28",
+    "tqwt_entropy_log_dec_29",
+    "tqwt_entropy_log_dec_30",
+    "tqwt_entropy_log_dec_31",
+    "tqwt_entropy_log_dec_32",
+    "tqwt_entropy_log_dec_33",
+    "tqwt_entropy_log_dec_34",
+    "tqwt_entropy_log_dec_35",
+    "tqwt_entropy_log_dec_36",
+    "tqwt_TKEO_mean_dec_1",
+    "tqwt_TKEO_mean_dec_2",
+    "tqwt_TKEO_mean_dec_3",
+    "tqwt_TKEO_mean_dec_4",
+    "tqwt_TKEO_mean_dec_5",
+    "tqwt_TKEO_mean_dec_6",
+    "tqwt_TKEO_mean_dec_7",
+    "tqwt_TKEO_mean_dec_8",
+    "tqwt_TKEO_mean_dec_9",
+    "tqwt_TKEO_mean_dec_10",
+    "tqwt_TKEO_mean_dec_11",
+    "tqwt_TKEO_mean_dec_12",
+    "tqwt_TKEO_mean_dec_13",
+    "tqwt_TKEO_mean_dec_14",
+    "tqwt_TKEO_mean_dec_15",
+    "tqwt_TKEO_mean_dec_16",
+    "tqwt_TKEO_mean_dec_17",
+    "tqwt_TKEO_mean_dec_18",
+    "tqwt_TKEO_mean_dec_19",
+    "tqwt_TKEO_mean_dec_20",
+    "tqwt_TKEO_mean_dec_21",
+    "tqwt_TKEO_mean_dec_22",
+    "tqwt_TKEO_mean_dec_23",
+    "tqwt_TKEO_mean_dec_24",
+    "tqwt_TKEO_mean_dec_25",
+    "tqwt_TKEO_mean_dec_26",
+    "tqwt_TKEO_mean_dec_27",
+    "tqwt_TKEO_mean_dec_28",
+    "tqwt_TKEO_mean_dec_29",
+    "tqwt_TKEO_mean_dec_30",
+    "tqwt_TKEO_mean_dec_31",
+    "tqwt_TKEO_mean_dec_32",
+    "tqwt_TKEO_mean_dec_33",
+    "tqwt_TKEO_mean_dec_34",
+    "tqwt_TKEO_mean_dec_35",
+    "tqwt_TKEO_mean_dec_36",
+    "tqwt_TKEO_std_dec_1",
+    "tqwt_TKEO_std_dec_2",
+    "tqwt_TKEO_std_dec_3",
+    "tqwt_TKEO_std_dec_4",
+    "tqwt_TKEO_std_dec_5",
+    "tqwt_TKEO_std_dec_6",
+    "tqwt_TKEO_std_dec_7",
+    "tqwt_TKEO_std_dec_8",
+    "tqwt_TKEO_std_dec_9",
+    "tqwt_TKEO_std_dec_10",
+    "tqwt_TKEO_std_dec_11",
+    "tqwt_TKEO_std_dec_12",
+    "tqwt_TKEO_std_dec_13",
+    "tqwt_TKEO_std_dec_14",
+    "tqwt_TKEO_std_dec_15",
+    "tqwt_TKEO_std_dec_16",
+    "tqwt_TKEO_std_dec_17",
+    "tqwt_TKEO_std_dec_18",
+    "tqwt_TKEO_std_dec_19",
+    "tqwt_TKEO_std_dec_20",
+    "tqwt_TKEO_std_dec_21",
+    "tqwt_TKEO_std_dec_22",
+    "tqwt_TKEO_std_dec_23",
+    "tqwt_TKEO_std_dec_24",
+    "tqwt_TKEO_std_dec_25",
+    "tqwt_TKEO_std_dec_26",
+    "tqwt_TKEO_std_dec_27",
+    "tqwt_TKEO_std_dec_28",
+    "tqwt_TKEO_std_dec_29",
+    "tqwt_TKEO_std_dec_30",
+    "tqwt_TKEO_std_dec_31",
+    "tqwt_TKEO_std_dec_32",
+    "tqwt_TKEO_std_dec_33",
+    "tqwt_TKEO_std_dec_34",
+    "tqwt_TKEO_std_dec_35",
+    "tqwt_TKEO_std_dec_36",
+    "tqwt_medianValue_dec_1",
+    "tqwt_medianValue_dec_2",
+    "tqwt_medianValue_dec_3",
+    "tqwt_medianValue_dec_4",
+    "tqwt_medianValue_dec_5",
+    "tqwt_medianValue_dec_6",
+    "tqwt_medianValue_dec_7",
+    "tqwt_medianValue_dec_8",
+    "tqwt_medianValue_dec_9",
+    "tqwt_medianValue_dec_10",
+    "tqwt_medianValue_dec_11",
+    "tqwt_medianValue_dec_12",
+    "tqwt_medianValue_dec_13",
+    "tqwt_medianValue_dec_14",
+    "tqwt_medianValue_dec_15",
+    "tqwt_medianValue_dec_16",
+    "tqwt_medianValue_dec_17",
+    "tqwt_medianValue_dec_18",
+    "tqwt_medianValue_dec_19",
+    "tqwt_medianValue_dec_20",
+    "tqwt_medianValue_dec_21",
+    "tqwt_medianValue_dec_22",
+    "tqwt_medianValue_dec_23",
+    "tqwt_medianValue_dec_24",
+    "tqwt_medianValue_dec_25",
+    "tqwt_medianValue_dec_26",
+    "tqwt_medianValue_dec_27",
+    "tqwt_medianValue_dec_28",
+    "tqwt_medianValue_dec_29",
+    "tqwt_medianValue_dec_30",
+    "tqwt_medianValue_dec_31",
+    "tqwt_medianValue_dec_32",
+    "tqwt_medianValue_dec_33",
+    "tqwt_medianValue_dec_34",
+    "tqwt_medianValue_dec_35",
+    "tqwt_medianValue_dec_36",
+    "tqwt_meanValue_dec_1",
+    "tqwt_meanValue_dec_2",
+    "tqwt_meanValue_dec_3",
+    "tqwt_meanValue_dec_4",
+    "tqwt_meanValue_dec_5",
+    "tqwt_meanValue_dec_6",
+    "tqwt_meanValue_dec_7",
+    "tqwt_meanValue_dec_8",
+    "tqwt_meanValue_dec_9",
+    "tqwt_meanValue_dec_10",
+    "tqwt_meanValue_dec_11",
+    "tqwt_meanValue_dec_12",
+    "tqwt_meanValue_dec_13",
+    "tqwt_meanValue_dec_14",
+    "tqwt_meanValue_dec_15",
+    "tqwt_meanValue_dec_16",
+    "tqwt_meanValue_dec_17",
+    "tqwt_meanValue_dec_18",
+    "tqwt_meanValue_dec_19",
+    "tqwt_meanValue_dec_20",
+    "tqwt_meanValue_dec_21",
+    "tqwt_meanValue_dec_22",
+    "tqwt_meanValue_dec_23",
+    "tqwt_meanValue_dec_24",
+    "tqwt_meanValue_dec_25",
+    "tqwt_meanValue_dec_26",
+    "tqwt_meanValue_dec_27",
+    "tqwt_meanValue_dec_28",
+    "tqwt_meanValue_dec_29",
+    "tqwt_meanValue_dec_30",
+    "tqwt_meanValue_dec_31",
+    "tqwt_meanValue_dec_32",
+    "tqwt_meanValue_dec_33",
+    "tqwt_meanValue_dec_34",
+    "tqwt_meanValue_dec_35",
+    "tqwt_meanValue_dec_36",
+    "tqwt_stdValue_dec_1",
+    "tqwt_stdValue_dec_2",
+    "tqwt_stdValue_dec_3",
+    "tqwt_stdValue_dec_4",
+    "tqwt_stdValue_dec_5",
+    "tqwt_stdValue_dec_6",
+    "tqwt_stdValue_dec_7",
+    "tqwt_stdValue_dec_8",
+    "tqwt_stdValue_dec_9",
+    "tqwt_stdValue_dec_10",
+    "tqwt_stdValue_dec_11",
+    "tqwt_stdValue_dec_12",
+    "tqwt_stdValue_dec_13",
+    "tqwt_stdValue_dec_14",
+    "tqwt_stdValue_dec_15",
+    "tqwt_stdValue_dec_16",
+    "tqwt_stdValue_dec_17",
+    "tqwt_stdValue_dec_18",
+    "tqwt_stdValue_dec_19",
+    "tqwt_stdValue_dec_20",
+    "tqwt_stdValue_dec_21",
+    "tqwt_stdValue_dec_22",
+    "tqwt_stdValue_dec_23",
+    "tqwt_stdValue_dec_24",
+    "tqwt_stdValue_dec_25",
+    "tqwt_stdValue_dec_26",
+    "tqwt_stdValue_dec_27",
+    "tqwt_stdValue_dec_28",
+    "tqwt_stdValue_dec_29",
+    "tqwt_stdValue_dec_30",
+    "tqwt_stdValue_dec_31",
+    "tqwt_stdValue_dec_32",
+    "tqwt_stdValue_dec_33",
+    "tqwt_stdValue_dec_34",
+    "tqwt_stdValue_dec_35",
+    "tqwt_stdValue_dec_36",
+    "tqwt_minValue_dec_1",
+    "tqwt_minValue_dec_2",
+    "tqwt_minValue_dec_3",
+    "tqwt_minValue_dec_4",
+    "tqwt_minValue_dec_5",
+    "tqwt_minValue_dec_6",
+    "tqwt_minValue_dec_7",
+    "tqwt_minValue_dec_8",
+    "tqwt_minValue_dec_9",
+    "tqwt_minValue_dec_10",
+    "tqwt_minValue_dec_11",
+    "tqwt_minValue_dec_12",
+    "tqwt_minValue_dec_13",
+    "tqwt_minValue_dec_14",
+    "tqwt_minValue_dec_15",
+    "tqwt_minValue_dec_16",
+    "tqwt_minValue_dec_17",
+    "tqwt_minValue_dec_18",
+    "tqwt_minValue_dec_19",
+    "tqwt_minValue_dec_20",
+    "tqwt_minValue_dec_21",
+    "tqwt_minValue_dec_22",
+    "tqwt_minValue_dec_23",
+    "tqwt_minValue_dec_24",
+    "tqwt_minValue_dec_25",
+    "tqwt_minValue_dec_26",
+    "tqwt_minValue_dec_27",
+    "tqwt_minValue_dec_28",
+    "tqwt_minValue_dec_29",
+    "tqwt_minValue_dec_30",
+    "tqwt_minValue_dec_31",
+    "tqwt_minValue_dec_32",
+    "tqwt_minValue_dec_33",
+    "tqwt_minValue_dec_34",
+    "tqwt_minValue_dec_35",
+    "tqwt_minValue_dec_36",
+    "tqwt_maxValue_dec_1",
+    "tqwt_maxValue_dec_2",
+    "tqwt_maxValue_dec_3",
+    "tqwt_maxValue_dec_4",
+    "tqwt_maxValue_dec_5",
+    "tqwt_maxValue_dec_6",
+    "tqwt_maxValue_dec_7",
+    "tqwt_maxValue_dec_8",
+    "tqwt_maxValue_dec_9",
+    "tqwt_maxValue_dec_10",
+    "tqwt_maxValue_dec_11",
+    "tqwt_maxValue_dec_12",
+    "tqwt_maxValue_dec_13",
+    "tqwt_maxValue_dec_14",
+    "tqwt_maxValue_dec_15",
+    "tqwt_maxValue_dec_16",
+    "tqwt_maxValue_dec_17",
+    "tqwt_maxValue_dec_18",
+    "tqwt_maxValue_dec_19",
+    "tqwt_maxValue_dec_20",
+    "tqwt_maxValue_dec_21",
+    "tqwt_maxValue_dec_22",
+    "tqwt_maxValue_dec_23",
+    "tqwt_maxValue_dec_24",
+    "tqwt_maxValue_dec_25",
+    "tqwt_maxValue_dec_26",
+    "tqwt_maxValue_dec_27",
+    "tqwt_maxValue_dec_28",
+    "tqwt_maxValue_dec_29",
+    "tqwt_maxValue_dec_30",
+    "tqwt_maxValue_dec_31",
+    "tqwt_maxValue_dec_32",
+    "tqwt_maxValue_dec_33",
+    "tqwt_maxValue_dec_34",
+    "tqwt_maxValue_dec_35",
+    "tqwt_maxValue_dec_36",
+    "tqwt_skewnessValue_dec_1",
+    "tqwt_skewnessValue_dec_2",
+    "tqwt_skewnessValue_dec_3",
+    "tqwt_skewnessValue_dec_4",
+    "tqwt_skewnessValue_dec_5",
+    "tqwt_skewnessValue_dec_6",
+    "tqwt_skewnessValue_dec_7",
+    "tqwt_skewnessValue_dec_8",
+    "tqwt_skewnessValue_dec_9",
+    "tqwt_skewnessValue_dec_10",
+    "tqwt_skewnessValue_dec_11",
+    "tqwt_skewnessValue_dec_12",
+    "tqwt_skewnessValue_dec_13",
+    "tqwt_skewnessValue_dec_14",
+    "tqwt_skewnessValue_dec_15",
+    "tqwt_skewnessValue_dec_16",
+    "tqwt_skewnessValue_dec_17",
+    "tqwt_skewnessValue_dec_18",
+    "tqwt_skewnessValue_dec_19",
+    "tqwt_skewnessValue_dec_20",
+    "tqwt_skewnessValue_dec_21",
+    "tqwt_skewnessValue_dec_22",
+    "tqwt_skewnessValue_dec_23",
+    "tqwt_skewnessValue_dec_24",
+    "tqwt_skewnessValue_dec_25",
+    "tqwt_skewnessValue_dec_26",
+    "tqwt_skewnessValue_dec_27",
+    "tqwt_skewnessValue_dec_28",
+    "tqwt_skewnessValue_dec_29",
+    "tqwt_skewnessValue_dec_30",
+    "tqwt_skewnessValue_dec_31",
+    "tqwt_skewnessValue_dec_32",
+    "tqwt_skewnessValue_dec_33",
+    "tqwt_skewnessValue_dec_34",
+    "tqwt_skewnessValue_dec_35",
+    "tqwt_skewnessValue_dec_36",
+    "tqwt_kurtosisValue_dec_1",
+    "tqwt_kurtosisValue_dec_2",
+    "tqwt_kurtosisValue_dec_3",
+    "tqwt_kurtosisValue_dec_4",
+    "tqwt_kurtosisValue_dec_5",
+    "tqwt_kurtosisValue_dec_6",
+    "tqwt_kurtosisValue_dec_7",
+    "tqwt_kurtosisValue_dec_8",
+    "tqwt_kurtosisValue_dec_9",
+    "tqwt_kurtosisValue_dec_10",
+    "tqwt_kurtosisValue_dec_11",
+    "tqwt_kurtosisValue_dec_12",
+    "tqwt_kurtosisValue_dec_13",
+    "tqwt_kurtosisValue_dec_14",
+    "tqwt_kurtosisValue_dec_15",
+    "tqwt_kurtosisValue_dec_16",
+    "tqwt_kurtosisValue_dec_17",
+    "tqwt_kurtosisValue_dec_18",
+    "tqwt_kurtosisValue_dec_19",
+    "tqwt_kurtosisValue_dec_20",
+    "tqwt_kurtosisValue_dec_21",
+    "tqwt_kurtosisValue_dec_22",
+    "tqwt_kurtosisValue_dec_23",
+    "tqwt_kurtosisValue_dec_24",
+    "tqwt_kurtosisValue_dec_25",
+    "tqwt_kurtosisValue_dec_26",
+    "tqwt_kurtosisValue_dec_27",
+    "tqwt_kurtosisValue_dec_28",
+    "tqwt_kurtosisValue_dec_29",
+    "tqwt_kurtosisValue_dec_30",
+    "tqwt_kurtosisValue_dec_31",
+    "tqwt_kurtosisValue_dec_32",
+    "tqwt_kurtosisValue_dec_33",
+    "tqwt_kurtosisValue_dec_34",
+    "tqwt_kurtosisValue_dec_35",
+    "tqwt_kurtosisValue_dec_36"
+  ],
+  "feature_baselines": {
+    "PPE": {
+      "mean": 0.743781,
+      "std": 0.171974,
+      "median": 0.809655,
+      "q05": 0.287537,
+      "q95": 0.859048
+    },
+    "DFA": {
+      "mean": 0.696429,
+      "std": 0.06756,
+      "median": 0.6961,
+      "q05": 0.581139,
+      "q95": 0.809195
+    },
+    "RPDE": {
+      "mean": 0.487044,
+      "std": 0.139056,
+      "median": 0.4854,
+      "q05": 0.275637,
+      "q95": 0.70782
+    },
+    "numPulses": {
+      "mean": 325.660985,
+      "std": 100.797749,
+      "median": 320.0,
+      "q05": 181.1,
+      "q95": 493.0
+    },
+    "numPeriodsPulses": {
+      "mean": 324.359848,
+      "std": 100.975616,
+      "median": 318.5,
+      "q05": 178.0,
+      "q95": 492.0
+    },
+    "meanPeriodPulses": {
+      "mean": 0.006328,
+      "std": 0.001842,
+      "median": 0.006014,
+      "q05": 0.003869,
+      "q95": 0.009903
+    },
+    "stdDevPeriodPulses": {
+      "mean": 0.000367,
+      "std": 0.000707,
+      "median": 7.5e-05,
+      "q05": 2.6e-05,
+      "q95": 0.002242
+    },
+    "locPctJitter": {
+      "mean": 0.002328,
+      "std": 0.002707,
+      "median": 0.001495,
+      "q05": 0.000547,
+      "q95": 0.007468
+    },
+    "locAbsJitter": {
+      "mean": 1.7e-05,
+      "std": 2.4e-05,
+      "median": 9e-06,
+      "q05": 2e-06,
+      "q95": 5.5e-05
+    },
+    "rapJitter": {
+      "mean": 0.000605,
+      "std": 0.001036,
+      "median": 0.00028,
+      "q05": 7e-05,
+      "q95": 0.002038
+    },
+    "ppq5Jitter": {
+      "mean": 0.001162,
+      "std": 0.001772,
+      "median": 0.00064,
+      "q05": 0.00019,
+      "q95": 0.003624
+    },
+    "ddpJitter": {
+      "mean": 0.001816,
+      "std": 0.003109,
+      "median": 0.00084,
+      "q05": 0.00021,
+      "q95": 0.006112
+    },
+    "locShimmer": {
+      "mean": 0.067648,
+      "std": 0.043012,
+      "median": 0.05664,
+      "q05": 0.019331,
+      "q95": 0.149989
+    },
+    "locDbShimmer": {
+      "mean": 0.607964,
+      "std": 0.382941,
+      "median": 0.519,
+      "q05": 0.1697,
+      "q95": 1.34265
+    },
+    "apq3Shimmer": {
+      "mean": 0.03424,
+      "std": 0.022426,
+      "median": 0.02837,
+      "q05": 0.009402,
+      "q95": 0.07962
+    },
+    "apq5Shimmer": {
+      "mean": 0.041136,
+      "std": 0.026874,
+      "median": 0.034005,
+      "q05": 0.011454,
+      "q95": 0.09382
+    },
+    "apq11Shimmer": {
+      "mean": 0.055774,
+      "std": 0.033876,
+      "median": 0.048045,
+      "q05": 0.01722,
+      "q95": 0.11538
+    },
+    "ddaShimmer": {
+      "mean": 0.102721,
+      "std": 0.067278,
+      "median": 0.08511,
+      "q05": 0.028203,
+      "q95": 0.238858
+    },
+    "meanAutoCorrHarmonicity": {
+      "mean": 0.96167,
+      "std": 0.063084,
+      "median": 0.984001,
+      "q05": 0.838773,
+      "q95": 0.997536
+    },
+    "meanNoiseToHarmHarmonicity": {
+      "mean": 0.051142,
+      "std": 0.104838,
+      "median": 0.016551,
+      "q05": 0.002475,
+      "q95": 0.231293
+    },
+    "meanHarmToNoiseHarmonicity": {
+      "mean": 18.905373,
+      "std": 5.641177,
+      "median": 19.2785,
+      "q05": 8.92515,
+      "q95": 27.5583
+    },
+    "minIntensity": {
+      "mean": 70.876281,
+      "std": 8.869212,
+      "median": 74.11185,
+      "q05": 52.39142,
+      "q95": 78.821342
+    },
+    "maxIntensity": {
+      "mean": 76.186012,
+      "std": 6.30538,
+      "median": 78.644642,
+      "q05": 63.610214,
+      "q95": 82.116923
+    },
+    "meanIntensity": {
+      "mean": 74.06681,
+      "std": 6.858316,
+      "median": 76.827549,
+      "q05": 60.851997,
+      "q95": 80.360556
+    },
+    "f1": {
+      "mean": 652.072964,
+      "std": 131.049414,
+      "median": 641.987979,
+      "q05": 441.568108,
+      "q95": 877.012546
+    },
+    "f2": {
+      "mean": 1240.679062,
+      "std": 173.004082,
+      "median": 1224.373651,
+      "q05": 1005.389959,
+      "q95": 1544.22625
+    },
+    "f3": {
+      "mean": 2580.38738,
+      "std": 391.545502,
+      "median": 2639.215588,
+      "q05": 1748.484792,
+      "q95": 3128.227935
+    },
+    "f4": {
+      "mean": 3561.953595,
+      "std": 346.927967,
+      "median": 3552.024197,
+      "q05": 3034.124095,
+      "q95": 4123.03625
+    },
+    "b1": {
+      "mean": 206.859941,
+      "std": 314.202566,
+      "median": 137.336135,
+      "q05": 41.737046,
+      "q95": 501.706959
+    },
+    "b2": {
+      "mean": 284.708825,
+      "std": 457.502068,
+      "median": 154.152534,
+      "q05": 53.496808,
+      "q95": 880.723463
+    },
+    "b3": {
+      "mean": 512.39494,
+      "std": 695.325568,
+      "median": 263.453045,
+      "q05": 67.60934,
+      "q95": 1942.328451
+    },
+    "b4": {
+      "mean": 508.744999,
+      "std": 684.202994,
+      "median": 310.097222,
+      "q05": 85.820339,
+      "q95": 1586.850885
+    },
+    "GQ_prc5_95": {
+      "mean": 0.907199,
+      "std": 0.143075,
+      "median": 1.0,
+      "q05": 0.598038,
+      "q95": 1.0
+    },
+    "GQ_std_cycle_open": {
+      "mean": 32.089195,
+      "std": 31.233658,
+      "median": 18.7098,
+      "q05": 4.85654,
+      "q95": 94.10668
+    },
+    "GQ_std_cycle_closed": {
+      "mean": 4.393717,
+      "std": 7.437284,
+      "median": 0.0,
+      "q05": 0.0,
+      "q95": 22.72706
+    },
+    "GNE_mean": {
+      "mean": 1.113814,
+      "std": 0.374476,
+      "median": 1.0453,
+      "q05": 0.744516,
+      "q95": 1.64611
+    },
+    "GNE_std": {
+      "mean": 0.217989,
+      "std": 0.137867,
+      "median": 0.18482,
+      "q05": 0.074482,
+      "q95": 0.477056
+    },
+    "GNE_SNR_TKEO": {
+      "mean": 0.146433,
+      "std": 0.068603,
+      "median": 0.13731,
+      "q05": 0.094825,
+      "q95": 0.211034
+    },
+    "GNE_SNR_SEO": {
+      "mean": 1559237.614297,
+      "std": 342505.369217,
+      "median": 1582773.8085,
+      "q05": 936742.680805,
+      "q95": 2096379.37495
+    },
+    "GNE_NSR_TKEO": {
+      "mean": 1.640501,
+      "std": 0.071098,
+      "median": 1.6352,
+      "q05": 1.5504,
+      "q95": 1.73835
+    },
+    "GNE_NSR_SEO": {
+      "mean": 3.022121,
+      "std": 0.049563,
+      "median": 3.0263,
+      "q05": 2.929505,
+      "q95": 3.093525
+    },
+    "VFER_mean": {
+      "mean": 0.001859,
+      "std": 0.002739,
+      "median": 0.001017,
+      "q05": 0.000158,
+      "q95": 0.006314
+    },
+    "VFER_std": {
+      "mean": 0.001509,
+      "std": 0.001975,
+      "median": 0.000754,
+      "q05": 0.000134,
+      "q95": 0.005577
+    },
+    "VFER_entropy": {
+      "mean": 4.169423,
+      "std": 6.535583,
+      "median": 2.20915,
+      "q05": 0.306848,
+      "q95": 14.97269
+    },
+    "VFER_SNR_TKEO": {
+      "mean": 101.144135,
+      "std": 120.50528,
+      "median": 61.1211,
+      "q05": 7.497805,
+      "q95": 334.847095
+    },
+    "VFER_SNR_SEO": {
+      "mean": 255.485276,
+      "std": 297.127467,
+      "median": 163.52595,
+      "q05": 43.555945,
+      "q95": 886.44164
+    },
+    "VFER_NSR_TKEO": {
+      "mean": 1.230193,
+      "std": 0.074478,
+      "median": 1.2322,
+      "q05": 1.10438,
+      "q95": 1.349665
+    },
+    "VFER_NSR_SEO": {
+      "mean": 1.268467,
+      "std": 0.087386,
+      "median": 1.2646,
+      "q05": 1.144205,
+      "q95": 1.419195
+    },
+    "IMF_SNR_SEO": {
+      "mean": 48.512217,
+      "std": 99.719498,
+      "median": 15.01655,
+      "q05": 0.657855,
+      "q95": 226.449625
+    },
+    "IMF_SNR_TKEO": {
+      "mean": 2.12689,
+      "std": 2.348803,
+      "median": 1.4388,
+      "q05": 0.101088,
+      "q95": 7.00135
+    },
+    "IMF_SNR_entropy": {
+      "mean": 11.554447,
+      "std": 10.520779,
+      "median": 8.65775,
+      "q05": 1.23474,
+      "q95": 33.59795
+    },
+    "IMF_NSR_SEO": {
+      "mean": 0.207949,
+      "std": 0.063378,
+      "median": 0.199325,
+      "q05": 0.116448,
+      "q95": 0.312615
+    },
+    "IMF_NSR_TKEO": {
+      "mean": 12.720415,
+      "std": 10.731526,
+      "median": 9.3735,
+      "q05": 4.570095,
+      "q95": 32.0707
+    },
+    "IMF_NSR_entropy": {
+      "mean": 0.179148,
+      "std": 0.03333,
+      "median": 0.176805,
+      "q05": 0.127574,
+      "q95": 0.235023
+    },
+    "mean_Log_energy": {
+      "mean": 9.835229,
+      "std": 0.532636,
+      "median": 9.91615,
+      "q05": 8.90469,
+      "q95": 10.505455
+    },
+    "mean_MFCC_0th_coef": {
+      "mean": 14.955173,
+      "std": 2.263752,
+      "median": 15.09875,
+      "q05": 10.655725,
+      "q95": 18.3104
+    },
+    "mean_MFCC_1st_coef": {
+      "mean": 6.320691,
+      "std": 1.651594,
+      "median": 6.4085,
+      "q05": 3.324005,
+      "q95": 8.740045
+    },
+    "mean_MFCC_2nd_coef": {
+      "mean": 1.187295,
+      "std": 1.637511,
+      "median": 1.26215,
+      "q05": -1.75333,
+      "q95": 3.63025
+    },
+    "mean_MFCC_3rd_coef": {
+      "mean": 0.177074,
+      "std": 1.584993,
+      "median": 0.077693,
+      "q05": -2.32585,
+      "q95": 2.858185
+    },
+    "mean_MFCC_4th_coef": {
+      "mean": -1.401393,
+      "std": 1.260813,
+      "median": -1.3328,
+      "q05": -3.515465,
+      "q95": 0.486359
+    },
+    "mean_MFCC_5th_coef": {
+      "mean": -0.875356,
+      "std": 1.076446,
+      "median": -0.93552,
+      "q05": -2.542525,
+      "q95": 0.921775
+    },
+    "mean_MFCC_6th_coef": {
+      "mean": -1.208257,
+      "std": 0.791878,
+      "median": -1.197,
+      "q05": -2.56747,
+      "q95": 0.014607
+    },
+    "mean_MFCC_7th_coef": {
+      "mean": 0.127898,
+      "std": 0.80918,
+      "median": 0.139495,
+      "q05": -1.140885,
+      "q95": 1.34693
+    },
+    "mean_MFCC_8th_coef": {
+      "mean": 0.430795,
+      "std": 0.856702,
+      "median": 0.42549,
+      "q05": -0.986458,
+      "q95": 1.80277
+    },
+    "mean_MFCC_9th_coef": {
+      "mean": 0.060937,
+      "std": 0.83266,
+      "median": 0.076651,
+      "q05": -1.325375,
+      "q95": 1.391585
+    },
+    "mean_MFCC_10th_coef": {
+      "mean": -0.688971,
+      "std": 0.715978,
+      "median": -0.710045,
+      "q05": -1.82648,
+      "q95": 0.547652
+    },
+    "mean_MFCC_11th_coef": {
+      "mean": -0.30109,
+      "std": 0.600065,
+      "median": -0.311835,
+      "q05": -1.27183,
+      "q95": 0.679211
+    },
+    "mean_MFCC_12th_coef": {
+      "mean": -0.118459,
+      "std": 0.636172,
+      "median": -0.15481,
+      "q05": -1.110845,
+      "q95": 0.979637
+    },
+    "mean_delta_log_energy": {
+      "mean": -0.001438,
+      "std": 0.005388,
+      "median": -0.000979,
+      "q05": -0.00718,
+      "q95": 0.002652
+    },
+    "mean_0th_delta": {
+      "mean": -0.003823,
+      "std": 0.012647,
+      "median": -0.002975,
+      "q05": -0.018677,
+      "q95": 0.009488
+    },
+    "mean_1st_delta": {
+      "mean": -0.000695,
+      "std": 0.005223,
+      "median": -0.000364,
+      "q05": -0.008943,
+      "q95": 0.006014
+    },
+    "mean_2nd_delta": {
+      "mean": 0.001022,
+      "std": 0.005082,
+      "median": 0.000622,
+      "q05": -0.006584,
+      "q95": 0.009477
+    },
+    "mean_3rd_delta": {
+      "mean": 0.000618,
+      "std": 0.004162,
+      "median": 0.000566,
+      "q05": -0.005738,
+      "q95": 0.007521
+    },
+    "mean_4th_delta": {
+      "mean": 0.000191,
+      "std": 0.003412,
+      "median": 9e-05,
+      "q05": -0.004877,
+      "q95": 0.005421
+    },
+    "mean_5th_delta": {
+      "mean": 0.000226,
+      "std": 0.003497,
+      "median": -8.4e-05,
+      "q05": -0.00504,
+      "q95": 0.005921
+    },
+    "mean_6th_delta": {
+      "mean": 0.000838,
+      "std": 0.003749,
+      "median": 0.000697,
+      "q05": -0.004797,
+      "q95": 0.006389
+    },
+    "mean_7th_delta": {
+      "mean": 3e-05,
+      "std": 0.002873,
+      "median": -8.4e-05,
+      "q05": -0.004155,
+      "q95": 0.00465
+    },
+    "mean_8th_delta": {
+      "mean": -0.000277,
+      "std": 0.002923,
+      "median": -0.000151,
+      "q05": -0.005203,
+      "q95": 0.004052
+    },
+    "mean_9th_delta": {
+      "mean": 0.000335,
+      "std": 0.002635,
+      "median": 0.000304,
+      "q05": -0.004047,
+      "q95": 0.004156
+    },
+    "mean_10th_delta": {
+      "mean": 0.000121,
+      "std": 0.002665,
+      "median": 2.6e-05,
+      "q05": -0.003923,
+      "q95": 0.004168
+    },
+    "mean_11th_delta": {
+      "mean": 8.6e-05,
+      "std": 0.002552,
+      "median": 2e-06,
+      "q05": -0.003951,
+      "q95": 0.004402
+    },
+    "mean_12th_delta": {
+      "mean": 0.000167,
+      "std": 0.002294,
+      "median": 0.00014,
+      "q05": -0.00337,
+      "q95": 0.004087
+    },
+    "mean_delta_delta_log_energy": {
+      "mean": -2.5e-05,
+      "std": 0.000405,
+      "median": 2e-06,
+      "q05": -0.000422,
+      "q95": 0.000376
+    },
+    "mean_delta_delta_0th": {
+      "mean": -9.1e-05,
+      "std": 0.001091,
+      "median": -8.6e-05,
+      "q05": -0.001596,
+      "q95": 0.001324
+    },
+    "mean_1st_delta_delta": {
+      "mean": 2.2e-05,
+      "std": 0.000777,
+      "median": 3.1e-05,
+      "q05": -0.001149,
+      "q95": 0.001178
+    },
+    "mean_2nd_delta_delta": {
+      "mean": 1.6e-05,
+      "std": 0.000547,
+      "median": 3.6e-05,
+      "q05": -0.000841,
+      "q95": 0.000832
+    },
+    "mean_3rd_delta_delta": {
+      "mean": 7e-06,
+      "std": 0.000515,
+      "median": 1e-06,
+      "q05": -0.000766,
+      "q95": 0.000842
+    },
+    "mean_4th_delta_delta": {
+      "mean": 2.5e-05,
+      "std": 0.000444,
+      "median": 2.3e-05,
+      "q05": -0.000675,
+      "q95": 0.000801
+    },
+    "mean_5th_delta_delta": {
+      "mean": 3e-05,
+      "std": 0.000408,
+      "median": 3.7e-05,
+      "q05": -0.000663,
+      "q95": 0.000645
+    },
+    "mean_6th_delta_delta": {
+      "mean": 1.4e-05,
+      "std": 0.000438,
+      "median": 1.4e-05,
+      "q05": -0.000701,
+      "q95": 0.0007
+    },
+    "mean_7th_delta_delta": {
+      "mean": 1.6e-05,
+      "std": 0.000443,
+      "median": -1.6e-05,
+      "q05": -0.000612,
+      "q95": 0.000657
+    },
+    "mean_8th_delta_delta": {
+      "mean": 8e-06,
+      "std": 0.00036,
+      "median": -1e-06,
+      "q05": -0.000578,
+      "q95": 0.000577
+    },
+    "mean_9th_delta_delta": {
+      "mean": 2.1e-05,
+      "std": 0.000335,
+      "median": 6e-06,
+      "q05": -0.000475,
+      "q95": 0.000551
+    },
+    "mean_10th_delta_delta": {
+      "mean": -2.2e-05,
+      "std": 0.000345,
+      "median": 1e-06,
+      "q05": -0.000623,
+      "q95": 0.000465
+    },
+    "mean_11th_delta_delta": {
+      "mean": 7e-06,
+      "std": 0.000326,
+      "median": 3e-06,
+      "q05": -0.000499,
+      "q95": 0.000528
+    },
+    "mean_12th_delta_delta": {
+      "mean": -4e-06,
+      "std": 0.000298,
+      "median": 5e-06,
+      "q05": -0.000501,
+      "q95": 0.000499
+    },
+    "std_Log_energy": {
+      "mean": 0.287146,
+      "std": 0.328043,
+      "median": 0.222295,
+      "q05": 0.103136,
+      "q95": 0.582049
+    },
+    "std_MFCC_0th_coef": {
+      "mean": 0.906931,
+      "std": 0.669437,
+      "median": 0.75983,
+      "q05": 0.441921,
+      "q95": 2.002595
+    },
+    "std_MFCC_1st_coef": {
+      "mean": 0.588242,
+      "std": 0.327295,
+      "median": 0.51306,
+      "q05": 0.29518,
+      "q95": 1.12845
+    },
+    "std_MFCC_2nd_coef": {
+      "mean": 0.47076,
+      "std": 0.179518,
+      "median": 0.43142,
+      "q05": 0.258586,
+      "q95": 0.824796
+    },
+    "std_MFCC_3rd_coef": {
+      "mean": 0.418035,
+      "std": 0.160029,
+      "median": 0.368905,
+      "q05": 0.235999,
+      "q95": 0.753982
+    },
+    "std_MFCC_4th_coef": {
+      "mean": 0.376542,
+      "std": 0.133527,
+      "median": 0.341125,
+      "q05": 0.222623,
+      "q95": 0.623071
+    },
+    "std_MFCC_5th_coef": {
+      "mean": 0.351162,
+      "std": 0.128335,
+      "median": 0.317575,
+      "q05": 0.20861,
+      "q95": 0.590369
+    },
+    "std_MFCC_6th_coef": {
+      "mean": 0.346737,
+      "std": 0.124305,
+      "median": 0.32143,
+      "q05": 0.207227,
+      "q95": 0.54274
+    },
+    "std_MFCC_7th_coef": {
+      "mean": 0.309832,
+      "std": 0.094131,
+      "median": 0.293375,
+      "q05": 0.19282,
+      "q95": 0.501071
+    },
+    "std_MFCC_8th_coef": {
+      "mean": 0.286186,
+      "std": 0.083599,
+      "median": 0.271685,
+      "q05": 0.173407,
+      "q95": 0.440202
+    },
+    "std_MFCC_9th_coef": {
+      "mean": 0.273362,
+      "std": 0.075684,
+      "median": 0.26071,
+      "q05": 0.173589,
+      "q95": 0.415529
+    },
+    "std_MFCC_10th_coef": {
+      "mean": 0.272105,
+      "std": 0.075004,
+      "median": 0.258615,
+      "q05": 0.169888,
+      "q95": 0.403251
+    },
+    "std_MFCC_11th_coef": {
+      "mean": 0.257404,
+      "std": 0.073732,
+      "median": 0.24093,
+      "q05": 0.170001,
+      "q95": 0.387959
+    },
+    "std_MFCC_12th_coef": {
+      "mean": 0.243746,
+      "std": 0.064541,
+      "median": 0.23502,
+      "q05": 0.155926,
+      "q95": 0.359284
+    },
+    "std_delta_log_energy": {
+      "mean": 0.03828,
+      "std": 0.031691,
+      "median": 0.030717,
+      "q05": 0.012391,
+      "q95": 0.076661
+    },
+    "std_0th_delta": {
+      "mean": 0.110923,
+      "std": 0.062352,
+      "median": 0.095319,
+      "q05": 0.054718,
+      "q95": 0.217254
+    },
+    "std_1st_delta": {
+      "mean": 0.074783,
+      "std": 0.03979,
+      "median": 0.065645,
+      "q05": 0.037367,
+      "q95": 0.147389
+    },
+    "std_2nd_delta": {
+      "mean": 0.060682,
+      "std": 0.02325,
+      "median": 0.055272,
+      "q05": 0.0345,
+      "q95": 0.103204
+    },
+    "std_3rd_delta": {
+      "mean": 0.054771,
+      "std": 0.022008,
+      "median": 0.04794,
+      "q05": 0.03184,
+      "q95": 0.097805
+    },
+    "std_4th_delta": {
+      "mean": 0.050656,
+      "std": 0.018404,
+      "median": 0.045309,
+      "q05": 0.029167,
+      "q95": 0.085422
+    },
+    "std_5th_delta": {
+      "mean": 0.045787,
+      "std": 0.016903,
+      "median": 0.040605,
+      "q05": 0.027753,
+      "q95": 0.078103
+    },
+    "std_6th_delta": {
+      "mean": 0.045051,
+      "std": 0.01493,
+      "median": 0.041403,
+      "q05": 0.027347,
+      "q95": 0.07296
+    },
+    "std_7th_delta": {
+      "mean": 0.041763,
+      "std": 0.013621,
+      "median": 0.038616,
+      "q05": 0.025095,
+      "q95": 0.065777
+    },
+    "std_8th_delta": {
+      "mean": 0.038708,
+      "std": 0.01158,
+      "median": 0.036333,
+      "q05": 0.02317,
+      "q95": 0.061888
+    },
+    "std_9th_delta": {
+      "mean": 0.037063,
+      "std": 0.010913,
+      "median": 0.033784,
+      "q05": 0.023422,
+      "q95": 0.058405
+    },
+    "std_10th_delta": {
+      "mean": 0.036916,
+      "std": 0.011325,
+      "median": 0.034797,
+      "q05": 0.022533,
+      "q95": 0.058111
+    },
+    "std_11th_delta": {
+      "mean": 0.034537,
+      "std": 0.009678,
+      "median": 0.032725,
+      "q05": 0.021741,
+      "q95": 0.053155
+    },
+    "std_12th_delta": {
+      "mean": 0.033054,
+      "std": 0.009563,
+      "median": 0.031093,
+      "q05": 0.020361,
+      "q95": 0.052204
+    },
+    "std_delta_delta_log_energy": {
+      "mean": 0.014295,
+      "std": 0.009798,
+      "median": 0.011687,
+      "q05": 0.004678,
+      "q95": 0.0313
+    },
+    "std_delta_delta_0th": {
+      "mean": 0.047624,
+      "std": 0.023175,
+      "median": 0.042243,
+      "q05": 0.024308,
+      "q95": 0.091848
+    },
+    "std_1st_delta_delta": {
+      "mean": 0.036186,
+      "std": 0.019761,
+      "median": 0.031769,
+      "q05": 0.017586,
+      "q95": 0.065557
+    },
+    "std_2nd_delta_delta": {
+      "mean": 0.027943,
+      "std": 0.011039,
+      "median": 0.025013,
+      "q05": 0.016123,
+      "q95": 0.049247
+    },
+    "std_3rd_delta_delta": {
+      "mean": 0.025946,
+      "std": 0.010536,
+      "median": 0.022547,
+      "q05": 0.015361,
+      "q95": 0.048927
+    },
+    "std_4th_delta_delta": {
+      "mean": 0.024101,
+      "std": 0.009056,
+      "median": 0.021503,
+      "q05": 0.014241,
+      "q95": 0.042115
+    },
+    "std_5th_delta_delta": {
+      "mean": 0.021843,
+      "std": 0.007815,
+      "median": 0.019556,
+      "q05": 0.013623,
+      "q95": 0.037295
+    },
+    "std_6th_delta_delta": {
+      "mean": 0.021242,
+      "std": 0.006717,
+      "median": 0.019261,
+      "q05": 0.013067,
+      "q95": 0.034879
+    },
+    "std_7th_delta_delta": {
+      "mean": 0.019815,
+      "std": 0.006183,
+      "median": 0.018333,
+      "q05": 0.012357,
+      "q95": 0.031649
+    },
+    "std_8th_delta_delta": {
+      "mean": 0.018346,
+      "std": 0.005136,
+      "median": 0.017105,
+      "q05": 0.011583,
+      "q95": 0.028395
+    },
+    "std_9th_delta_delta": {
+      "mean": 0.017736,
+      "std": 0.005069,
+      "median": 0.016538,
+      "q05": 0.011203,
+      "q95": 0.027645
+    },
+    "std_10th_delta_delta": {
+      "mean": 0.01762,
+      "std": 0.005257,
+      "median": 0.016688,
+      "q05": 0.010959,
+      "q95": 0.027933
+    },
+    "std_11th_delta_delta": {
+      "mean": 0.01648,
+      "std": 0.004357,
+      "median": 0.015807,
+      "q05": 0.010412,
+      "q95": 0.025084
+    },
+    "std_12th_delta_delta": {
+      "mean": 0.015773,
+      "std": 0.004325,
+      "median": 0.014851,
+      "q05": 0.009966,
+      "q95": 0.024248
+    },
+    "Ea": {
+      "mean": 99.931436,
+      "std": 0.294054,
+      "median": 99.9987,
+      "q05": 99.66505,
+      "q95": 99.9998
+    },
+    "Ed_1_coef": {
+      "mean": 0.002719,
+      "std": 0.027578,
+      "median": 0.0,
+      "q05": 0.0,
+      "q95": 0.004129
+    },
+    "Ed_2_coef": {
+      "mean": 0.002636,
+      "std": 0.023792,
+      "median": 3e-06,
+      "q05": 1e-06,
+      "q95": 0.007024
+    },
+    "Ed_3_coef": {
+      "mean": 0.002588,
+      "std": 0.022947,
+      "median": 1.3e-05,
+      "q05": 3e-06,
+      "q95": 0.009518
+    },
+    "Ed_4_coef": {
+      "mean": 0.003815,
+      "std": 0.016959,
+      "median": 5.1e-05,
+      "q05": 9e-06,
+      "q95": 0.013305
+    },
+    "Ed_5_coef": {
+      "mean": 0.003223,
+      "std": 0.017011,
+      "median": 5.3e-05,
+      "q05": 9e-06,
+      "q95": 0.015467
+    },
+    "Ed_6_coef": {
+      "mean": 0.004091,
+      "std": 0.017731,
+      "median": 6.6e-05,
+      "q05": 8e-06,
+      "q95": 0.02476
+    },
+    "Ed_7_coef": {
+      "mean": 0.003057,
+      "std": 0.013465,
+      "median": 4e-05,
+      "q05": 4e-06,
+      "q95": 0.016251
+    },
+    "Ed_8_coef": {
+      "mean": 0.013571,
+      "std": 0.072736,
+      "median": 0.000178,
+      "q05": 1.3e-05,
+      "q95": 0.062495
+    },
+    "Ed_9_coef": {
+      "mean": 0.002967,
+      "std": 0.013444,
+      "median": 6.6e-05,
+      "q05": 3e-06,
+      "q95": 0.010299
+    },
+    "Ed_10_coef": {
+      "mean": 0.029895,
+      "std": 0.148854,
+      "median": 0.000663,
+      "q05": 1.9e-05,
+      "q95": 0.066174
+    },
+    "det_entropy_shannon_1_coef": {
+      "mean": -84100.165472,
+      "std": 743706.621947,
+      "median": 3.04585,
+      "q05": -126506.480485,
+      "q95": 11.52796
+    },
+    "det_entropy_shannon_2_coef": {
+      "mean": -87337.652698,
+      "std": 722235.419801,
+      "median": 5.218,
+      "q05": -203977.60715,
+      "q95": 11.305975
+    },
+    "det_entropy_shannon_3_coef": {
+      "mean": -95953.272821,
+      "std": 790827.743582,
+      "median": -75.3684,
+      "q05": -292821.54385,
+      "q95": 5.226175
+    },
+    "det_entropy_shannon_4_coef": {
+      "mean": -152458.477249,
+      "std": 812085.692666,
+      "median": -739.9806,
+      "q05": -702866.1287,
+      "q95": -48.795955
+    },
+    "det_entropy_shannon_5_coef": {
+      "mean": -118268.236851,
+      "std": 580909.261359,
+      "median": -787.75655,
+      "q05": -612741.333375,
+      "q95": -53.99611
+    },
+    "det_entropy_shannon_6_coef": {
+      "mean": -185905.423439,
+      "std": 955044.8803,
+      "median": -1097.549,
+      "q05": -1018061.3295,
+      "q95": -63.635935
+    },
+    "det_entropy_shannon_7_coef": {
+      "mean": -165193.863924,
+      "std": 1248605.751097,
+      "median": -638.00485,
+      "q05": -579959.94037,
+      "q95": -17.68504
+    },
+    "det_entropy_shannon_8_coef": {
+      "mean": -752372.061793,
+      "std": 5773791.946156,
+      "median": -4312.69735,
+      "q05": -2526381.9449,
+      "q95": -160.45883
+    },
+    "det_entropy_shannon_9_coef": {
+      "mean": -107968.445875,
+      "std": 527610.039922,
+      "median": -1150.40725,
+      "q05": -413320.914105,
+      "q95": -9.35884
+    },
+    "det_entropy_shannon_10_coef": {
+      "mean": -1380810.092174,
+      "std": 8389207.392476,
+      "median": -18638.259,
+      "q05": -3769651.0039,
+      "q95": -255.370725
+    },
+    "det_entropy_log_1_coef": {
+      "mean": -592.567171,
+      "std": 228.407766,
+      "median": -623.4419,
+      "q05": -811.31715,
+      "q95": -234.196185
+    },
+    "det_entropy_log_2_coef": {
+      "mean": -159.508083,
+      "std": 114.711132,
+      "median": -177.21765,
+      "q05": -291.300235,
+      "q95": 42.817315
+    },
+    "det_entropy_log_3_coef": {
+      "mean": -21.522387,
+      "std": 65.795012,
+      "median": -32.7846,
+      "q05": -103.063715,
+      "q95": 112.282725
+    },
+    "det_entropy_log_4_coef": {
+      "mean": 30.407054,
+      "std": 46.840123,
+      "median": 23.41585,
+      "q05": -26.482095,
+      "q95": 112.032235
+    },
+    "det_entropy_log_5_coef": {
+      "mean": 19.067543,
+      "std": 38.097928,
+      "median": 12.7067,
+      "q05": -27.632965,
+      "q95": 94.5234
+    },
+    "det_entropy_log_6_coef": {
+      "mean": 8.970782,
+      "std": 33.884247,
+      "median": 1.4693,
+      "q05": -30.936575,
+      "q95": 89.569885
+    },
+    "det_entropy_log_7_coef": {
+      "mean": 1.863671,
+      "std": 34.712213,
+      "median": -4.3575,
+      "q05": -45.914805,
+      "q95": 80.522115
+    },
+    "det_entropy_log_8_coef": {
+      "mean": 15.589736,
+      "std": 34.148304,
+      "median": 11.3989,
+      "q05": -30.407005,
+      "q95": 89.565805
+    },
+    "det_entropy_log_9_coef": {
+      "mean": 11.587468,
+      "std": 36.153214,
+      "median": 7.63185,
+      "q05": -39.99209,
+      "q95": 81.204385
+    },
+    "det_entropy_log_10_coef": {
+      "mean": 31.509025,
+      "std": 38.400576,
+      "median": 28.22625,
+      "q05": -25.876035,
+      "q95": 103.519255
+    },
+    "det_TKEO_mean_1_coef": {
+      "mean": 77.753671,
+      "std": 633.830399,
+      "median": 0.015874,
+      "q05": 0.002012,
+      "q95": 167.186775
+    },
+    "det_TKEO_mean_2_coef": {
+      "mean": 141.959562,
+      "std": 1017.998649,
+      "median": 0.181695,
+      "q05": 0.02851,
+      "q95": 430.95734
+    },
+    "det_TKEO_mean_3_coef": {
+      "mean": 285.256892,
+      "std": 2335.03234,
+      "median": 1.46385,
+      "q05": 0.243937,
+      "q95": 866.44213
+    },
+    "det_TKEO_mean_4_coef": {
+      "mean": 620.136414,
+      "std": 3077.364023,
+      "median": 9.5165,
+      "q05": 1.397265,
+      "q95": 2981.53726
+    },
+    "det_TKEO_mean_5_coef": {
+      "mean": 515.825578,
+      "std": 2235.40389,
+      "median": 11.38285,
+      "q05": 1.41946,
+      "q95": 2841.67155
+    },
+    "det_TKEO_mean_6_coef": {
+      "mean": 942.816541,
+      "std": 4416.32775,
+      "median": 14.71665,
+      "q05": 1.906855,
+      "q95": 5512.427935
+    },
+    "det_TKEO_mean_7_coef": {
+      "mean": 1008.240245,
+      "std": 6303.140955,
+      "median": 12.1068,
+      "q05": 1.122705,
+      "q95": 4271.183265
+    },
+    "det_TKEO_mean_8_coef": {
+      "mean": 5282.601326,
+      "std": 38403.473032,
+      "median": 61.32335,
+      "q05": 3.47275,
+      "q95": 14481.161005
+    },
+    "det_TKEO_mean_9_coef": {
+      "mean": 750.178938,
+      "std": 3382.414491,
+      "median": 19.7969,
+      "q05": 0.847039,
+      "q95": 3399.76356
+    },
+    "det_TKEO_mean_10_coef": {
+      "mean": 9642.402647,
+      "std": 55368.494562,
+      "median": 242.25215,
+      "q05": 6.340235,
+      "q95": 29326.273695
+    },
+    "det_TKEO_std_1_coef": {
+      "mean": 304.431993,
+      "std": 1978.219312,
+      "median": 0.043159,
+      "q05": 0.004066,
+      "q95": 660.19366
+    },
+    "det_TKEO_std_2_coef": {
+      "mean": 431.241388,
+      "std": 2648.096586,
+      "median": 0.38031,
+      "q05": 0.056583,
+      "q95": 1403.60371
+    },
+    "det_TKEO_std_3_coef": {
+      "mean": 581.651869,
+      "std": 3127.50423,
+      "median": 2.35025,
+      "q05": 0.424367,
+      "q95": 2595.51532
+    },
+    "det_TKEO_std_4_coef": {
+      "mean": 1156.867119,
+      "std": 5158.819863,
+      "median": 12.88545,
+      "q05": 2.243065,
+      "q95": 7016.78217
+    },
+    "det_TKEO_std_5_coef": {
+      "mean": 1197.148923,
+      "std": 5302.079101,
+      "median": 20.2276,
+      "q05": 3.16849,
+      "q95": 6244.58427
+    },
+    "det_TKEO_std_6_coef": {
+      "mean": 2214.252319,
+      "std": 10498.082874,
+      "median": 30.7311,
+      "q05": 3.871465,
+      "q95": 13802.49901
+    },
+    "det_TKEO_std_7_coef": {
+      "mean": 2198.880203,
+      "std": 15181.302726,
+      "median": 22.7865,
+      "q05": 1.848685,
+      "q95": 8130.973435
+    },
+    "det_TKEO_std_8_coef": {
+      "mean": 11098.663398,
+      "std": 81327.396478,
+      "median": 131.57375,
+      "q05": 8.97851,
+      "q95": 33777.333985
+    },
+    "det_TKEO_std_9_coef": {
+      "mean": 1524.906191,
+      "std": 6540.281412,
+      "median": 37.8658,
+      "q05": 1.59672,
+      "q95": 6667.881945
+    },
+    "det_TKEO_std_10_coef": {
+      "mean": 18885.627362,
+      "std": 112885.190491,
+      "median": 459.16055,
+      "q05": 11.92141,
+      "q95": 54207.30056
+    },
+    "app_entropy_shannon_1_coef": {
+      "mean": -80960611.484508,
+      "std": 54377107.012315,
+      "median": -68267710.045,
+      "q05": -170584123.065,
+      "q95": -25623028.624
+    },
+    "app_entropy_shannon_2_coef": {
+      "mean": -97173451.903693,
+      "std": 64487505.386728,
+      "median": -81944476.545,
+      "q05": -204202411.725,
+      "q95": -31625350.36
+    },
+    "app_entropy_shannon_3_coef": {
+      "mean": -128299814.396686,
+      "std": 84026596.356684,
+      "median": -108302978.55,
+      "q05": -268224950.525,
+      "q95": -42121843.6565
+    },
+    "app_entropy_shannon_4_coef": {
+      "mean": -185566219.372879,
+      "std": 119928401.214074,
+      "median": -157025564.1,
+      "q05": -385673412.345,
+      "q95": -61232409.037
+    },
+    "app_entropy_shannon_5_coef": {
+      "mean": -301124843.356515,
+      "std": 192540828.650257,
+      "median": -255349464.15,
+      "q05": -622069854.07,
+      "q95": -101520806.7
+    },
+    "app_entropy_shannon_6_coef": {
+      "mean": -538386395.367235,
+      "std": 341560105.888941,
+      "median": -458375448.15,
+      "q05": -1107093867.8,
+      "q95": -177161587.79
+    },
+    "app_entropy_shannon_7_coef": {
+      "mean": -1061671461.198485,
+      "std": 670403374.438592,
+      "median": -904534902.0,
+      "q05": -2178371162.45,
+      "q95": -345937373.44
+    },
+    "app_entropy_shannon_8_coef": {
+      "mean": -2081770919.326137,
+      "std": 1309713173.477561,
+      "median": -1777214520.5,
+      "q05": -4269068437.35,
+      "q95": -677573595.795001
+    },
+    "app_entropy_shannon_9_coef": {
+      "mean": -4342400813.683712,
+      "std": 2724295081.3211,
+      "median": -3710052025.0,
+      "q05": -8893082489.65,
+      "q95": -1418090590.150001
+    },
+    "app_entropy_shannon_10_coef": {
+      "mean": -9040775861.17803,
+      "std": 5658476387.753506,
+      "median": -7731073293.0,
+      "q05": -18491371803.95,
+      "q95": -2962067785.950002
+    },
+    "app_entropy_log_1_coef": {
+      "mean": 1176.707153,
+      "std": 81.269775,
+      "median": 1181.9825,
+      "q05": 1075.40737,
+      "q95": 1273.39081
+    },
+    "app_entropy_log_2_coef": {
+      "mean": 707.383275,
+      "std": 44.315853,
+      "median": 710.24565,
+      "q05": 652.42215,
+      "q95": 761.615145
+    },
+    "app_entropy_log_3_coef": {
+      "mean": 467.430899,
+      "std": 25.779964,
+      "median": 468.85175,
+      "q05": 431.90815,
+      "q95": 500.861185
+    },
+    "app_entropy_log_4_coef": {
+      "mean": 338.238611,
+      "std": 16.124879,
+      "median": 338.9345,
+      "q05": 314.70799,
+      "q95": 360.67069
+    },
+    "app_entropy_log_5_coef": {
+      "mean": 274.338687,
+      "std": 11.42974,
+      "median": 274.67665,
+      "q05": 256.38951,
+      "q95": 291.42262
+    },
+    "app_entropy_log_6_coef": {
+      "mean": 245.166757,
+      "std": 9.362248,
+      "median": 245.38555,
+      "q05": 229.708425,
+      "q95": 259.52383
+    },
+    "app_entropy_log_7_coef": {
+      "mean": 241.88533,
+      "std": 8.721037,
+      "median": 242.06485,
+      "q05": 227.45551,
+      "q95": 255.34678
+    },
+    "app_entropy_log_8_coef": {
+      "mean": 237.292362,
+      "std": 8.12853,
+      "median": 237.40695,
+      "q05": 223.844475,
+      "q95": 249.77782
+    },
+    "app_entropy_log_9_coef": {
+      "mean": 247.69037,
+      "std": 8.127906,
+      "median": 247.80425,
+      "q05": 234.241675,
+      "q95": 260.175055
+    },
+    "app_entropy_log_10_coef": {
+      "mean": 258.093683,
+      "std": 8.123628,
+      "median": 258.2021,
+      "q05": 244.638875,
+      "q95": 270.57316
+    },
+    "app_det_TKEO_mean_1_coef": {
+      "mean": 1467.847158,
+      "std": 1518.680698,
+      "median": 1150.15525,
+      "q05": 490.696275,
+      "q95": 3052.987305
+    },
+    "app_det_TKEO_mean_2_coef": {
+      "mean": 4875.609046,
+      "std": 3595.087269,
+      "median": 4009.34175,
+      "q05": 1729.171615,
+      "q95": 9995.03452
+    },
+    "app_det_TKEO_mean_3_coef": {
+      "mean": 15024.062321,
+      "std": 9504.701255,
+      "median": 12587.7899,
+      "q05": 5520.33646,
+      "q95": 30380.492205
+    },
+    "app_det_TKEO_mean_4_coef": {
+      "mean": 42523.555613,
+      "std": 25355.090418,
+      "median": 36372.637,
+      "q05": 15987.23377,
+      "q95": 82873.75246
+    },
+    "app_det_TKEO_mean_5_coef": {
+      "mean": 109177.548193,
+      "std": 64767.258724,
+      "median": 94032.4391,
+      "q05": 41501.125235,
+      "q95": 215367.83532
+    },
+    "app_det_TKEO_mean_6_coef": {
+      "mean": 255038.617835,
+      "std": 150059.034325,
+      "median": 220213.85085,
+      "q05": 97653.56089,
+      "q95": 506645.20163
+    },
+    "app_det_TKEO_mean_7_coef": {
+      "mean": 539801.543685,
+      "std": 315312.268019,
+      "median": 467203.95405,
+      "q05": 207092.693515,
+      "q95": 1075988.1885
+    },
+    "app_det_TKEO_mean_8_coef": {
+      "mean": 1146505.545416,
+      "std": 667903.149426,
+      "median": 997101.0981,
+      "q05": 434086.68236,
+      "q95": 2292426.9024
+    },
+    "app_det_TKEO_mean_9_coef": {
+      "mean": 2293028.6771,
+      "std": 1334940.813222,
+      "median": 1994579.0325,
+      "q05": 871078.036955,
+      "q95": 4584104.99745
+    },
+    "app_det_TKEO_mean_10_coef": {
+      "mean": 4580282.390777,
+      "std": 2670998.914845,
+      "median": 3985827.879,
+      "q05": 1736941.37975,
+      "q95": 9156223.7897
+    },
+    "app_TKEO_std_1_coef": {
+      "mean": 10460.113417,
+      "std": 9345.332817,
+      "median": 8391.1941,
+      "q05": 3549.95758,
+      "q95": 22071.60062
+    },
+    "app_TKEO_std_2_coef": {
+      "mean": 26439.927844,
+      "std": 18724.034326,
+      "median": 22042.62415,
+      "q05": 9465.296835,
+      "q95": 55401.61642
+    },
+    "app_TKEO_std_3_coef": {
+      "mean": 65303.159775,
+      "std": 43206.67133,
+      "median": 55560.0779,
+      "q05": 23828.02546,
+      "q95": 131778.10042
+    },
+    "app_TKEO_std_4_coef": {
+      "mean": 151192.246406,
+      "std": 88368.681758,
+      "median": 129266.1437,
+      "q05": 56802.214045,
+      "q95": 308314.441965
+    },
+    "app_TKEO_std_5_coef": {
+      "mean": 339336.8547,
+      "std": 199915.411947,
+      "median": 291576.2498,
+      "q05": 127821.74526,
+      "q95": 675353.25725
+    },
+    "app_TKEO_std_6_coef": {
+      "mean": 725957.09892,
+      "std": 428992.250121,
+      "median": 623614.14555,
+      "q05": 274952.57357,
+      "q95": 1433327.05605
+    },
+    "app_TKEO_std_7_coef": {
+      "mean": 1488417.042899,
+      "std": 891754.595112,
+      "median": 1280324.454,
+      "q05": 568948.43605,
+      "q95": 2931692.1635
+    },
+    "app_TKEO_std_8_coef": {
+      "mean": 3034144.889061,
+      "std": 1766745.487408,
+      "median": 2627347.7815,
+      "q05": 1140037.28455,
+      "q95": 6070932.80855
+    },
+    "app_TKEO_std_9_coef": {
+      "mean": 6081421.844475,
+      "std": 3548242.813585,
+      "median": 5262526.705,
+      "q05": 2339302.46775,
+      "q95": 12061056.672
+    },
+    "app_TKEO_std_10_coef": {
+      "mean": 12110339.258508,
+      "std": 7046149.498241,
+      "median": 10518646.175,
+      "q05": 4645025.83975,
+      "q95": 24159848.001
+    },
+    "Ea2": {
+      "mean": 99.996606,
+      "std": 0.012955,
+      "median": 99.9999,
+      "q05": 99.97368,
+      "q95": 100.0
+    },
+    "Ed2_1_coef": {
+      "mean": 6.7e-05,
+      "std": 0.000457,
+      "median": 0.0,
+      "q05": 0.0,
+      "q95": 0.000242
+    },
+    "Ed2_2_coef": {
+      "mean": 7.6e-05,
+      "std": 0.000445,
+      "median": 0.0,
+      "q05": 0.0,
+      "q95": 0.000387
+    },
+    "Ed2_3_coef": {
+      "mean": 0.0001,
+      "std": 0.000561,
+      "median": 0.0,
+      "q05": 0.0,
+      "q95": 0.000592
+    },
+    "Ed2_4_coef": {
+      "mean": 0.000188,
+      "std": 0.000768,
+      "median": 2e-06,
+      "q05": 0.0,
+      "q95": 0.00102
+    },
+    "Ed2_5_coef": {
+      "mean": 0.000159,
+      "std": 0.000594,
+      "median": 2e-06,
+      "q05": 0.0,
+      "q95": 0.001088
+    },
+    "Ed2_6_coef": {
+      "mean": 0.000233,
+      "std": 0.000999,
+      "median": 3e-06,
+      "q05": 0.0,
+      "q95": 0.00171
+    },
+    "Ed2_7_coef": {
+      "mean": 0.000185,
+      "std": 0.000933,
+      "median": 2e-06,
+      "q05": 0.0,
+      "q95": 0.001094
+    },
+    "Ed2_8_coef": {
+      "mean": 0.000758,
+      "std": 0.003391,
+      "median": 7e-06,
+      "q05": 1e-06,
+      "q95": 0.004234
+    },
+    "Ed2_9_coef": {
+      "mean": 0.000165,
+      "std": 0.000734,
+      "median": 3e-06,
+      "q05": 0.0,
+      "q95": 0.000821
+    },
+    "Ed2_10_coef": {
+      "mean": 0.001467,
+      "std": 0.007509,
+      "median": 2.5e-05,
+      "q05": 1e-06,
+      "q95": 0.004769
+    },
+    "det_LT_entropy_shannon_1_coef": {
+      "mean": 0.259946,
+      "std": 1.192706,
+      "median": 0.000807,
+      "q05": 0.00021,
+      "q95": 1.906605
+    },
+    "det_LT_entropy_shannon_2_coef": {
+      "mean": 0.310799,
+      "std": 0.951958,
+      "median": 0.004712,
+      "q05": 0.001444,
+      "q95": 2.485645
+    },
+    "det_LT_entropy_shannon_3_coef": {
+      "mean": 0.268571,
+      "std": 1.285153,
+      "median": 0.017433,
+      "q05": 0.004318,
+      "q95": 2.3372
+    },
+    "det_LT_entropy_shannon_4_coef": {
+      "mean": 0.047886,
+      "std": 2.648569,
+      "median": 0.053759,
+      "q05": 0.008407,
+      "q95": 1.8313
+    },
+    "det_LT_entropy_shannon_5_coef": {
+      "mean": 0.043328,
+      "std": 1.745344,
+      "median": 0.050784,
+      "q05": 0.007091,
+      "q95": 1.3133
+    },
+    "det_LT_entropy_shannon_6_coef": {
+      "mean": -0.799048,
+      "std": 7.677141,
+      "median": 0.054486,
+      "q05": -1.310375,
+      "q95": 1.113655
+    },
+    "det_LT_entropy_shannon_7_coef": {
+      "mean": -0.7099,
+      "std": 11.472711,
+      "median": 0.03626,
+      "q05": 0.000879,
+      "q95": 1.10089
+    },
+    "det_LT_entropy_shannon_8_coef": {
+      "mean": -7.258361,
+      "std": 41.933421,
+      "median": 0.108485,
+      "q05": -19.85013,
+      "q95": 1.028645
+    },
+    "det_LT_entropy_shannon_9_coef": {
+      "mean": -0.32909,
+      "std": 4.094253,
+      "median": 0.050693,
+      "q05": 0.000988,
+      "q95": 1.15302
+    },
+    "det_LT_entropy_shannon_10_coef": {
+      "mean": -16.540161,
+      "std": 113.808428,
+      "median": 0.25482,
+      "q05": -23.151175,
+      "q95": 1.35138
+    },
+    "det_LT_entropy_log_1_coef": {
+      "mean": -1694.123479,
+      "std": 235.838172,
+      "median": -1748.69855,
+      "q05": -1875.38458,
+      "q95": -1323.497325
+    },
+    "det_LT_entropy_log_2_coef": {
+      "mean": -782.303401,
+      "std": 119.475905,
+      "median": -811.1639,
+      "q05": -897.279095,
+      "q95": -544.78815
+    },
+    "det_LT_entropy_log_3_coef": {
+      "mean": -409.704925,
+      "std": 69.597141,
+      "median": -427.113,
+      "q05": -488.83053,
+      "q95": -267.509805
+    },
+    "det_LT_entropy_log_4_coef": {
+      "mean": -235.296616,
+      "std": 48.909397,
+      "median": -243.48825,
+      "q05": -296.59059,
+      "q95": -141.12518
+    },
+    "det_LT_entropy_log_5_coef": {
+      "mean": -185.390463,
+      "std": 39.500458,
+      "median": -192.8381,
+      "q05": -232.12493,
+      "q95": -105.88138
+    },
+    "det_LT_entropy_log_6_coef": {
+      "mean": -164.832477,
+      "std": 35.666982,
+      "median": -171.5012,
+      "q05": -205.25572,
+      "q95": -83.45658
+    },
+    "det_LT_entropy_log_7_coef": {
+      "mean": -161.633819,
+      "std": 36.454733,
+      "median": -170.26435,
+      "q05": -208.78306,
+      "q95": -79.808425
+    },
+    "det_LT_entropy_log_8_coef": {
+      "mean": -137.854857,
+      "std": 35.48754,
+      "median": -144.11795,
+      "q05": -184.31025,
+      "q95": -60.732055
+    },
+    "det_LT_entropy_log_9_coef": {
+      "mean": -141.859039,
+      "std": 37.298937,
+      "median": -145.13585,
+      "q05": -191.0553,
+      "q95": -67.553195
+    },
+    "det_LT_entropy_log_10_coef": {
+      "mean": -121.721008,
+      "std": 39.704686,
+      "median": -127.14895,
+      "q05": -178.82086,
+      "q95": -43.765875
+    },
+    "det_LT_TKEO_mean_1_coef": {
+      "mean": 0.002279,
+      "std": 0.014795,
+      "median": 0.0,
+      "q05": 0.0,
+      "q95": 0.008543
+    },
+    "det_LT_TKEO_mean_2_coef": {
+      "mean": 0.004383,
+      "std": 0.022104,
+      "median": 6e-06,
+      "q05": 1e-06,
+      "q95": 0.024867
+    },
+    "det_LT_TKEO_mean_3_coef": {
+      "mean": 0.010645,
+      "std": 0.059968,
+      "median": 4.8e-05,
+      "q05": 1.1e-05,
+      "q95": 0.060221
+    },
+    "det_LT_TKEO_mean_4_coef": {
+      "mean": 0.027502,
+      "std": 0.105364,
+      "median": 0.000317,
+      "q05": 4.5e-05,
+      "q95": 0.13701
+    },
+    "det_LT_TKEO_mean_5_coef": {
+      "mean": 0.027169,
+      "std": 0.103623,
+      "median": 0.000388,
+      "q05": 5.7e-05,
+      "q95": 0.18009
+    },
+    "det_LT_TKEO_mean_6_coef": {
+      "mean": 0.050546,
+      "std": 0.228065,
+      "median": 0.000507,
+      "q05": 6e-05,
+      "q95": 0.291208
+    },
+    "det_LT_TKEO_mean_7_coef": {
+      "mean": 0.050452,
+      "std": 0.272473,
+      "median": 0.000419,
+      "q05": 3.8e-05,
+      "q95": 0.319097
+    },
+    "det_LT_TKEO_mean_8_coef": {
+      "mean": 0.255498,
+      "std": 1.206609,
+      "median": 0.002123,
+      "q05": 0.00012,
+      "q95": 0.947493
+    },
+    "det_LT_TKEO_mean_9_coef": {
+      "mean": 0.042108,
+      "std": 0.182961,
+      "median": 0.000714,
+      "q05": 3.7e-05,
+      "q95": 0.199864
+    },
+    "det_LT_TKEO_mean_10_coef": {
+      "mean": 0.483347,
+      "std": 2.553473,
+      "median": 0.008637,
+      "q05": 0.000223,
+      "q95": 1.37003
+    },
+    "det_LT_TKEO_std_1_coef": {
+      "mean": 0.008901,
+      "std": 0.045227,
+      "median": 1e-06,
+      "q05": 0.0,
+      "q95": 0.034164
+    },
+    "det_LT_TKEO_std_2_coef": {
+      "mean": 0.014024,
+      "std": 0.062106,
+      "median": 1.2e-05,
+      "q05": 3e-06,
+      "q95": 0.078802
+    },
+    "det_LT_TKEO_std_3_coef": {
+      "mean": 0.023831,
+      "std": 0.093208,
+      "median": 7.6e-05,
+      "q05": 1.8e-05,
+      "q95": 0.167395
+    },
+    "det_LT_TKEO_std_4_coef": {
+      "mean": 0.054137,
+      "std": 0.188408,
+      "median": 0.000434,
+      "q05": 7.8e-05,
+      "q95": 0.375635
+    },
+    "det_LT_TKEO_std_5_coef": {
+      "mean": 0.061302,
+      "std": 0.219504,
+      "median": 0.000761,
+      "q05": 0.000109,
+      "q95": 0.493741
+    },
+    "det_LT_TKEO_std_6_coef": {
+      "mean": 0.116705,
+      "std": 0.526799,
+      "median": 0.00117,
+      "q05": 0.000142,
+      "q95": 0.817127
+    },
+    "det_LT_TKEO_std_7_coef": {
+      "mean": 0.106618,
+      "std": 0.634102,
+      "median": 0.000827,
+      "q05": 6.3e-05,
+      "q95": 0.615085
+    },
+    "det_LT_TKEO_std_8_coef": {
+      "mean": 0.528475,
+      "std": 2.474321,
+      "median": 0.004037,
+      "q05": 0.000257,
+      "q95": 2.2082
+    },
+    "det_LT_TKEO_std_9_coef": {
+      "mean": 0.088987,
+      "std": 0.393884,
+      "median": 0.001332,
+      "q05": 6e-05,
+      "q95": 0.472089
+    },
+    "det_LT_TKEO_std_10_coef": {
+      "mean": 0.933887,
+      "std": 5.061022,
+      "median": 0.015515,
+      "q05": 0.000478,
+      "q95": 2.496755
+    },
+    "app_LT_entropy_shannon_1_coef": {
+      "mean": -22505.594514,
+      "std": 3180.291491,
+      "median": -22521.68365,
+      "q05": -27401.445185,
+      "q95": -17641.225035
+    },
+    "app_LT_entropy_shannon_2_coef": {
+      "mean": -29892.724691,
+      "std": 4041.264909,
+      "median": -29885.7268,
+      "q05": -36173.883705,
+      "q95": -23613.94713
+    },
+    "app_LT_entropy_shannon_3_coef": {
+      "mean": -42832.774497,
+      "std": 5554.343365,
+      "median": -42784.26225,
+      "q05": -51579.576655,
+      "q95": -33887.89652
+    },
+    "app_LT_entropy_shannon_4_coef": {
+      "mean": -66302.411184,
+      "std": 8292.764485,
+      "median": -66210.92175,
+      "q05": -79432.290045,
+      "q95": -53006.771465
+    },
+    "app_LT_entropy_shannon_5_coef": {
+      "mean": -113863.943615,
+      "std": 13868.043145,
+      "median": -113726.04365,
+      "q05": -135972.007505,
+      "q95": -91437.08191
+    },
+    "app_LT_entropy_shannon_6_coef": {
+      "mean": -213715.406202,
+      "std": 25636.893292,
+      "median": -213529.8071,
+      "q05": -254260.225305,
+      "q95": -172380.698915
+    },
+    "app_LT_entropy_shannon_7_coef": {
+      "mean": -439902.096421,
+      "std": 52211.269317,
+      "median": -439568.56315,
+      "q05": -522364.675865,
+      "q95": -355605.49408
+    },
+    "app_LT_entropy_shannon_8_coef": {
+      "mean": -895709.693183,
+      "std": 105495.608259,
+      "median": -895032.4261,
+      "q05": -1062303.95345,
+      "q95": -724765.44078
+    },
+    "app_LT_entropy_shannon_9_coef": {
+      "mean": -1932109.510659,
+      "std": 225889.671195,
+      "median": -1930748.2005,
+      "q05": -2288718.35295,
+      "q95": -1565879.333
+    },
+    "app_LT_entropy_shannon_10_coef": {
+      "mean": -4145542.722875,
+      "std": 481617.985357,
+      "median": -4142856.594,
+      "q05": -4905656.63225,
+      "q95": -3364120.35145
+    },
+    "app_LT_entropy_log_1_coef": {
+      "mean": 425.563148,
+      "std": 23.452664,
+      "median": 427.82715,
+      "q05": 405.464095,
+      "q95": 444.9738
+    },
+    "app_LT_entropy_log_2_coef": {
+      "mean": 282.68012,
+      "std": 13.533347,
+      "median": 283.9826,
+      "q05": 271.76829,
+      "q95": 293.637165
+    },
+    "app_LT_entropy_log_3_coef": {
+      "mean": 202.507515,
+      "std": 7.939289,
+      "median": 203.26755,
+      "q05": 195.468135,
+      "q95": 209.24315
+    },
+    "app_LT_entropy_log_4_coef": {
+      "mean": 156.688068,
+      "std": 4.665875,
+      "median": 157.12495,
+      "q05": 151.96119,
+      "q95": 161.19663
+    },
+    "app_LT_entropy_log_5_coef": {
+      "mean": 134.49256,
+      "std": 2.863487,
+      "median": 134.74265,
+      "q05": 130.73188,
+      "q95": 137.8768
+    },
+    "app_LT_entropy_log_6_coef": {
+      "mean": 126.179041,
+      "std": 2.0559,
+      "median": 126.34535,
+      "q05": 122.98816,
+      "q95": 128.970845
+    },
+    "app_LT_entropy_log_7_coef": {
+      "mean": 129.866703,
+      "std": 1.823634,
+      "median": 130.00595,
+      "q05": 126.895085,
+      "q95": 132.475435
+    },
+    "app_LT_entropy_log_8_coef": {
+      "mean": 132.208282,
+      "std": 1.600895,
+      "median": 132.29355,
+      "q05": 129.431535,
+      "q95": 134.602865
+    },
+    "app_LT_entropy_log_9_coef": {
+      "mean": 142.605535,
+      "std": 1.600849,
+      "median": 142.69075,
+      "q05": 139.82906,
+      "q95": 145.00013
+    },
+    "app_LT_entropy_log_10_coef": {
+      "mean": 153.002986,
+      "std": 1.600643,
+      "median": 153.08795,
+      "q05": 150.22652,
+      "q95": 155.39746
+    },
+    "app_LT_TKEO_mean_1_coef": {
+      "mean": 0.996415,
+      "std": 0.156077,
+      "median": 0.98099,
+      "q05": 0.82843,
+      "q95": 1.174755
+    },
+    "app_LT_TKEO_mean_2_coef": {
+      "mean": 3.507911,
+      "std": 0.475572,
+      "median": 3.4694,
+      "q05": 2.938735,
+      "q95": 4.132575
+    },
+    "app_LT_TKEO_mean_3_coef": {
+      "mean": 11.20857,
+      "std": 1.343075,
+      "median": 11.1257,
+      "q05": 9.43205,
+      "q95": 13.26915
+    },
+    "app_LT_TKEO_mean_4_coef": {
+      "mean": 32.635315,
+      "std": 3.656537,
+      "median": 32.5114,
+      "q05": 26.99267,
+      "q95": 38.582985
+    },
+    "app_LT_TKEO_mean_5_coef": {
+      "mean": 84.664021,
+      "std": 9.195482,
+      "median": 84.4769,
+      "q05": 70.173565,
+      "q95": 100.12967
+    },
+    "app_LT_TKEO_mean_6_coef": {
+      "mean": 198.94903,
+      "std": 21.3267,
+      "median": 198.7474,
+      "q05": 165.09236,
+      "q95": 233.459545
+    },
+    "app_LT_TKEO_mean_7_coef": {
+      "mean": 422.524525,
+      "std": 45.155403,
+      "median": 421.65185,
+      "q05": 350.826345,
+      "q95": 493.68693
+    },
+    "app_LT_TKEO_mean_8_coef": {
+      "mean": 900.608766,
+      "std": 95.841351,
+      "median": 899.254,
+      "q05": 745.895985,
+      "q95": 1052.71528
+    },
+    "app_LT_TKEO_mean_9_coef": {
+      "mean": 1801.305642,
+      "std": 191.610719,
+      "median": 1798.5825,
+      "q05": 1492.918895,
+      "q95": 2105.304255
+    },
+    "app_LT_TKEO_mean_10_coef": {
+      "mean": 3603.025536,
+      "std": 382.610091,
+      "median": 3597.861,
+      "q05": 2979.65892,
+      "q95": 4209.43885
+    },
+    "app_LT_TKEO_std_1_coef": {
+      "mean": 7.265109,
+      "std": 0.868639,
+      "median": 7.1976,
+      "q05": 6.057935,
+      "q95": 8.618445
+    },
+    "app_LT_TKEO_std_2_coef": {
+      "mean": 19.171072,
+      "std": 2.164066,
+      "median": 19.02485,
+      "q05": 16.04729,
+      "q95": 22.743015
+    },
+    "app_LT_TKEO_std_3_coef": {
+      "mean": 48.174084,
+      "std": 5.266213,
+      "median": 47.92645,
+      "q05": 40.55745,
+      "q95": 57.024965
+    },
+    "app_LT_TKEO_std_4_coef": {
+      "mean": 115.260894,
+      "std": 12.2869,
+      "median": 115.0145,
+      "q05": 96.15316,
+      "q95": 136.0182
+    },
+    "app_LT_TKEO_std_5_coef": {
+      "mean": 260.761405,
+      "std": 27.920932,
+      "median": 260.3862,
+      "q05": 217.04932,
+      "q95": 305.554095
+    },
+    "app_LT_TKEO_std_6_coef": {
+      "mean": 561.923898,
+      "std": 60.38547,
+      "median": 561.54405,
+      "q05": 466.35105,
+      "q95": 656.900065
+    },
+    "app_LT_TKEO_std_7_coef": {
+      "mean": 1154.614897,
+      "std": 122.019299,
+      "median": 1151.70725,
+      "q05": 960.826395,
+      "q95": 1348.75775
+    },
+    "app_LT_TKEO_std_8_coef": {
+      "mean": 2376.497431,
+      "std": 254.039307,
+      "median": 2372.00945,
+      "q05": 1978.969095,
+      "q95": 2780.108525
+    },
+    "app_LT_TKEO_std_9_coef": {
+      "mean": 4757.278006,
+      "std": 501.418545,
+      "median": 4748.95075,
+      "q05": 3946.064075,
+      "q95": 5553.08595
+    },
+    "app_LT_TKEO_std_10_coef": {
+      "mean": 9510.081796,
+      "std": 1007.789369,
+      "median": 9494.9563,
+      "q05": 7863.081975,
+      "q95": 11108.474205
+    },
+    "tqwt_energy_dec_1": {
+      "mean": 0.000343,
+      "std": 0.001866,
+      "median": 5.8e-05,
+      "q05": 6e-06,
+      "q95": 0.000958
+    },
+    "tqwt_energy_dec_2": {
+      "mean": 0.000459,
+      "std": 0.002558,
+      "median": 5.2e-05,
+      "q05": 3e-06,
+      "q95": 0.001368
+    },
+    "tqwt_energy_dec_3": {
+      "mean": 0.000751,
+      "std": 0.003904,
+      "median": 8e-05,
+      "q05": 3e-06,
+      "q95": 0.002402
+    },
+    "tqwt_energy_dec_4": {
+      "mean": 0.000889,
+      "std": 0.00337,
+      "median": 0.000125,
+      "q05": 3e-06,
+      "q95": 0.003106
+    },
+    "tqwt_energy_dec_5": {
+      "mean": 0.000884,
+      "std": 0.003673,
+      "median": 0.000157,
+      "q05": 4e-06,
+      "q95": 0.002754
+    },
+    "tqwt_energy_dec_6": {
+      "mean": 0.000676,
+      "std": 0.002194,
+      "median": 0.000209,
+      "q05": 7e-06,
+      "q95": 0.002033
+    },
+    "tqwt_energy_dec_7": {
+      "mean": 0.000774,
+      "std": 0.001315,
+      "median": 0.000307,
+      "q05": 2.1e-05,
+      "q95": 0.002769
+    },
+    "tqwt_energy_dec_8": {
+      "mean": 0.00135,
+      "std": 0.002273,
+      "median": 0.000572,
+      "q05": 6e-05,
+      "q95": 0.004914
+    },
+    "tqwt_energy_dec_9": {
+      "mean": 0.002033,
+      "std": 0.004682,
+      "median": 0.000854,
+      "q05": 0.000103,
+      "q95": 0.00616
+    },
+    "tqwt_energy_dec_10": {
+      "mean": 0.002242,
+      "std": 0.007804,
+      "median": 0.000892,
+      "q05": 8.4e-05,
+      "q95": 0.006569
+    },
+    "tqwt_energy_dec_11": {
+      "mean": 0.002032,
+      "std": 0.006378,
+      "median": 0.000595,
+      "q05": 6.8e-05,
+      "q95": 0.006495
+    },
+    "tqwt_energy_dec_12": {
+      "mean": 0.00569,
+      "std": 0.012213,
+      "median": 0.001326,
+      "q05": 0.000109,
+      "q95": 0.026829
+    },
+    "tqwt_energy_dec_13": {
+      "mean": 0.018712,
+      "std": 0.029981,
+      "median": 0.007869,
+      "q05": 0.000589,
+      "q95": 0.073161
+    },
+    "tqwt_energy_dec_14": {
+      "mean": 0.036457,
+      "std": 0.039749,
+      "median": 0.023377,
+      "q05": 0.002392,
+      "q95": 0.11928
+    },
+    "tqwt_energy_dec_15": {
+      "mean": 0.053945,
+      "std": 0.051926,
+      "median": 0.038815,
+      "q05": 0.004188,
+      "q95": 0.147561
+    },
+    "tqwt_energy_dec_16": {
+      "mean": 0.084003,
+      "std": 0.075539,
+      "median": 0.063877,
+      "q05": 0.005799,
+      "q95": 0.245785
+    },
+    "tqwt_energy_dec_17": {
+      "mean": 0.122431,
+      "std": 0.082911,
+      "median": 0.1114,
+      "q05": 0.013068,
+      "q95": 0.275378
+    },
+    "tqwt_energy_dec_18": {
+      "mean": 0.131201,
+      "std": 0.091274,
+      "median": 0.110805,
+      "q05": 0.018074,
+      "q95": 0.296233
+    },
+    "tqwt_energy_dec_19": {
+      "mean": 0.086129,
+      "std": 0.073262,
+      "median": 0.063056,
+      "q05": 0.0125,
+      "q95": 0.232564
+    },
+    "tqwt_energy_dec_20": {
+      "mean": 0.049064,
+      "std": 0.044968,
+      "median": 0.036787,
+      "q05": 0.007275,
+      "q95": 0.138414
+    },
+    "tqwt_energy_dec_21": {
+      "mean": 0.038079,
+      "std": 0.043834,
+      "median": 0.024952,
+      "q05": 0.003503,
+      "q95": 0.11644
+    },
+    "tqwt_energy_dec_22": {
+      "mean": 0.034762,
+      "std": 0.041697,
+      "median": 0.022281,
+      "q05": 0.004801,
+      "q95": 0.102683
+    },
+    "tqwt_energy_dec_23": {
+      "mean": 0.046736,
+      "std": 0.057479,
+      "median": 0.025606,
+      "q05": 0.002878,
+      "q95": 0.163382
+    },
+    "tqwt_energy_dec_24": {
+      "mean": 0.071131,
+      "std": 0.088647,
+      "median": 0.035015,
+      "q05": 0.003428,
+      "q95": 0.265224
+    },
+    "tqwt_energy_dec_25": {
+      "mean": 0.071836,
+      "std": 0.084472,
+      "median": 0.039921,
+      "q05": 0.000166,
+      "q95": 0.274027
+    },
+    "tqwt_energy_dec_26": {
+      "mean": 0.057832,
+      "std": 0.077378,
+      "median": 0.025094,
+      "q05": 1.4e-05,
+      "q95": 0.23028
+    },
+    "tqwt_energy_dec_27": {
+      "mean": 0.045892,
+      "std": 0.09134,
+      "median": 0.0016,
+      "q05": 6e-06,
+      "q95": 0.271677
+    },
+    "tqwt_energy_dec_28": {
+      "mean": 0.021109,
+      "std": 0.056948,
+      "median": 0.000177,
+      "q05": 4e-06,
+      "q95": 0.145959
+    },
+    "tqwt_energy_dec_29": {
+      "mean": 0.005257,
+      "std": 0.032627,
+      "median": 9.1e-05,
+      "q05": 4e-06,
+      "q95": 0.015996
+    },
+    "tqwt_energy_dec_30": {
+      "mean": 0.001134,
+      "std": 0.005978,
+      "median": 6.6e-05,
+      "q05": 4e-06,
+      "q95": 0.00363
+    },
+    "tqwt_energy_dec_31": {
+      "mean": 0.001048,
+      "std": 0.00459,
+      "median": 7.2e-05,
+      "q05": 4e-06,
+      "q95": 0.003882
+    },
+    "tqwt_energy_dec_32": {
+      "mean": 0.001267,
+      "std": 0.008327,
+      "median": 6.3e-05,
+      "q05": 2e-06,
+      "q95": 0.003671
+    },
+    "tqwt_energy_dec_33": {
+      "mean": 0.00119,
+      "std": 0.009435,
+      "median": 3.4e-05,
+      "q05": 1e-06,
+      "q95": 0.001488
+    },
+    "tqwt_energy_dec_34": {
+      "mean": 0.000545,
+      "std": 0.003776,
+      "median": 1.3e-05,
+      "q05": 1e-06,
+      "q95": 0.000773
+    },
+    "tqwt_energy_dec_35": {
+      "mean": 0.000334,
+      "std": 0.002161,
+      "median": 9e-06,
+      "q05": 1e-06,
+      "q95": 0.000796
+    },
+    "tqwt_energy_dec_36": {
+      "mean": 0.001782,
+      "std": 0.009408,
+      "median": 8.4e-05,
+      "q05": 7e-06,
+      "q95": 0.004587
+    },
+    "tqwt_entropy_shannon_dec_1": {
+      "mean": 5.147777,
+      "std": 11.165227,
+      "median": 1.6561,
+      "q05": 0.145063,
+      "q95": 22.86268
+    },
+    "tqwt_entropy_shannon_dec_2": {
+      "mean": 5.946535,
+      "std": 12.756608,
+      "median": 1.714,
+      "q05": 0.066144,
+      "q95": 29.383385
+    },
+    "tqwt_entropy_shannon_dec_3": {
+      "mean": 8.466638,
+      "std": 16.720307,
+      "median": 2.499,
+      "q05": 0.049324,
+      "q95": 35.619995
+    },
+    "tqwt_entropy_shannon_dec_4": {
+      "mean": 11.553735,
+      "std": 20.333129,
+      "median": 3.38485,
+      "q05": 0.035271,
+      "q95": 52.15724
+    },
+    "tqwt_entropy_shannon_dec_5": {
+      "mean": 14.84562,
+      "std": 28.689655,
+      "median": 4.2492,
+      "q05": 0.02469,
+      "q95": 65.076125
+    },
+    "tqwt_entropy_shannon_dec_6": {
+      "mean": 15.042963,
+      "std": 24.551587,
+      "median": 4.8694,
+      "q05": 0.055442,
+      "q95": 66.988705
+    },
+    "tqwt_entropy_shannon_dec_7": {
+      "mean": 20.483034,
+      "std": 30.888972,
+      "median": 8.29525,
+      "q05": 0.108298,
+      "q95": 78.67395
+    },
+    "tqwt_entropy_shannon_dec_8": {
+      "mean": 32.862067,
+      "std": 49.114165,
+      "median": 13.1493,
+      "q05": 0.178218,
+      "q95": 117.873755
+    },
+    "tqwt_entropy_shannon_dec_9": {
+      "mean": 42.682805,
+      "std": 56.364269,
+      "median": 20.023,
+      "q05": 0.338404,
+      "q95": 161.08172
+    },
+    "tqwt_entropy_shannon_dec_10": {
+      "mean": 41.27171,
+      "std": 61.434379,
+      "median": 18.788,
+      "q05": 0.36688,
+      "q95": 156.53723
+    },
+    "tqwt_entropy_shannon_dec_11": {
+      "mean": 38.694057,
+      "std": 74.714053,
+      "median": 12.579,
+      "q05": 0.313827,
+      "q95": 180.2941
+    },
+    "tqwt_entropy_shannon_dec_12": {
+      "mean": 100.15575,
+      "std": 225.540318,
+      "median": 21.98185,
+      "q05": 0.452641,
+      "q95": 468.953545
+    },
+    "tqwt_entropy_shannon_dec_13": {
+      "mean": 253.70715,
+      "std": 395.757338,
+      "median": 105.48565,
+      "q05": 1.888055,
+      "q95": 960.440555
+    },
+    "tqwt_entropy_shannon_dec_14": {
+      "mean": 411.811258,
+      "std": 455.461238,
+      "median": 256.04625,
+      "q05": 5.52992,
+      "q95": 1379.606435
+    },
+    "tqwt_entropy_shannon_dec_15": {
+      "mean": 507.723909,
+      "std": 477.836394,
+      "median": 360.0271,
+      "q05": 7.1286,
+      "q95": 1439.469585
+    },
+    "tqwt_entropy_shannon_dec_16": {
+      "mean": 619.011998,
+      "std": 531.261358,
+      "median": 473.87775,
+      "q05": 10.80337,
+      "q95": 1610.58752
+    },
+    "tqwt_entropy_shannon_dec_17": {
+      "mean": 698.215264,
+      "std": 511.713757,
+      "median": 626.94925,
+      "q05": 19.60203,
+      "q95": 1522.783275
+    },
+    "tqwt_entropy_shannon_dec_18": {
+      "mean": 590.229267,
+      "std": 431.661036,
+      "median": 582.13325,
+      "q05": 16.106995,
+      "q95": 1220.71216
+    },
+    "tqwt_entropy_shannon_dec_19": {
+      "mean": 431.988869,
+      "std": 334.744889,
+      "median": 392.56765,
+      "q05": 15.538405,
+      "q95": 999.792215
+    },
+    "tqwt_entropy_shannon_dec_20": {
+      "mean": 304.599488,
+      "std": 220.295842,
+      "median": 260.27985,
+      "q05": 11.87409,
+      "q95": 735.723315
+    },
+    "tqwt_entropy_shannon_dec_21": {
+      "mean": 231.887759,
+      "std": 194.753937,
+      "median": 182.605,
+      "q05": 9.97799,
+      "q95": 596.72028
+    },
+    "tqwt_entropy_shannon_dec_22": {
+      "mean": 214.150624,
+      "std": 165.662313,
+      "median": 177.0884,
+      "q05": 8.242755,
+      "q95": 535.105955
+    },
+    "tqwt_entropy_shannon_dec_23": {
+      "mean": 199.758834,
+      "std": 157.257817,
+      "median": 177.7668,
+      "q05": 6.18455,
+      "q95": 487.863465
+    },
+    "tqwt_entropy_shannon_dec_24": {
+      "mean": 171.065025,
+      "std": 317.846532,
+      "median": 170.4717,
+      "q05": 2.48244,
+      "q95": 447.69081
+    },
+    "tqwt_entropy_shannon_dec_25": {
+      "mean": 115.03457,
+      "std": 289.641531,
+      "median": 147.56755,
+      "q05": -109.32565,
+      "q95": 368.76944
+    },
+    "tqwt_entropy_shannon_dec_26": {
+      "mean": 48.395441,
+      "std": 315.241402,
+      "median": 52.3252,
+      "q05": -358.77424,
+      "q95": 305.959045
+    },
+    "tqwt_entropy_shannon_dec_27": {
+      "mean": -41.259894,
+      "std": 565.60463,
+      "median": 7.0902,
+      "q05": -76.863415,
+      "q95": 247.34762
+    },
+    "tqwt_entropy_shannon_dec_28": {
+      "mean": -15.726758,
+      "std": 348.121013,
+      "median": 1.6089,
+      "q05": 0.031129,
+      "q95": 160.330625
+    },
+    "tqwt_entropy_shannon_dec_29": {
+      "mean": -20.993052,
+      "std": 422.561759,
+      "median": 0.98279,
+      "q05": 0.067643,
+      "q95": 45.616895
+    },
+    "tqwt_entropy_shannon_dec_30": {
+      "mean": 3.861222,
+      "std": 23.440986,
+      "median": 0.723685,
+      "q05": 0.070336,
+      "q95": 26.021585
+    },
+    "tqwt_entropy_shannon_dec_31": {
+      "mean": 4.933505,
+      "std": 11.22827,
+      "median": 0.806725,
+      "q05": 0.058078,
+      "q95": 27.533815
+    },
+    "tqwt_entropy_shannon_dec_32": {
+      "mean": 2.332862,
+      "std": 51.560396,
+      "median": 0.70013,
+      "q05": 0.034805,
+      "q95": 25.270205
+    },
+    "tqwt_entropy_shannon_dec_33": {
+      "mean": 1.401167,
+      "std": 37.463347,
+      "median": 0.33595,
+      "q05": 0.022862,
+      "q95": 12.61904
+    },
+    "tqwt_entropy_shannon_dec_34": {
+      "mean": 2.224173,
+      "std": 6.650201,
+      "median": 0.16364,
+      "q05": 0.010021,
+      "q95": 9.06001
+    },
+    "tqwt_entropy_shannon_dec_35": {
+      "mean": 1.768867,
+      "std": 4.883427,
+      "median": 0.118435,
+      "q05": 0.004908,
+      "q95": 9.057695
+    },
+    "tqwt_entropy_shannon_dec_36": {
+      "mean": 4.964732,
+      "std": 13.595751,
+      "median": 0.707475,
+      "q05": 0.029933,
+      "q95": 27.92324
+    },
+    "tqwt_entropy_log_dec_1": {
+      "mean": -1861385.275321,
+      "std": 290459.279695,
+      "median": -1867985.0295,
+      "q05": -2150992.4513,
+      "q95": -1476136.703
+    },
+    "tqwt_entropy_log_dec_2": {
+      "mean": -1548836.057652,
+      "std": 273756.858919,
+      "median": -1520058.69,
+      "q05": -1824886.34645,
+      "q95": -1199924.25105
+    },
+    "tqwt_entropy_log_dec_3": {
+      "mean": -1249855.086175,
+      "std": 243397.598408,
+      "median": -1218006.477,
+      "q05": -1540161.76965,
+      "q95": -965967.71814
+    },
+    "tqwt_entropy_log_dec_4": {
+      "mean": -1009924.308629,
+      "std": 215446.177829,
+      "median": -976813.1564,
+      "q05": -1309610.6888,
+      "q95": -763802.84097
+    },
+    "tqwt_entropy_log_dec_5": {
+      "mean": -818173.423352,
+      "std": 188044.358126,
+      "median": -791223.1631,
+      "q05": -1079962.5728,
+      "q95": -599425.222315
+    },
+    "tqwt_entropy_log_dec_6": {
+      "mean": -651859.839293,
+      "std": 145344.975084,
+      "median": -632281.8025,
+      "q05": -854908.399295,
+      "q95": -483688.179505
+    },
+    "tqwt_entropy_log_dec_7": {
+      "mean": -507623.417636,
+      "std": 103927.505529,
+      "median": -490014.3178,
+      "q05": -674137.402175,
+      "q95": -381555.29642
+    },
+    "tqwt_entropy_log_dec_8": {
+      "mean": -394099.064567,
+      "std": 79334.254597,
+      "median": -381392.28315,
+      "q05": -532732.57017,
+      "q95": -294962.099225
+    },
+    "tqwt_entropy_log_dec_9": {
+      "mean": -309987.325689,
+      "std": 63476.529109,
+      "median": -299135.48365,
+      "q05": -422445.35996,
+      "q95": -229361.199325
+    },
+    "tqwt_entropy_log_dec_10": {
+      "mean": -253563.534003,
+      "std": 52661.265243,
+      "median": -245285.39415,
+      "q05": -346207.75145,
+      "q95": -183291.24526
+    },
+    "tqwt_entropy_log_dec_11": {
+      "mean": -212748.179488,
+      "std": 44324.483234,
+      "median": -210493.1085,
+      "q05": -287192.84768,
+      "q95": -143589.8814
+    },
+    "tqwt_entropy_log_dec_12": {
+      "mean": -159477.586698,
+      "std": 40752.181934,
+      "median": -159743.50925,
+      "q05": -229552.218965,
+      "q95": -94454.43855
+    },
+    "tqwt_entropy_log_dec_13": {
+      "mean": -107434.530982,
+      "std": 32255.188424,
+      "median": -103226.6286,
+      "q05": -166033.99565,
+      "q95": -62384.350125
+    },
+    "tqwt_entropy_log_dec_14": {
+      "mean": -76359.601333,
+      "std": 25180.844344,
+      "median": -71871.88275,
+      "q05": -125536.920775,
+      "q95": -42676.644655
+    },
+    "tqwt_entropy_log_dec_15": {
+      "mean": -57749.151813,
+      "std": 21179.836347,
+      "median": -53682.48415,
+      "q05": -99149.199825,
+      "q95": -31244.392105
+    },
+    "tqwt_entropy_log_dec_16": {
+      "mean": -42931.153999,
+      "std": 18069.312396,
+      "median": -39092.8125,
+      "q05": -76678.109465,
+      "q95": -20482.70769
+    },
+    "tqwt_entropy_log_dec_17": {
+      "mean": -30914.552229,
+      "std": 14488.948655,
+      "median": -28076.1052,
+      "q05": -58018.544645,
+      "q95": -14236.81001
+    },
+    "tqwt_entropy_log_dec_18": {
+      "mean": -24140.493033,
+      "std": 11400.691921,
+      "median": -21983.79995,
+      "q05": -47519.591685,
+      "q95": -10205.93588
+    },
+    "tqwt_entropy_log_dec_19": {
+      "mean": -21274.817456,
+      "std": 8500.88534,
+      "median": -20122.8474,
+      "q05": -37907.94516,
+      "q95": -9949.24484
+    },
+    "tqwt_entropy_log_dec_20": {
+      "mean": -19001.457858,
+      "std": 6630.234815,
+      "median": -17947.5968,
+      "q05": -32412.22857,
+      "q95": -10582.69393
+    },
+    "tqwt_entropy_log_dec_21": {
+      "mean": -16271.197489,
+      "std": 5717.785315,
+      "median": -15613.8083,
+      "q05": -26754.697965,
+      "q95": -8811.452195
+    },
+    "tqwt_entropy_log_dec_22": {
+      "mean": -13005.794816,
+      "std": 4775.695656,
+      "median": -12327.4357,
+      "q05": -22397.26963,
+      "q95": -6935.76696
+    },
+    "tqwt_entropy_log_dec_23": {
+      "mean": -10173.496183,
+      "std": 4028.991266,
+      "median": -9489.92595,
+      "q05": -17523.3206,
+      "q95": -4838.887595
+    },
+    "tqwt_entropy_log_dec_24": {
+      "mean": -7678.956448,
+      "std": 3677.580016,
+      "median": -7273.1658,
+      "q05": -14595.849325,
+      "q95": -2626.96494
+    },
+    "tqwt_entropy_log_dec_25": {
+      "mean": -6628.285105,
+      "std": 4316.304288,
+      "median": -5694.6625,
+      "q05": -14274.29956,
+      "q95": -1526.2576
+    },
+    "tqwt_entropy_log_dec_26": {
+      "mean": -6844.698344,
+      "std": 4694.727957,
+      "median": -5397.3074,
+      "q05": -16096.879415,
+      "q95": -1115.82587
+    },
+    "tqwt_entropy_log_dec_27": {
+      "mean": -7411.89186,
+      "std": 4161.585249,
+      "median": -7244.6466,
+      "q05": -14121.75647,
+      "q95": -1135.770185
+    },
+    "tqwt_entropy_log_dec_28": {
+      "mean": -7466.308723,
+      "std": 3099.909708,
+      "median": -8203.68845,
+      "q05": -11902.73619,
+      "q95": -1749.74739
+    },
+    "tqwt_entropy_log_dec_29": {
+      "mean": -6933.68937,
+      "std": 1940.583437,
+      "median": -7361.83735,
+      "q05": -9675.35047,
+      "q95": -3342.232735
+    },
+    "tqwt_entropy_log_dec_30": {
+      "mean": -5927.459252,
+      "std": 1454.329648,
+      "median": -6180.3936,
+      "q05": -7901.58559,
+      "q95": -3347.604485
+    },
+    "tqwt_entropy_log_dec_31": {
+      "mean": -4819.458388,
+      "std": 1260.278747,
+      "median": -4915.2178,
+      "q05": -6587.68968,
+      "q95": -2634.185415
+    },
+    "tqwt_entropy_log_dec_32": {
+      "mean": -3997.290404,
+      "std": 1104.181475,
+      "median": -4066.0595,
+      "q05": -5581.986205,
+      "q95": -2109.195255
+    },
+    "tqwt_entropy_log_dec_33": {
+      "mean": -3509.713624,
+      "std": 931.187317,
+      "median": -3612.09615,
+      "q05": -4770.601125,
+      "q95": -1938.530145
+    },
+    "tqwt_entropy_log_dec_34": {
+      "mean": -3137.236921,
+      "std": 845.854853,
+      "median": -3401.34915,
+      "q05": -4136.05752,
+      "q95": -1672.34426
+    },
+    "tqwt_entropy_log_dec_35": {
+      "mean": -2667.821517,
+      "std": 748.909231,
+      "median": -2932.2091,
+      "q05": -3624.99825,
+      "q95": -1334.430915
+    },
+    "tqwt_entropy_log_dec_36": {
+      "mean": -2547.990147,
+      "std": 895.906289,
+      "median": -2512.02955,
+      "q05": -3846.79224,
+      "q95": -1289.100805
+    },
+    "tqwt_TKEO_mean_dec_1": {
+      "mean": 7e-06,
+      "std": 1.8e-05,
+      "median": 2e-06,
+      "q05": 0.0,
+      "q95": 2.8e-05
+    },
+    "tqwt_TKEO_mean_dec_2": {
+      "mean": 1e-05,
+      "std": 2.6e-05,
+      "median": 2e-06,
+      "q05": 0.0,
+      "q95": 5.2e-05
+    },
+    "tqwt_TKEO_mean_dec_3": {
+      "mean": 1.9e-05,
+      "std": 4.7e-05,
+      "median": 4e-06,
+      "q05": 0.0,
+      "q95": 8.7e-05
+    },
+    "tqwt_TKEO_mean_dec_4": {
+      "mean": 3.2e-05,
+      "std": 6.6e-05,
+      "median": 7e-06,
+      "q05": 0.0,
+      "q95": 0.000152
+    },
+    "tqwt_TKEO_mean_dec_5": {
+      "mean": 5.8e-05,
+      "std": 0.000144,
+      "median": 1.1e-05,
+      "q05": 0.0,
+      "q95": 0.000269
+    },
+    "tqwt_TKEO_mean_dec_6": {
+      "mean": 6.4e-05,
+      "std": 0.000131,
+      "median": 1.4e-05,
+      "q05": 0.0,
+      "q95": 0.000304
+    },
+    "tqwt_TKEO_mean_dec_7": {
+      "mean": 0.000104,
+      "std": 0.000185,
+      "median": 2.7e-05,
+      "q05": 0.0,
+      "q95": 0.000455
+    },
+    "tqwt_TKEO_mean_dec_8": {
+      "mean": 0.000237,
+      "std": 0.000457,
+      "median": 6.9e-05,
+      "q05": 1e-06,
+      "q95": 0.000945
+    },
+    "tqwt_TKEO_mean_dec_9": {
+      "mean": 0.000407,
+      "std": 0.00063,
+      "median": 0.000148,
+      "q05": 1e-06,
+      "q95": 0.001679
+    },
+    "tqwt_TKEO_mean_dec_10": {
+      "mean": 0.000509,
+      "std": 0.000944,
+      "median": 0.00016,
+      "q05": 2e-06,
+      "q95": 0.002151
+    },
+    "tqwt_TKEO_mean_dec_11": {
+      "mean": 0.000464,
+      "std": 0.001145,
+      "median": 0.000109,
+      "q05": 2e-06,
+      "q95": 0.002083
+    },
+    "tqwt_TKEO_mean_dec_12": {
+      "mean": 0.00173,
+      "std": 0.005865,
+      "median": 0.000173,
+      "q05": 3e-06,
+      "q95": 0.008305
+    },
+    "tqwt_TKEO_mean_dec_13": {
+      "mean": 0.009075,
+      "std": 0.028942,
+      "median": 0.001355,
+      "q05": 1.5e-05,
+      "q95": 0.035836
+    },
+    "tqwt_TKEO_mean_dec_14": {
+      "mean": 0.021563,
+      "std": 0.038779,
+      "median": 0.00797,
+      "q05": 8.4e-05,
+      "q95": 0.089733
+    },
+    "tqwt_TKEO_mean_dec_15": {
+      "mean": 0.035883,
+      "std": 0.051375,
+      "median": 0.015178,
+      "q05": 0.000147,
+      "q95": 0.126438
+    },
+    "tqwt_TKEO_mean_dec_16": {
+      "mean": 0.066333,
+      "std": 0.090369,
+      "median": 0.025415,
+      "q05": 0.000286,
+      "q95": 0.282556
+    },
+    "tqwt_TKEO_mean_dec_17": {
+      "mean": 0.126744,
+      "std": 0.160433,
+      "median": 0.063167,
+      "q05": 0.000734,
+      "q95": 0.396631
+    },
+    "tqwt_TKEO_mean_dec_18": {
+      "mean": 0.171904,
+      "std": 0.239707,
+      "median": 0.082335,
+      "q05": 0.000948,
+      "q95": 0.556915
+    },
+    "tqwt_TKEO_mean_dec_19": {
+      "mean": 0.117684,
+      "std": 0.196926,
+      "median": 0.051306,
+      "q05": 0.000973,
+      "q95": 0.416664
+    },
+    "tqwt_TKEO_mean_dec_20": {
+      "mean": 0.064809,
+      "std": 0.089011,
+      "median": 0.035927,
+      "q05": 0.000706,
+      "q95": 0.219993
+    },
+    "tqwt_TKEO_mean_dec_21": {
+      "mean": 0.06614,
+      "std": 0.13593,
+      "median": 0.027619,
+      "q05": 0.00072,
+      "q95": 0.223108
+    },
+    "tqwt_TKEO_mean_dec_22": {
+      "mean": 0.069596,
+      "std": 0.12406,
+      "median": 0.027346,
+      "q05": 0.000591,
+      "q95": 0.280516
+    },
+    "tqwt_TKEO_mean_dec_23": {
+      "mean": 0.094572,
+      "std": 0.186976,
+      "median": 0.035178,
+      "q05": 0.000692,
+      "q95": 0.344129
+    },
+    "tqwt_TKEO_mean_dec_24": {
+      "mean": 0.189046,
+      "std": 0.383919,
+      "median": 0.053718,
+      "q05": 0.000962,
+      "q95": 0.87905
+    },
+    "tqwt_TKEO_mean_dec_25": {
+      "mean": 0.280728,
+      "std": 0.517679,
+      "median": 0.065333,
+      "q05": 0.000153,
+      "q95": 1.39318
+    },
+    "tqwt_TKEO_mean_dec_26": {
+      "mean": 0.285003,
+      "std": 0.564613,
+      "median": 0.034996,
+      "q05": 5.9e-05,
+      "q95": 1.72199
+    },
+    "tqwt_TKEO_mean_dec_27": {
+      "mean": 0.249229,
+      "std": 0.833532,
+      "median": 0.002119,
+      "q05": 3e-05,
+      "q95": 1.40293
+    },
+    "tqwt_TKEO_mean_dec_28": {
+      "mean": 0.115171,
+      "std": 0.535305,
+      "median": 0.000622,
+      "q05": 2.7e-05,
+      "q95": 0.433931
+    },
+    "tqwt_TKEO_mean_dec_29": {
+      "mean": 0.058784,
+      "std": 0.62741,
+      "median": 0.00033,
+      "q05": 2.3e-05,
+      "q95": 0.030484
+    },
+    "tqwt_TKEO_mean_dec_30": {
+      "mean": 0.010075,
+      "std": 0.089169,
+      "median": 0.000269,
+      "q05": 2.4e-05,
+      "q95": 0.018693
+    },
+    "tqwt_TKEO_mean_dec_31": {
+      "mean": 0.007766,
+      "std": 0.039186,
+      "median": 0.00036,
+      "q05": 2e-05,
+      "q95": 0.030049
+    },
+    "tqwt_TKEO_mean_dec_32": {
+      "mean": 0.013492,
+      "std": 0.15834,
+      "median": 0.000412,
+      "q05": 1.3e-05,
+      "q95": 0.036381
+    },
+    "tqwt_TKEO_mean_dec_33": {
+      "mean": 0.013657,
+      "std": 0.15931,
+      "median": 0.000226,
+      "q05": 1.1e-05,
+      "q95": 0.016248
+    },
+    "tqwt_TKEO_mean_dec_34": {
+      "mean": 0.005409,
+      "std": 0.025964,
+      "median": 0.000117,
+      "q05": 5e-06,
+      "q95": 0.015062
+    },
+    "tqwt_TKEO_mean_dec_35": {
+      "mean": 0.004779,
+      "std": 0.020374,
+      "median": 0.000104,
+      "q05": 3e-06,
+      "q95": 0.018998
+    },
+    "tqwt_TKEO_mean_dec_36": {
+      "mean": 0.018878,
+      "std": 0.066166,
+      "median": 0.000388,
+      "q05": 6e-06,
+      "q95": 0.089665
+    },
+    "tqwt_TKEO_std_dec_1": {
+      "mean": 2.9e-05,
+      "std": 4.8e-05,
+      "median": 1.1e-05,
+      "q05": 0.0,
+      "q95": 0.000122
+    },
+    "tqwt_TKEO_std_dec_2": {
+      "mean": 2.7e-05,
+      "std": 5.6e-05,
+      "median": 8e-06,
+      "q05": 0.0,
+      "q95": 0.000127
+    },
+    "tqwt_TKEO_std_dec_3": {
+      "mean": 4.7e-05,
+      "std": 0.00011,
+      "median": 1.3e-05,
+      "q05": 0.0,
+      "q95": 0.000196
+    },
+    "tqwt_TKEO_std_dec_4": {
+      "mean": 7.5e-05,
+      "std": 0.000147,
+      "median": 2.3e-05,
+      "q05": 0.0,
+      "q95": 0.000311
+    },
+    "tqwt_TKEO_std_dec_5": {
+      "mean": 0.000126,
+      "std": 0.000308,
+      "median": 3.2e-05,
+      "q05": 0.0,
+      "q95": 0.000543
+    },
+    "tqwt_TKEO_std_dec_6": {
+      "mean": 0.000133,
+      "std": 0.00027,
+      "median": 3.8e-05,
+      "q05": 0.0,
+      "q95": 0.000504
+    },
+    "tqwt_TKEO_std_dec_7": {
+      "mean": 0.000182,
+      "std": 0.00031,
+      "median": 5.9e-05,
+      "q05": 1e-06,
+      "q95": 0.000763
+    },
+    "tqwt_TKEO_std_dec_8": {
+      "mean": 0.000385,
+      "std": 0.000706,
+      "median": 0.000129,
+      "q05": 1e-06,
+      "q95": 0.001521
+    },
+    "tqwt_TKEO_std_dec_9": {
+      "mean": 0.000635,
+      "std": 0.00099,
+      "median": 0.000227,
+      "q05": 3e-06,
+      "q95": 0.002629
+    },
+    "tqwt_TKEO_std_dec_10": {
+      "mean": 0.000712,
+      "std": 0.001329,
+      "median": 0.000277,
+      "q05": 4e-06,
+      "q95": 0.002905
+    },
+    "tqwt_TKEO_std_dec_11": {
+      "mean": 0.000729,
+      "std": 0.001709,
+      "median": 0.000233,
+      "q05": 4e-06,
+      "q95": 0.002895
+    },
+    "tqwt_TKEO_std_dec_12": {
+      "mean": 0.001756,
+      "std": 0.004331,
+      "median": 0.000351,
+      "q05": 7e-06,
+      "q95": 0.009494
+    },
+    "tqwt_TKEO_std_dec_13": {
+      "mean": 0.007248,
+      "std": 0.017023,
+      "median": 0.001549,
+      "q05": 2.5e-05,
+      "q95": 0.034101
+    },
+    "tqwt_TKEO_std_dec_14": {
+      "mean": 0.018739,
+      "std": 0.029228,
+      "median": 0.008139,
+      "q05": 9.8e-05,
+      "q95": 0.073404
+    },
+    "tqwt_TKEO_std_dec_15": {
+      "mean": 0.033246,
+      "std": 0.040714,
+      "median": 0.017463,
+      "q05": 0.000233,
+      "q95": 0.113961
+    },
+    "tqwt_TKEO_std_dec_16": {
+      "mean": 0.052287,
+      "std": 0.058716,
+      "median": 0.028993,
+      "q05": 0.000374,
+      "q95": 0.173825
+    },
+    "tqwt_TKEO_std_dec_17": {
+      "mean": 0.083854,
+      "std": 0.08456,
+      "median": 0.054655,
+      "q05": 0.00081,
+      "q95": 0.238526
+    },
+    "tqwt_TKEO_std_dec_18": {
+      "mean": 0.107425,
+      "std": 0.12176,
+      "median": 0.064776,
+      "q05": 0.001067,
+      "q95": 0.332451
+    },
+    "tqwt_TKEO_std_dec_19": {
+      "mean": 0.077704,
+      "std": 0.097357,
+      "median": 0.04442,
+      "q05": 0.000962,
+      "q95": 0.251653
+    },
+    "tqwt_TKEO_std_dec_20": {
+      "mean": 0.045704,
+      "std": 0.057273,
+      "median": 0.027901,
+      "q05": 0.000853,
+      "q95": 0.141705
+    },
+    "tqwt_TKEO_std_dec_21": {
+      "mean": 0.036529,
+      "std": 0.058582,
+      "median": 0.020568,
+      "q05": 0.000775,
+      "q95": 0.122535
+    },
+    "tqwt_TKEO_std_dec_22": {
+      "mean": 0.034532,
+      "std": 0.050625,
+      "median": 0.018096,
+      "q05": 0.000693,
+      "q95": 0.11388
+    },
+    "tqwt_TKEO_std_dec_23": {
+      "mean": 0.047075,
+      "std": 0.078953,
+      "median": 0.022059,
+      "q05": 0.000662,
+      "q95": 0.193196
+    },
+    "tqwt_TKEO_std_dec_24": {
+      "mean": 0.082203,
+      "std": 0.162505,
+      "median": 0.02659,
+      "q05": 0.000901,
+      "q95": 0.356859
+    },
+    "tqwt_TKEO_std_dec_25": {
+      "mean": 0.109197,
+      "std": 0.199389,
+      "median": 0.029968,
+      "q05": 0.000384,
+      "q95": 0.459099
+    },
+    "tqwt_TKEO_std_dec_26": {
+      "mean": 0.108036,
+      "std": 0.213333,
+      "median": 0.016971,
+      "q05": 0.000198,
+      "q95": 0.54884
+    },
+    "tqwt_TKEO_std_dec_27": {
+      "mean": 0.09262,
+      "std": 0.312618,
+      "median": 0.00554,
+      "q05": 9.3e-05,
+      "q95": 0.462842
+    },
+    "tqwt_TKEO_std_dec_28": {
+      "mean": 0.056641,
+      "std": 0.273253,
+      "median": 0.002016,
+      "q05": 5.9e-05,
+      "q95": 0.208362
+    },
+    "tqwt_TKEO_std_dec_29": {
+      "mean": 0.024904,
+      "std": 0.187972,
+      "median": 0.0009,
+      "q05": 4.5e-05,
+      "q95": 0.046746
+    },
+    "tqwt_TKEO_std_dec_30": {
+      "mean": 0.009978,
+      "std": 0.070285,
+      "median": 0.000777,
+      "q05": 3.6e-05,
+      "q95": 0.028191
+    },
+    "tqwt_TKEO_std_dec_31": {
+      "mean": 0.009832,
+      "std": 0.044096,
+      "median": 0.0007,
+      "q05": 3.4e-05,
+      "q95": 0.039317
+    },
+    "tqwt_TKEO_std_dec_32": {
+      "mean": 0.0143,
+      "std": 0.14505,
+      "median": 0.000765,
+      "q05": 2e-05,
+      "q95": 0.041586
+    },
+    "tqwt_TKEO_std_dec_33": {
+      "mean": 0.011896,
+      "std": 0.113306,
+      "median": 0.000514,
+      "q05": 1.4e-05,
+      "q95": 0.02577
+    },
+    "tqwt_TKEO_std_dec_34": {
+      "mean": 0.007328,
+      "std": 0.032064,
+      "median": 0.000379,
+      "q05": 8e-06,
+      "q95": 0.027372
+    },
+    "tqwt_TKEO_std_dec_35": {
+      "mean": 0.007172,
+      "std": 0.028672,
+      "median": 0.000326,
+      "q05": 5e-06,
+      "q95": 0.03015
+    },
+    "tqwt_TKEO_std_dec_36": {
+      "mean": 0.035032,
+      "std": 0.140758,
+      "median": 0.001445,
+      "q05": 2.1e-05,
+      "q95": 0.14908
+    },
+    "tqwt_medianValue_dec_1": {
+      "mean": 0.0,
+      "std": 3e-06,
+      "median": -0.0,
+      "q05": -4e-06,
+      "q95": 4e-06
+    },
+    "tqwt_medianValue_dec_2": {
+      "mean": 0.0,
+      "std": 4e-06,
+      "median": -0.0,
+      "q05": -4e-06,
+      "q95": 5e-06
+    },
+    "tqwt_medianValue_dec_3": {
+      "mean": -0.0,
+      "std": 4e-06,
+      "median": -0.0,
+      "q05": -5e-06,
+      "q95": 5e-06
+    },
+    "tqwt_medianValue_dec_4": {
+      "mean": -0.0,
+      "std": 8e-06,
+      "median": 0.0,
+      "q05": -1.2e-05,
+      "q95": 9e-06
+    },
+    "tqwt_medianValue_dec_5": {
+      "mean": -0.0,
+      "std": 9e-06,
+      "median": 0.0,
+      "q05": -1.2e-05,
+      "q95": 1.1e-05
+    },
+    "tqwt_medianValue_dec_6": {
+      "mean": 1e-06,
+      "std": 1.6e-05,
+      "median": 0.0,
+      "q05": -2.3e-05,
+      "q95": 2.7e-05
+    },
+    "tqwt_medianValue_dec_7": {
+      "mean": 0.0,
+      "std": 2.3e-05,
+      "median": 0.0,
+      "q05": -3.2e-05,
+      "q95": 3.2e-05
+    },
+    "tqwt_medianValue_dec_8": {
+      "mean": -0.0,
+      "std": 2.2e-05,
+      "median": 0.0,
+      "q05": -3.6e-05,
+      "q95": 3.1e-05
+    },
+    "tqwt_medianValue_dec_9": {
+      "mean": 1e-06,
+      "std": 5.9e-05,
+      "median": 1e-06,
+      "q05": -7.5e-05,
+      "q95": 9e-05
+    },
+    "tqwt_medianValue_dec_10": {
+      "mean": -1e-06,
+      "std": 7.1e-05,
+      "median": -2e-06,
+      "q05": -8.9e-05,
+      "q95": 0.00011
+    },
+    "tqwt_medianValue_dec_11": {
+      "mean": 7e-06,
+      "std": 9.8e-05,
+      "median": 2e-06,
+      "q05": -0.000111,
+      "q95": 0.000151
+    },
+    "tqwt_medianValue_dec_12": {
+      "mean": -2e-06,
+      "std": 7.2e-05,
+      "median": 0.0,
+      "q05": -0.000103,
+      "q95": 9.4e-05
+    },
+    "tqwt_medianValue_dec_13": {
+      "mean": 7e-06,
+      "std": 0.000172,
+      "median": -0.0,
+      "q05": -0.000223,
+      "q95": 0.000273
+    },
+    "tqwt_medianValue_dec_14": {
+      "mean": 3.2e-05,
+      "std": 0.001087,
+      "median": 2e-06,
+      "q05": -0.00141,
+      "q95": 0.001497
+    },
+    "tqwt_medianValue_dec_15": {
+      "mean": 1e-06,
+      "std": 0.002008,
+      "median": 1.3e-05,
+      "q05": -0.001991,
+      "q95": 0.002085
+    },
+    "tqwt_medianValue_dec_16": {
+      "mean": 3.4e-05,
+      "std": 0.000707,
+      "median": 0.0,
+      "q05": -0.001063,
+      "q95": 0.001178
+    },
+    "tqwt_medianValue_dec_17": {
+      "mean": 7.4e-05,
+      "std": 0.001068,
+      "median": 0.0,
+      "q05": -0.00119,
+      "q95": 0.001495
+    },
+    "tqwt_medianValue_dec_18": {
+      "mean": -1.7e-05,
+      "std": 0.001177,
+      "median": -0.0,
+      "q05": -0.001902,
+      "q95": 0.001707
+    },
+    "tqwt_medianValue_dec_19": {
+      "mean": -0.000195,
+      "std": 0.004293,
+      "median": -4.9e-05,
+      "q05": -0.005964,
+      "q95": 0.005406
+    },
+    "tqwt_medianValue_dec_20": {
+      "mean": 7.7e-05,
+      "std": 0.000986,
+      "median": 0.0,
+      "q05": -0.00148,
+      "q95": 0.001955
+    },
+    "tqwt_medianValue_dec_21": {
+      "mean": -1.2e-05,
+      "std": 0.001075,
+      "median": 0.0,
+      "q05": -0.001671,
+      "q95": 0.001616
+    },
+    "tqwt_medianValue_dec_22": {
+      "mean": -0.000123,
+      "std": 0.001475,
+      "median": -0.0,
+      "q05": -0.00224,
+      "q95": 0.001816
+    },
+    "tqwt_medianValue_dec_23": {
+      "mean": 8.3e-05,
+      "std": 0.002019,
+      "median": 0.0,
+      "q05": -0.002425,
+      "q95": 0.002785
+    },
+    "tqwt_medianValue_dec_24": {
+      "mean": -4.1e-05,
+      "std": 0.002704,
+      "median": 0.0,
+      "q05": -0.003624,
+      "q95": 0.00375
+    },
+    "tqwt_medianValue_dec_25": {
+      "mean": 0.000241,
+      "std": 0.004159,
+      "median": 0.0,
+      "q05": -0.004711,
+      "q95": 0.006365
+    },
+    "tqwt_medianValue_dec_26": {
+      "mean": 6.8e-05,
+      "std": 0.003264,
+      "median": 0.0,
+      "q05": -0.0047,
+      "q95": 0.004393
+    },
+    "tqwt_medianValue_dec_27": {
+      "mean": -7.8e-05,
+      "std": 0.011319,
+      "median": 1.1e-05,
+      "q05": -0.011953,
+      "q95": 0.011214
+    },
+    "tqwt_medianValue_dec_28": {
+      "mean": -0.000392,
+      "std": 0.012594,
+      "median": -6e-06,
+      "q05": -0.008914,
+      "q95": 0.006875
+    },
+    "tqwt_medianValue_dec_29": {
+      "mean": -0.000327,
+      "std": 0.008107,
+      "median": -9e-06,
+      "q05": -0.001971,
+      "q95": 0.001766
+    },
+    "tqwt_medianValue_dec_30": {
+      "mean": 5.5e-05,
+      "std": 0.002098,
+      "median": 0.0,
+      "q05": -0.000755,
+      "q95": 0.0007
+    },
+    "tqwt_medianValue_dec_31": {
+      "mean": 8.9e-05,
+      "std": 0.002125,
+      "median": 9e-06,
+      "q05": -0.001946,
+      "q95": 0.002071
+    },
+    "tqwt_medianValue_dec_32": {
+      "mean": -3.6e-05,
+      "std": 0.00272,
+      "median": 5e-06,
+      "q05": -0.001934,
+      "q95": 0.002091
+    },
+    "tqwt_medianValue_dec_33": {
+      "mean": 2.1e-05,
+      "std": 0.002429,
+      "median": -1.2e-05,
+      "q05": -0.002369,
+      "q95": 0.002145
+    },
+    "tqwt_medianValue_dec_34": {
+      "mean": 1.1e-05,
+      "std": 0.002166,
+      "median": 0.0,
+      "q05": -0.001824,
+      "q95": 0.001742
+    },
+    "tqwt_medianValue_dec_35": {
+      "mean": 9.9e-05,
+      "std": 0.00237,
+      "median": -1e-06,
+      "q05": -0.001934,
+      "q95": 0.001833
+    },
+    "tqwt_medianValue_dec_36": {
+      "mean": -0.005346,
+      "std": 0.008364,
+      "median": -0.002156,
+      "q05": -0.015401,
+      "q95": 0.003497
+    },
+    "tqwt_meanValue_dec_1": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_2": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_3": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_4": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_5": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_6": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_7": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_8": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_9": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_10": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_11": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_12": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_13": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_14": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_15": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_16": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_17": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_18": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_19": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_20": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_21": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_22": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_23": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_24": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_25": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_26": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_27": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_28": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_29": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_30": {
+      "mean": 0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_31": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_32": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_33": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": -0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_34": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_35": {
+      "mean": -0.0,
+      "std": 1.0,
+      "median": 0.0,
+      "q05": -0.0,
+      "q95": 0.0
+    },
+    "tqwt_meanValue_dec_36": {
+      "mean": -0.005389,
+      "std": 0.008027,
+      "median": -0.002019,
+      "q05": -0.015885,
+      "q95": 0.00219
+    },
+    "tqwt_stdValue_dec_1": {
+      "mean": 0.001531,
+      "std": 0.001494,
+      "median": 0.00109,
+      "q05": 0.000299,
+      "q95": 0.004589
+    },
+    "tqwt_stdValue_dec_2": {
+      "mean": 0.001775,
+      "std": 0.001859,
+      "median": 0.001224,
+      "q05": 0.000211,
+      "q95": 0.00572
+    },
+    "tqwt_stdValue_dec_3": {
+      "mean": 0.002421,
+      "std": 0.002472,
+      "median": 0.001671,
+      "q05": 0.000203,
+      "q95": 0.007202
+    },
+    "tqwt_stdValue_dec_4": {
+      "mean": 0.003212,
+      "std": 0.003199,
+      "median": 0.00216,
+      "q05": 0.000179,
+      "q95": 0.010087
+    },
+    "tqwt_stdValue_dec_5": {
+      "mean": 0.004009,
+      "std": 0.004219,
+      "median": 0.002668,
+      "q05": 0.000163,
+      "q95": 0.012358
+    },
+    "tqwt_stdValue_dec_6": {
+      "mean": 0.004611,
+      "std": 0.004404,
+      "median": 0.003215,
+      "q05": 0.000277,
+      "q95": 0.0138
+    },
+    "tqwt_stdValue_dec_7": {
+      "mean": 0.00619,
+      "std": 0.00557,
+      "median": 0.004717,
+      "q05": 0.00045,
+      "q95": 0.016885
+    },
+    "tqwt_stdValue_dec_8": {
+      "mean": 0.0091,
+      "std": 0.008078,
+      "median": 0.006734,
+      "q05": 0.000631,
+      "q95": 0.023826
+    },
+    "tqwt_stdValue_dec_9": {
+      "mean": 0.011961,
+      "std": 0.01,
+      "median": 0.009403,
+      "q05": 0.001,
+      "q95": 0.031683
+    },
+    "tqwt_stdValue_dec_10": {
+      "mean": 0.012842,
+      "std": 0.011225,
+      "median": 0.010077,
+      "q05": 0.001152,
+      "q95": 0.034279
+    },
+    "tqwt_stdValue_dec_11": {
+      "mean": 0.013024,
+      "std": 0.013569,
+      "median": 0.009079,
+      "q05": 0.001153,
+      "q95": 0.041779
+    },
+    "tqwt_stdValue_dec_12": {
+      "mean": 0.024166,
+      "std": 0.030358,
+      "median": 0.013468,
+      "q05": 0.001559,
+      "q95": 0.0838
+    },
+    "tqwt_stdValue_dec_13": {
+      "mean": 0.053613,
+      "std": 0.056109,
+      "median": 0.036832,
+      "q05": 0.003776,
+      "q95": 0.149732
+    },
+    "tqwt_stdValue_dec_14": {
+      "mean": 0.089111,
+      "std": 0.07355,
+      "median": 0.072459,
+      "q05": 0.007512,
+      "q95": 0.227037
+    },
+    "tqwt_stdValue_dec_15": {
+      "mean": 0.120786,
+      "std": 0.091099,
+      "median": 0.100348,
+      "q05": 0.009635,
+      "q95": 0.284881
+    },
+    "tqwt_stdValue_dec_16": {
+      "mean": 0.165775,
+      "std": 0.122811,
+      "median": 0.138605,
+      "q05": 0.013782,
+      "q95": 0.412736
+    },
+    "tqwt_stdValue_dec_17": {
+      "mean": 0.227594,
+      "std": 0.156993,
+      "median": 0.198255,
+      "q05": 0.021618,
+      "q95": 0.481891
+    },
+    "tqwt_stdValue_dec_18": {
+      "mean": 0.253034,
+      "std": 0.178744,
+      "median": 0.21704,
+      "q05": 0.024194,
+      "q95": 0.549276
+    },
+    "tqwt_stdValue_dec_19": {
+      "mean": 0.210996,
+      "std": 0.151227,
+      "median": 0.17971,
+      "q05": 0.023673,
+      "q95": 0.477904
+    },
+    "tqwt_stdValue_dec_20": {
+      "mean": 0.167155,
+      "std": 0.107736,
+      "median": 0.15047,
+      "q05": 0.021522,
+      "q95": 0.36022
+    },
+    "tqwt_stdValue_dec_21": {
+      "mean": 0.156994,
+      "std": 0.119373,
+      "median": 0.130605,
+      "q05": 0.021898,
+      "q95": 0.352025
+    },
+    "tqwt_stdValue_dec_22": {
+      "mean": 0.167448,
+      "std": 0.1213,
+      "median": 0.143405,
+      "q05": 0.021723,
+      "q95": 0.385503
+    },
+    "tqwt_stdValue_dec_23": {
+      "mean": 0.196981,
+      "std": 0.15142,
+      "median": 0.16665,
+      "q05": 0.025295,
+      "q95": 0.477065
+    },
+    "tqwt_stdValue_dec_24": {
+      "mean": 0.259979,
+      "std": 0.218532,
+      "median": 0.194705,
+      "q05": 0.027961,
+      "q95": 0.695097
+    },
+    "tqwt_stdValue_dec_25": {
+      "mean": 0.299067,
+      "std": 0.271499,
+      "median": 0.2167,
+      "q05": 0.014066,
+      "q95": 0.87071
+    },
+    "tqwt_stdValue_dec_26": {
+      "mean": 0.272389,
+      "std": 0.303811,
+      "median": 0.16571,
+      "q05": 0.006715,
+      "q95": 0.962878
+    },
+    "tqwt_stdValue_dec_27": {
+      "mean": 0.192855,
+      "std": 0.31632,
+      "median": 0.05166,
+      "q05": 0.004408,
+      "q95": 0.86482
+    },
+    "tqwt_stdValue_dec_28": {
+      "mean": 0.108474,
+      "std": 0.239062,
+      "median": 0.02021,
+      "q05": 0.004211,
+      "q95": 0.541261
+    },
+    "tqwt_stdValue_dec_29": {
+      "mean": 0.051349,
+      "std": 0.170062,
+      "median": 0.014648,
+      "q05": 0.003924,
+      "q95": 0.162961
+    },
+    "tqwt_stdValue_dec_30": {
+      "mean": 0.03395,
+      "std": 0.079013,
+      "median": 0.013327,
+      "q05": 0.003825,
+      "q95": 0.117518
+    },
+    "tqwt_stdValue_dec_31": {
+      "mean": 0.035809,
+      "std": 0.060203,
+      "median": 0.015127,
+      "q05": 0.003537,
+      "q95": 0.138639
+    },
+    "tqwt_stdValue_dec_32": {
+      "mean": 0.037954,
+      "std": 0.080177,
+      "median": 0.015571,
+      "q05": 0.002847,
+      "q95": 0.143985
+    },
+    "tqwt_stdValue_dec_33": {
+      "mean": 0.032597,
+      "std": 0.080288,
+      "median": 0.011859,
+      "q05": 0.002527,
+      "q95": 0.101495
+    },
+    "tqwt_stdValue_dec_34": {
+      "mean": 0.02684,
+      "std": 0.051712,
+      "median": 0.008744,
+      "q05": 0.001782,
+      "q95": 0.097781
+    },
+    "tqwt_stdValue_dec_35": {
+      "mean": 0.026163,
+      "std": 0.047181,
+      "median": 0.008157,
+      "q05": 0.001296,
+      "q95": 0.108041
+    },
+    "tqwt_stdValue_dec_36": {
+      "mean": 0.059924,
+      "std": 0.098574,
+      "median": 0.017239,
+      "q05": 0.001931,
+      "q95": 0.250803
+    },
+    "tqwt_minValue_dec_1": {
+      "mean": -0.041494,
+      "std": 0.037972,
+      "median": -0.029007,
+      "q05": -0.119157,
+      "q95": -0.002816
+    },
+    "tqwt_minValue_dec_2": {
+      "mean": -0.024614,
+      "std": 0.020163,
+      "median": -0.019005,
+      "q05": -0.065964,
+      "q95": -0.002008
+    },
+    "tqwt_minValue_dec_3": {
+      "mean": -0.028836,
+      "std": 0.023262,
+      "median": -0.022739,
+      "q05": -0.071989,
+      "q95": -0.002245
+    },
+    "tqwt_minValue_dec_4": {
+      "mean": -0.034413,
+      "std": 0.028234,
+      "median": -0.027577,
+      "q05": -0.09132,
+      "q95": -0.002366
+    },
+    "tqwt_minValue_dec_5": {
+      "mean": -0.040821,
+      "std": 0.034859,
+      "median": -0.0322,
+      "q05": -0.107164,
+      "q95": -0.003004
+    },
+    "tqwt_minValue_dec_6": {
+      "mean": -0.042715,
+      "std": 0.035284,
+      "median": -0.03392,
+      "q05": -0.102649,
+      "q95": -0.003382
+    },
+    "tqwt_minValue_dec_7": {
+      "mean": -0.047419,
+      "std": 0.036179,
+      "median": -0.03989,
+      "q05": -0.119052,
+      "q95": -0.004162
+    },
+    "tqwt_minValue_dec_8": {
+      "mean": -0.059594,
+      "std": 0.044339,
+      "median": -0.051283,
+      "q05": -0.140638,
+      "q95": -0.006583
+    },
+    "tqwt_minValue_dec_9": {
+      "mean": -0.07052,
+      "std": 0.054057,
+      "median": -0.059305,
+      "q05": -0.172219,
+      "q95": -0.007821
+    },
+    "tqwt_minValue_dec_10": {
+      "mean": -0.073784,
+      "std": 0.058556,
+      "median": -0.05982,
+      "q05": -0.182919,
+      "q95": -0.007894
+    },
+    "tqwt_minValue_dec_11": {
+      "mean": -0.077125,
+      "std": 0.064125,
+      "median": -0.060001,
+      "q05": -0.210059,
+      "q95": -0.008075
+    },
+    "tqwt_minValue_dec_12": {
+      "mean": -0.108933,
+      "std": 0.094072,
+      "median": -0.083145,
+      "q05": -0.312773,
+      "q95": -0.009823
+    },
+    "tqwt_minValue_dec_13": {
+      "mean": -0.188604,
+      "std": 0.155689,
+      "median": -0.14787,
+      "q05": -0.519162,
+      "q95": -0.019253
+    },
+    "tqwt_minValue_dec_14": {
+      "mean": -0.294953,
+      "std": 0.208465,
+      "median": -0.26471,
+      "q05": -0.687271,
+      "q95": -0.028426
+    },
+    "tqwt_minValue_dec_15": {
+      "mean": -0.384386,
+      "std": 0.256556,
+      "median": -0.35977,
+      "q05": -0.847302,
+      "q95": -0.04325
+    },
+    "tqwt_minValue_dec_16": {
+      "mean": -0.48282,
+      "std": 0.307792,
+      "median": -0.43942,
+      "q05": -0.989606,
+      "q95": -0.058696
+    },
+    "tqwt_minValue_dec_17": {
+      "mean": -0.601395,
+      "std": 0.351267,
+      "median": -0.58556,
+      "q05": -1.14556,
+      "q95": -0.074765
+    },
+    "tqwt_minValue_dec_18": {
+      "mean": -0.653794,
+      "std": 0.393781,
+      "median": -0.616265,
+      "q05": -1.313205,
+      "q95": -0.086253
+    },
+    "tqwt_minValue_dec_19": {
+      "mean": -0.544114,
+      "std": 0.339038,
+      "median": -0.49004,
+      "q05": -1.13753,
+      "q95": -0.074818
+    },
+    "tqwt_minValue_dec_20": {
+      "mean": -0.427415,
+      "std": 0.256168,
+      "median": -0.40386,
+      "q05": -0.88036,
+      "q95": -0.073797
+    },
+    "tqwt_minValue_dec_21": {
+      "mean": -0.385145,
+      "std": 0.250455,
+      "median": -0.352005,
+      "q05": -0.824842,
+      "q95": -0.067727
+    },
+    "tqwt_minValue_dec_22": {
+      "mean": -0.397532,
+      "std": 0.257881,
+      "median": -0.358195,
+      "q05": -0.858381,
+      "q95": -0.070343
+    },
+    "tqwt_minValue_dec_23": {
+      "mean": -0.459329,
+      "std": 0.326405,
+      "median": -0.39298,
+      "q05": -1.137315,
+      "q95": -0.080015
+    },
+    "tqwt_minValue_dec_24": {
+      "mean": -0.568092,
+      "std": 0.440897,
+      "median": -0.458375,
+      "q05": -1.379915,
+      "q95": -0.083446
+    },
+    "tqwt_minValue_dec_25": {
+      "mean": -0.628484,
+      "std": 0.515978,
+      "median": -0.46859,
+      "q05": -1.708605,
+      "q95": -0.063481
+    },
+    "tqwt_minValue_dec_26": {
+      "mean": -0.588084,
+      "std": 0.573037,
+      "median": -0.38741,
+      "q05": -1.84048,
+      "q95": -0.046223
+    },
+    "tqwt_minValue_dec_27": {
+      "mean": -0.442332,
+      "std": 0.600696,
+      "median": -0.227925,
+      "q05": -1.71591,
+      "q95": -0.023436
+    },
+    "tqwt_minValue_dec_28": {
+      "mean": -0.290642,
+      "std": 0.489041,
+      "median": -0.13618,
+      "q05": -1.136885,
+      "q95": -0.020561
+    },
+    "tqwt_minValue_dec_29": {
+      "mean": -0.179544,
+      "std": 0.341204,
+      "median": -0.089928,
+      "q05": -0.563453,
+      "q95": -0.016663
+    },
+    "tqwt_minValue_dec_30": {
+      "mean": -0.146394,
+      "std": 0.22024,
+      "median": -0.082167,
+      "q05": -0.460085,
+      "q95": -0.015529
+    },
+    "tqwt_minValue_dec_31": {
+      "mean": -0.133596,
+      "std": 0.183086,
+      "median": -0.069817,
+      "q05": -0.468648,
+      "q95": -0.012862
+    },
+    "tqwt_minValue_dec_32": {
+      "mean": -0.129671,
+      "std": 0.216363,
+      "median": -0.063509,
+      "q05": -0.445796,
+      "q95": -0.009123
+    },
+    "tqwt_minValue_dec_33": {
+      "mean": -0.112527,
+      "std": 0.196921,
+      "median": -0.051591,
+      "q05": -0.356311,
+      "q95": -0.008116
+    },
+    "tqwt_minValue_dec_34": {
+      "mean": -0.099305,
+      "std": 0.160873,
+      "median": -0.045069,
+      "q05": -0.367829,
+      "q95": -0.005899
+    },
+    "tqwt_minValue_dec_35": {
+      "mean": -0.096994,
+      "std": 0.161115,
+      "median": -0.040862,
+      "q05": -0.403793,
+      "q95": -0.004467
+    },
+    "tqwt_minValue_dec_36": {
+      "mean": -0.235475,
+      "std": 0.381113,
+      "median": -0.089341,
+      "q05": -0.946852,
+      "q95": -0.009726
+    },
+    "tqwt_maxValue_dec_1": {
+      "mean": 0.040686,
+      "std": 0.034844,
+      "median": 0.030674,
+      "q05": 0.002819,
+      "q95": 0.108314
+    },
+    "tqwt_maxValue_dec_2": {
+      "mean": 0.024479,
+      "std": 0.019762,
+      "median": 0.019685,
+      "q05": 0.001963,
+      "q95": 0.064428
+    },
+    "tqwt_maxValue_dec_3": {
+      "mean": 0.028995,
+      "std": 0.023406,
+      "median": 0.023079,
+      "q05": 0.002245,
+      "q95": 0.072211
+    },
+    "tqwt_maxValue_dec_4": {
+      "mean": 0.03377,
+      "std": 0.027292,
+      "median": 0.028727,
+      "q05": 0.002345,
+      "q95": 0.08521
+    },
+    "tqwt_maxValue_dec_5": {
+      "mean": 0.041003,
+      "std": 0.034914,
+      "median": 0.032128,
+      "q05": 0.003001,
+      "q95": 0.108823
+    },
+    "tqwt_maxValue_dec_6": {
+      "mean": 0.042447,
+      "std": 0.034137,
+      "median": 0.033443,
+      "q05": 0.003137,
+      "q95": 0.106221
+    },
+    "tqwt_maxValue_dec_7": {
+      "mean": 0.047377,
+      "std": 0.03584,
+      "median": 0.040298,
+      "q05": 0.004027,
+      "q95": 0.114215
+    },
+    "tqwt_maxValue_dec_8": {
+      "mean": 0.0598,
+      "std": 0.044599,
+      "median": 0.051839,
+      "q05": 0.006095,
+      "q95": 0.141827
+    },
+    "tqwt_maxValue_dec_9": {
+      "mean": 0.070712,
+      "std": 0.053757,
+      "median": 0.060944,
+      "q05": 0.007579,
+      "q95": 0.169745
+    },
+    "tqwt_maxValue_dec_10": {
+      "mean": 0.073209,
+      "std": 0.05687,
+      "median": 0.061538,
+      "q05": 0.008399,
+      "q95": 0.1706
+    },
+    "tqwt_maxValue_dec_11": {
+      "mean": 0.075586,
+      "std": 0.060719,
+      "median": 0.05992,
+      "q05": 0.008094,
+      "q95": 0.200749
+    },
+    "tqwt_maxValue_dec_12": {
+      "mean": 0.108779,
+      "std": 0.094724,
+      "median": 0.08302,
+      "q05": 0.010183,
+      "q95": 0.310944
+    },
+    "tqwt_maxValue_dec_13": {
+      "mean": 0.18739,
+      "std": 0.153496,
+      "median": 0.144555,
+      "q05": 0.018277,
+      "q95": 0.506971
+    },
+    "tqwt_maxValue_dec_14": {
+      "mean": 0.295879,
+      "std": 0.209226,
+      "median": 0.263975,
+      "q05": 0.030076,
+      "q95": 0.696745
+    },
+    "tqwt_maxValue_dec_15": {
+      "mean": 0.38323,
+      "std": 0.25465,
+      "median": 0.35659,
+      "q05": 0.042168,
+      "q95": 0.833179
+    },
+    "tqwt_maxValue_dec_16": {
+      "mean": 0.479463,
+      "std": 0.306718,
+      "median": 0.442245,
+      "q05": 0.058696,
+      "q95": 0.994638
+    },
+    "tqwt_maxValue_dec_17": {
+      "mean": 0.602632,
+      "std": 0.353539,
+      "median": 0.59406,
+      "q05": 0.076513,
+      "q95": 1.13778
+    },
+    "tqwt_maxValue_dec_18": {
+      "mean": 0.65463,
+      "std": 0.393587,
+      "median": 0.60892,
+      "q05": 0.08561,
+      "q95": 1.313685
+    },
+    "tqwt_maxValue_dec_19": {
+      "mean": 0.543955,
+      "std": 0.340824,
+      "median": 0.47846,
+      "q05": 0.074238,
+      "q95": 1.125685
+    },
+    "tqwt_maxValue_dec_20": {
+      "mean": 0.42786,
+      "std": 0.256515,
+      "median": 0.39792,
+      "q05": 0.075322,
+      "q95": 0.884791
+    },
+    "tqwt_maxValue_dec_21": {
+      "mean": 0.386453,
+      "std": 0.252334,
+      "median": 0.35243,
+      "q05": 0.07035,
+      "q95": 0.836611
+    },
+    "tqwt_maxValue_dec_22": {
+      "mean": 0.39728,
+      "std": 0.25548,
+      "median": 0.36097,
+      "q05": 0.073826,
+      "q95": 0.854215
+    },
+    "tqwt_maxValue_dec_23": {
+      "mean": 0.458344,
+      "std": 0.319592,
+      "median": 0.39638,
+      "q05": 0.076376,
+      "q95": 1.049975
+    },
+    "tqwt_maxValue_dec_24": {
+      "mean": 0.568011,
+      "std": 0.436958,
+      "median": 0.458625,
+      "q05": 0.083446,
+      "q95": 1.38368
+    },
+    "tqwt_maxValue_dec_25": {
+      "mean": 0.626827,
+      "std": 0.514006,
+      "median": 0.463375,
+      "q05": 0.061438,
+      "q95": 1.70155
+    },
+    "tqwt_maxValue_dec_26": {
+      "mean": 0.587955,
+      "std": 0.572712,
+      "median": 0.37832,
+      "q05": 0.042318,
+      "q95": 1.8765
+    },
+    "tqwt_maxValue_dec_27": {
+      "mean": 0.440834,
+      "std": 0.594972,
+      "median": 0.21902,
+      "q05": 0.026207,
+      "q95": 1.707875
+    },
+    "tqwt_maxValue_dec_28": {
+      "mean": 0.288902,
+      "std": 0.488879,
+      "median": 0.12939,
+      "q05": 0.020688,
+      "q95": 1.127655
+    },
+    "tqwt_maxValue_dec_29": {
+      "mean": 0.179588,
+      "std": 0.343968,
+      "median": 0.082266,
+      "q05": 0.017034,
+      "q95": 0.617904
+    },
+    "tqwt_maxValue_dec_30": {
+      "mean": 0.147041,
+      "std": 0.221133,
+      "median": 0.078258,
+      "q05": 0.016979,
+      "q95": 0.488017
+    },
+    "tqwt_maxValue_dec_31": {
+      "mean": 0.13225,
+      "std": 0.182316,
+      "median": 0.066876,
+      "q05": 0.012443,
+      "q95": 0.464627
+    },
+    "tqwt_maxValue_dec_32": {
+      "mean": 0.128905,
+      "std": 0.209534,
+      "median": 0.062334,
+      "q05": 0.009675,
+      "q95": 0.447705
+    },
+    "tqwt_maxValue_dec_33": {
+      "mean": 0.111861,
+      "std": 0.206437,
+      "median": 0.050283,
+      "q05": 0.007772,
+      "q95": 0.386104
+    },
+    "tqwt_maxValue_dec_34": {
+      "mean": 0.100804,
+      "std": 0.164004,
+      "median": 0.042243,
+      "q05": 0.006132,
+      "q95": 0.412096
+    },
+    "tqwt_maxValue_dec_35": {
+      "mean": 0.098535,
+      "std": 0.166271,
+      "median": 0.038291,
+      "q05": 0.004988,
+      "q95": 0.403648
+    },
+    "tqwt_maxValue_dec_36": {
+      "mean": 0.234004,
+      "std": 0.423731,
+      "median": 0.077705,
+      "q05": -0.006326,
+      "q95": 0.946219
+    },
+    "tqwt_skewnessValue_dec_1": {
+      "mean": -0.242857,
+      "std": 12.379214,
+      "median": 0.000189,
+      "q05": -12.227495,
+      "q95": 9.66367
+    },
+    "tqwt_skewnessValue_dec_2": {
+      "mean": 0.018301,
+      "std": 4.729177,
+      "median": -3e-06,
+      "q05": -1.84021,
+      "q95": 2.335855
+    },
+    "tqwt_skewnessValue_dec_3": {
+      "mean": 0.007753,
+      "std": 0.182458,
+      "median": 0.0,
+      "q05": -0.03277,
+      "q95": 0.04416
+    },
+    "tqwt_skewnessValue_dec_4": {
+      "mean": 0.004108,
+      "std": 2.453864,
+      "median": 0.000497,
+      "q05": -0.849887,
+      "q95": 1.755455
+    },
+    "tqwt_skewnessValue_dec_5": {
+      "mean": 0.004325,
+      "std": 0.10634,
+      "median": 0.0,
+      "q05": -0.024261,
+      "q95": 0.019954
+    },
+    "tqwt_skewnessValue_dec_6": {
+      "mean": 0.033628,
+      "std": 1.165059,
+      "median": 9.6e-05,
+      "q05": -0.264153,
+      "q95": 0.474896
+    },
+    "tqwt_skewnessValue_dec_7": {
+      "mean": 0.002431,
+      "std": 0.307362,
+      "median": -0.001949,
+      "q05": -0.109158,
+      "q95": 0.153203
+    },
+    "tqwt_skewnessValue_dec_8": {
+      "mean": 0.001242,
+      "std": 0.041691,
+      "median": -0.0,
+      "q05": -0.01574,
+      "q95": 0.022763
+    },
+    "tqwt_skewnessValue_dec_9": {
+      "mean": -0.000875,
+      "std": 0.130568,
+      "median": 0.000109,
+      "q05": -0.039264,
+      "q95": 0.057045
+    },
+    "tqwt_skewnessValue_dec_10": {
+      "mean": -0.0031,
+      "std": 0.194864,
+      "median": 0.000452,
+      "q05": -0.054797,
+      "q95": 0.059978
+    },
+    "tqwt_skewnessValue_dec_11": {
+      "mean": -0.000324,
+      "std": 0.172749,
+      "median": -0.000459,
+      "q05": -0.153698,
+      "q95": 0.179276
+    },
+    "tqwt_skewnessValue_dec_12": {
+      "mean": -0.00119,
+      "std": 0.054727,
+      "median": 0.0,
+      "q05": -0.038598,
+      "q95": 0.023795
+    },
+    "tqwt_skewnessValue_dec_13": {
+      "mean": 5.4e-05,
+      "std": 0.012651,
+      "median": -0.0,
+      "q05": -0.011902,
+      "q95": 0.009414
+    },
+    "tqwt_skewnessValue_dec_14": {
+      "mean": 7.3e-05,
+      "std": 0.025311,
+      "median": 0.000155,
+      "q05": -0.032519,
+      "q95": 0.03436
+    },
+    "tqwt_skewnessValue_dec_15": {
+      "mean": -0.001915,
+      "std": 0.028479,
+      "median": -0.000122,
+      "q05": -0.036307,
+      "q95": 0.02499
+    },
+    "tqwt_skewnessValue_dec_16": {
+      "mean": 0.000228,
+      "std": 0.01089,
+      "median": 0.0,
+      "q05": -0.008502,
+      "q95": 0.010379
+    },
+    "tqwt_skewnessValue_dec_17": {
+      "mean": -0.000438,
+      "std": 0.015414,
+      "median": 0.0,
+      "q05": -0.007508,
+      "q95": 0.005054
+    },
+    "tqwt_skewnessValue_dec_18": {
+      "mean": 0.000294,
+      "std": 0.009492,
+      "median": -0.0,
+      "q05": -0.006662,
+      "q95": 0.00542
+    },
+    "tqwt_skewnessValue_dec_19": {
+      "mean": 0.00074,
+      "std": 0.026063,
+      "median": 0.000318,
+      "q05": -0.023934,
+      "q95": 0.024058
+    },
+    "tqwt_skewnessValue_dec_20": {
+      "mean": 0.000413,
+      "std": 0.007327,
+      "median": 0.0,
+      "q05": -0.007345,
+      "q95": 0.009809
+    },
+    "tqwt_skewnessValue_dec_21": {
+      "mean": -0.001007,
+      "std": 0.01375,
+      "median": -0.0,
+      "q05": -0.00901,
+      "q95": 0.007992
+    },
+    "tqwt_skewnessValue_dec_22": {
+      "mean": 0.000232,
+      "std": 0.013184,
+      "median": -0.0,
+      "q05": -0.008087,
+      "q95": 0.006914
+    },
+    "tqwt_skewnessValue_dec_23": {
+      "mean": 0.000358,
+      "std": 0.00875,
+      "median": 0.0,
+      "q05": -0.009924,
+      "q95": 0.012485
+    },
+    "tqwt_skewnessValue_dec_24": {
+      "mean": -0.008564,
+      "std": 0.162822,
+      "median": -0.0,
+      "q05": -0.010663,
+      "q95": 0.007375
+    },
+    "tqwt_skewnessValue_dec_25": {
+      "mean": -0.016705,
+      "std": 0.402849,
+      "median": 0.0,
+      "q05": -0.01991,
+      "q95": 0.021074
+    },
+    "tqwt_skewnessValue_dec_26": {
+      "mean": -0.010061,
+      "std": 0.45523,
+      "median": -0.0,
+      "q05": -0.163057,
+      "q95": 0.093862
+    },
+    "tqwt_skewnessValue_dec_27": {
+      "mean": 0.038247,
+      "std": 1.655703,
+      "median": 0.000103,
+      "q05": -2.44516,
+      "q95": 2.80337
+    },
+    "tqwt_skewnessValue_dec_28": {
+      "mean": -0.014724,
+      "std": 1.815562,
+      "median": -0.000245,
+      "q05": -3.63408,
+      "q95": 3.51492
+    },
+    "tqwt_skewnessValue_dec_29": {
+      "mean": -0.033814,
+      "std": 1.711126,
+      "median": 0.0,
+      "q05": -3.48268,
+      "q95": 3.058575
+    },
+    "tqwt_skewnessValue_dec_30": {
+      "mean": 0.004532,
+      "std": 0.34094,
+      "median": -0.0,
+      "q05": -0.303217,
+      "q95": 0.422554
+    },
+    "tqwt_skewnessValue_dec_31": {
+      "mean": -0.100638,
+      "std": 1.238639,
+      "median": 0.000161,
+      "q05": -2.498395,
+      "q95": 1.69289
+    },
+    "tqwt_skewnessValue_dec_32": {
+      "mean": -0.05912,
+      "std": 1.196676,
+      "median": -0.002988,
+      "q05": -2.305815,
+      "q95": 2.03162
+    },
+    "tqwt_skewnessValue_dec_33": {
+      "mean": -0.067347,
+      "std": 1.259022,
+      "median": -0.007627,
+      "q05": -2.548815,
+      "q95": 2.440895
+    },
+    "tqwt_skewnessValue_dec_34": {
+      "mean": -0.044381,
+      "std": 1.444975,
+      "median": -0.009417,
+      "q05": -2.921695,
+      "q95": 2.614105
+    },
+    "tqwt_skewnessValue_dec_35": {
+      "mean": -0.035386,
+      "std": 1.465362,
+      "median": -0.011843,
+      "q05": -2.91214,
+      "q95": 2.85232
+    },
+    "tqwt_skewnessValue_dec_36": {
+      "mean": -0.109962,
+      "std": 4.497522,
+      "median": 0.05159,
+      "q05": -8.552525,
+      "q95": 8.403845
+    },
+    "tqwt_kurtosisValue_dec_1": {
+      "mean": 1105.501459,
+      "std": 3677.557332,
+      "median": 24.4691,
+      "q05": 4.459125,
+      "q95": 6378.67599
+    },
+    "tqwt_kurtosisValue_dec_2": {
+      "mean": 415.457367,
+      "std": 1604.240666,
+      "median": 11.4679,
+      "q05": 4.68161,
+      "q95": 2410.056295
+    },
+    "tqwt_kurtosisValue_dec_3": {
+      "mean": 367.123098,
+      "std": 1418.520141,
+      "median": 10.3229,
+      "q05": 4.718035,
+      "q95": 2175.133825
+    },
+    "tqwt_kurtosisValue_dec_4": {
+      "mean": 363.809837,
+      "std": 1363.329637,
+      "median": 9.3268,
+      "q05": 4.42652,
+      "q95": 3278.849925
+    },
+    "tqwt_kurtosisValue_dec_5": {
+      "mean": 345.625285,
+      "std": 1292.702489,
+      "median": 8.9396,
+      "q05": 4.35678,
+      "q95": 2334.286415
+    },
+    "tqwt_kurtosisValue_dec_6": {
+      "mean": 193.74462,
+      "std": 867.937256,
+      "median": 7.3651,
+      "q05": 4.000535,
+      "q95": 627.047545
+    },
+    "tqwt_kurtosisValue_dec_7": {
+      "mean": 43.154776,
+      "std": 249.690495,
+      "median": 5.84375,
+      "q05": 3.5221,
+      "q95": 82.60952
+    },
+    "tqwt_kurtosisValue_dec_8": {
+      "mean": 12.778453,
+      "std": 49.492484,
+      "median": 5.28805,
+      "q05": 3.3633,
+      "q95": 22.861065
+    },
+    "tqwt_kurtosisValue_dec_9": {
+      "mean": 9.264416,
+      "std": 47.900449,
+      "median": 4.8085,
+      "q05": 3.159015,
+      "q95": 15.681035
+    },
+    "tqwt_kurtosisValue_dec_10": {
+      "mean": 10.92628,
+      "std": 72.119476,
+      "median": 4.48245,
+      "q05": 2.999505,
+      "q95": 16.30092
+    },
+    "tqwt_kurtosisValue_dec_11": {
+      "mean": 11.386595,
+      "std": 33.649307,
+      "median": 4.84775,
+      "q05": 2.96467,
+      "q95": 28.657975
+    },
+    "tqwt_kurtosisValue_dec_12": {
+      "mean": 9.953104,
+      "std": 37.912291,
+      "median": 3.79495,
+      "q05": 2.2136,
+      "q95": 24.171885
+    },
+    "tqwt_kurtosisValue_dec_13": {
+      "mean": 3.581972,
+      "std": 3.450692,
+      "median": 3.025,
+      "q05": 1.986815,
+      "q95": 5.92507
+    },
+    "tqwt_kurtosisValue_dec_14": {
+      "mean": 3.22245,
+      "std": 1.509795,
+      "median": 2.93975,
+      "q05": 2.09442,
+      "q95": 4.98198
+    },
+    "tqwt_kurtosisValue_dec_15": {
+      "mean": 3.196859,
+      "std": 1.662904,
+      "median": 2.9014,
+      "q05": 2.040865,
+      "q95": 5.09798
+    },
+    "tqwt_kurtosisValue_dec_16": {
+      "mean": 2.956688,
+      "std": 1.527502,
+      "median": 2.64925,
+      "q05": 1.875865,
+      "q95": 4.82111
+    },
+    "tqwt_kurtosisValue_dec_17": {
+      "mean": 2.704584,
+      "std": 1.435064,
+      "median": 2.4098,
+      "q05": 1.742635,
+      "q95": 4.27595
+    },
+    "tqwt_kurtosisValue_dec_18": {
+      "mean": 2.594985,
+      "std": 1.324326,
+      "median": 2.35145,
+      "q05": 1.71074,
+      "q95": 4.126475
+    },
+    "tqwt_kurtosisValue_dec_19": {
+      "mean": 2.51035,
+      "std": 1.036409,
+      "median": 2.3629,
+      "q05": 1.682505,
+      "q95": 3.634955
+    },
+    "tqwt_kurtosisValue_dec_20": {
+      "mean": 2.408291,
+      "std": 0.74942,
+      "median": 2.27795,
+      "q05": 1.61994,
+      "q95": 3.678685
+    },
+    "tqwt_kurtosisValue_dec_21": {
+      "mean": 2.308855,
+      "std": 0.896197,
+      "median": 2.16525,
+      "q05": 1.60984,
+      "q95": 3.394505
+    },
+    "tqwt_kurtosisValue_dec_22": {
+      "mean": 2.153594,
+      "std": 0.652129,
+      "median": 1.97335,
+      "q05": 1.57504,
+      "q95": 3.193785
+    },
+    "tqwt_kurtosisValue_dec_23": {
+      "mean": 2.070144,
+      "std": 0.493077,
+      "median": 1.9195,
+      "q05": 1.568985,
+      "q95": 2.910995
+    },
+    "tqwt_kurtosisValue_dec_24": {
+      "mean": 2.521413,
+      "std": 6.077061,
+      "median": 1.8248,
+      "q05": 1.551315,
+      "q95": 3.11766
+    },
+    "tqwt_kurtosisValue_dec_25": {
+      "mean": 7.662177,
+      "std": 34.565719,
+      "median": 1.8199,
+      "q05": 1.538605,
+      "q95": 7.16928
+    },
+    "tqwt_kurtosisValue_dec_26": {
+      "mean": 16.703588,
+      "std": 45.211516,
+      "median": 1.9226,
+      "q05": 1.547445,
+      "q95": 133.00105
+    },
+    "tqwt_kurtosisValue_dec_27": {
+      "mean": 21.393867,
+      "std": 42.078058,
+      "median": 3.11185,
+      "q05": 1.553385,
+      "q95": 121.027975
+    },
+    "tqwt_kurtosisValue_dec_28": {
+      "mean": 25.583462,
+      "std": 40.748528,
+      "median": 5.6927,
+      "q05": 1.593955,
+      "q95": 118.46032
+    },
+    "tqwt_kurtosisValue_dec_29": {
+      "mean": 22.804743,
+      "std": 32.586069,
+      "median": 6.8854,
+      "q05": 2.11344,
+      "q95": 103.257
+    },
+    "tqwt_kurtosisValue_dec_30": {
+      "mean": 18.418841,
+      "std": 25.189442,
+      "median": 6.0838,
+      "q05": 2.592935,
+      "q95": 75.717905
+    },
+    "tqwt_kurtosisValue_dec_31": {
+      "mean": 13.635705,
+      "std": 19.673519,
+      "median": 4.6676,
+      "q05": 2.501515,
+      "q95": 62.879045
+    },
+    "tqwt_kurtosisValue_dec_32": {
+      "mean": 11.991949,
+      "std": 17.426103,
+      "median": 4.2547,
+      "q05": 2.26159,
+      "q95": 55.08461
+    },
+    "tqwt_kurtosisValue_dec_33": {
+      "mean": 12.358527,
+      "std": 16.154285,
+      "median": 4.6881,
+      "q05": 2.302255,
+      "q95": 51.62861
+    },
+    "tqwt_kurtosisValue_dec_34": {
+      "mean": 14.989354,
+      "std": 15.865371,
+      "median": 6.7055,
+      "q05": 2.58623,
+      "q95": 52.374955
+    },
+    "tqwt_kurtosisValue_dec_35": {
+      "mean": 14.930125,
+      "std": 14.550957,
+      "median": 7.7106,
+      "q05": 2.64883,
+      "q95": 46.525675
+    },
+    "tqwt_kurtosisValue_dec_36": {
+      "mean": 31.961124,
+      "std": 34.57525,
+      "median": 10.2966,
+      "q05": 2.936985,
+      "q95": 93.932325
+    }
+  },
+  "trained_at": "2026-11-30T09:56:06.471448+00:00",
+  "notes": "Secondary benchmark trained on UCI ID 470 (756 samples across 252 subjects x 3 reps, grouped strictly by participant ID)."
+}
