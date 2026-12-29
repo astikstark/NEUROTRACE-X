@@ -1,5 +1,5 @@
 """
-Comprehensive Biomedical Classification Metrics, Calibration Evaluation, & SHAP Helpers.
+Classification metrics, calibration evaluation, and SHAP helpers.
 """
 
 from __future__ import annotations
