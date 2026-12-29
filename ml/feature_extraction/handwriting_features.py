@@ -432,8 +432,8 @@ def process_handwriting_points(
     canvas_height: int = 500,
 ) -> HandwritingAnalysisArtifacts:
     """
-    Analyze interactive drawing trajectory points + OpenCV rendered image.
-    Returns comprehensive kinematic, geometric, and spectral tremor features.
+    Analyze drawing trajectory points and the rendered image, returning
+    kinematic, geometric, and spectral tremor features.
     """
     if len(points) < 5:
         raise HandwritingProcessingError("At least 5 coordinate points are required.")
