@@ -21,12 +21,13 @@ jobs:
 
       - name: Install system libs and Python dependencies
         run: |
-          sudo apt-get update && sudo apt-get install -y libsndfile1 ffmpeg libgl1
+          sudo apt-get update && sudo apt-get install -y libsndfile1 ffmpeg libgl1 libegl1 libgles2
           python -m pip install --upgrade pip
-          pip install -r backend/requirements.txt
+          pip install -r backend/requirements.txt scikit-learn==1.9.1
 
       - name: Run pytest suite
-        run: pytest -v
+        # Exclude PhysioNet raw gait dataset test (raw dataset is gitignored and downloaded separately)
+        run: pytest -v -k "not test_gait_vgrf_physionet_feature_extraction_and_model"
 
   frontend-checks:
     runs-on: ubuntu-latest
