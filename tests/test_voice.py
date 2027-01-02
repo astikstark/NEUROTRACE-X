@@ -110,7 +110,12 @@ def test_voice_saved_models_reload_and_predict_reproducibly(tmp_path: Path) -> N
     assert p1 == pytest.approx(p2, abs=1e-9)
 
     uci_bundle = joblib.load(uci_bundle_path)
-    uci_df = pd.read_csv(ROOT_DIR / "datasets" / "voice" / "uci_174" / "parkinsons.data")
+    uci_csv_path = ROOT_DIR / "datasets" / "voice" / "uci_174" / "parkinsons.data"
+    if uci_csv_path.exists():
+        uci_df = pd.read_csv(uci_csv_path)
+    else:
+        uci_indep = joblib.load(ROOT_DIR / "ml" / "artifacts" / "voice_uci" / "independent_test_set.joblib")
+        uci_df = uci_indep["X_test"]
     row = uci_df.iloc[[0]][uci_bundle["feature_names"]]
     pu = float(uci_bundle["pipeline"].predict_proba(row)[0, 1])
     assert 0.0 <= pu <= 1.0
